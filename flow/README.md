@@ -36,10 +36,15 @@ Sau `OpenROAD.ResizerTimingPostCTS`, flow chạy lần lượt:
 1. `UART.BufferResize`: 15 buffer `buf_1` thành `buf_2`.
 2. `UART.LogicResize`: `_0877_` thành `a311oi_4`, `_0706_` thành `nor2_4`.
 3. `UART.ClockSplit`: thêm hai `clkbuf_8`; root có 2 tải, mỗi nhánh có 8 tải.
+4. `UART.PowerAreaSizing`: giảm drive của 51 cell CTS theo `eco/power_area_profile.tcl`,
+   giữ nguyên kết nối và kiểm tra placement. Các buffer sửa hold trên đường dữ liệu được giữ nguyên.
+   Global/detailed routing và trích ký sinh chạy sau sizing; STA kiểm tra lại cả 9 corner.
+   Cấu hình được chọn dùng 49 `clkbuf_1` và hai `clkbuf_2` trên cây CTS.
 
 Mỗi bước đọc ODB/SDC của bước trước, kiểm tra cell/kết nối, legalize placement
 và xuất các view tương ứng. Sau detailed routing, `Odb.InsertECOBuffers`
-chèn `buf_4` tại `_0713_/Y` và `_0864_/Y`, rồi detailed routing chạy lại.
+chèn `buf_4` tại `_0713_/Y`, `_0864_/Y` và `_0944_/Y`, rồi detailed routing chạy lại.
+Buffer thứ ba sửa slew của net dữ liệu sát giới hạn sau khi routing thay đổi do sizing.
 Các kiểm tra cuối sử dụng ký sinh được trích lại sau routing.
 
 `librelane_plugin_uart.py` và Tcl được đóng gói vào image dẫn xuất ngay trong repo.

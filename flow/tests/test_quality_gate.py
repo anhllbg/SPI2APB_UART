@@ -25,7 +25,11 @@ def fixture():
         "route__antenna_violation__count")}
     metrics.update({"timing__setup__ws": 18.65, "timing__hold__ws": 0.105})
     for corner in corners:
-        metrics[f"design__max_slew_violation__count__corner:{corner}"] = 0
+        for base in ("design__max_slew_violation__count", "design__max_cap_violation__count",
+                     "design__max_fanout_violation__count", "timing__setup_vio__count", "timing__hold_vio__count"):
+            metrics[f"{base}__corner:{corner}"] = 0
+        metrics[f"timing__setup__ws__corner:{corner}"] = 18.65
+        metrics[f"timing__hold__ws__corner:{corner}"] = 0.105
     return metrics, config
 
 
@@ -46,7 +50,7 @@ class QualityGateTests(unittest.TestCase):
                 self.assertTrue(validate(metrics, config))
 
     def test_rejects_negative_and_nonfinite_slack(self):
-        for key in ("timing__setup__ws", "timing__hold__ws"):
+        for key in (key for key in fixture()[0] if "__ws" in key):
             for value in (-0.001, float("nan"), float("inf"), None):
                 with self.subTest(key=key, value=value):
                     metrics, config = fixture()

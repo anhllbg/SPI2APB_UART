@@ -8,7 +8,7 @@ from librelane.common import Path as ViewPath
 from librelane.state import DesignFormat
 from librelane.steps import Step, StepError, Yosys
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 HERE = Path(__file__).resolve().parent
 
 
@@ -74,3 +74,11 @@ class ClockSplit(_UARTStep):
     name = "UART clock fanout repair"
     script = "clock_split.tcl"
     prefix = "clock_eco"
+
+
+@Step.factory.register()
+class PowerAreaSizing(_UARTStep):
+    id = "UART.PowerAreaSizing"
+    name = "UART clock power and area sizing"
+    script = "power_area_sizing.tcl"
+    prefix = "ppa_clock"

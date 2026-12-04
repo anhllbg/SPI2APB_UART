@@ -59,7 +59,8 @@
       "+UART.BufferResize": "UART.LogicResize",
       "+UART.LogicResize": "UART.ClockSplit",
       "+OpenROAD.DetailedRouting": "Odb.InsertECOBuffers",
-      "+Odb.InsertECOBuffers": "OpenROAD.DetailedRouting"
+      "+Odb.InsertECOBuffers": "OpenROAD.DetailedRouting",
+      "+UART.ClockSplit": "UART.PowerAreaSizing"
     }
   },
   "INSERT_ECO_BUFFERS": [
@@ -69,6 +70,10 @@
     },
     {
       "target": "_0864_/Y",
+      "buffer": "sky130_fd_sc_hd__buf_4"
+    },
+    {
+      "target": "_0944_/Y",
       "buffer": "sky130_fd_sc_hd__buf_4"
     }
   ]

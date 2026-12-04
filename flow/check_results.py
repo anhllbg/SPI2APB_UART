@@ -46,9 +46,14 @@ def validate(metrics, config):
             or not all(isinstance(c, str) for c in corners) or set(corners) != CORNERS):
         errors.append("STA_CORNERS: expected exactly the nine approved RC/PVT corners")
     for corner in sorted(CORNERS):
-        key = f"design__max_slew_violation__count__corner:{corner}"
-        if not number(metrics.get(key)) or metrics[key] != 0:
-            errors.append(f"{key}: expected 0, got {metrics.get(key)!r}")
+        for base in COUNTERS[:5]:
+            key = f"{base}__corner:{corner}"
+            if not number(metrics.get(key)) or metrics[key] != 0:
+                errors.append(f"{key}: expected 0, got {metrics.get(key)!r}")
+        for base in ("timing__setup__ws", "timing__hold__ws"):
+            key = f"{base}__corner:{corner}"
+            if not number(metrics.get(key)) or metrics[key] < 0:
+                errors.append(f"{key}: expected finite nonnegative slack, got {metrics.get(key)!r}")
     return errors
 
 
