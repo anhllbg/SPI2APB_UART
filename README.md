@@ -1,6 +1,8 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
-# Tiny Tapeout Verilog Project Template
+# APB–UART with SPI bridge
+
+Build layout và STA 9 corner bằng flow ECO tự động: [hướng dẫn chạy](flow/README.md).
 
 - [Read the documentation for project](docs/info.md)
 

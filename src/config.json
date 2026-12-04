@@ -24,9 +24,52 @@
   "MAGIC_DEF_LABELS": 0,
   "MAGIC_WRITE_LEF_PINONLY": 1,
   "SETUP_VIOLATION_CORNERS": [
-    "*ss*"
+    "*"
   ],
   "HOLD_VIOLATION_CORNERS": [
     "*"
+  ],
+  "EXTRA_EXCLUDED_CELLS": [
+    "sky130_fd_sc_hd__clkdlybuf*"
+  ],
+  "MAX_TRANSITION_CONSTRAINT": 0.75,
+  "MAX_CAPACITANCE_CONSTRAINT": 0.2,
+  "MAX_FANOUT_CONSTRAINT": 10,
+  "STA_CORNERS": [
+    "nom_tt_025C_1v80",
+    "nom_ss_100C_1v60",
+    "nom_ff_n40C_1v95",
+    "min_tt_025C_1v80",
+    "min_ss_100C_1v60",
+    "min_ff_n40C_1v95",
+    "max_tt_025C_1v80",
+    "max_ss_100C_1v60",
+    "max_ff_n40C_1v95"
+  ],
+  "MAX_SLEW_VIOLATION_CORNERS": [
+    "*"
+  ],
+  "MAX_CAP_VIOLATION_CORNERS": [
+    "*"
+  ],
+  "meta": {
+    "flow": "Classic",
+    "substituting_steps": {
+      "+OpenROAD.ResizerTimingPostCTS": "UART.BufferResize",
+      "+UART.BufferResize": "UART.LogicResize",
+      "+UART.LogicResize": "UART.ClockSplit",
+      "+OpenROAD.DetailedRouting": "Odb.InsertECOBuffers",
+      "+Odb.InsertECOBuffers": "OpenROAD.DetailedRouting"
+    }
+  },
+  "INSERT_ECO_BUFFERS": [
+    {
+      "target": "_0713_/Y",
+      "buffer": "sky130_fd_sc_hd__buf_4"
+    },
+    {
+      "target": "_0864_/Y",
+      "buffer": "sky130_fd_sc_hd__buf_4"
+    }
   ]
 }
