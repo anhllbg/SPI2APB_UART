@@ -20,3 +20,6 @@ Task 5: workflow and docs ready. Standard TinyTapeout action retained with local
 Final review: self-review by Codex under user's direct-execution authorization; Orca unavailable. Reviewed portability, source locks, cell/pin preconditions, PG connections, checker filters, final report completeness, GL XML failure handling, preserved dirty RTL. No independent-agent review claimed.
 Last verification: Python compile, bash syntax, YAML structure, git diff --check, 7 unit tests, physical+GL report checker all PASS.
 Status: READY_FOR_CI. Next: focused commit/push for the user-requested GitHub flow, then inspect the new Actions run.
+
+Ruling: Extend the allowed documentation change to docs/info.md. The existing docs workflow rejects the untouched template placeholder sections; replace them with factual project/pin/test descriptions so the repository's documentation check also passes.
+GitHub: implementation commit 138d091dc7182a2758aeb11b3414e3f0b40df77d pushed through the existing github remote. First GDS CI run 47304695685; docs run 47304695676 exposed the pre-existing placeholders; RTL test workflow 47304695595 passed.
