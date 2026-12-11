@@ -1,0 +1,172 @@
+{
+  "status": "PASS",
+  "canonical_rtl": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\rtl",
+  "git": "No Git repository found at the selected project; read-only RTL snapshot hashes recorded.",
+  "source_sha256": {
+    "apb_regs.v": "6a7ff940607cfaba352970e0ba6fe2ccd401047a34b70fe56640807a5229c407",
+    "apb_uart.v": "02a0c63a6d23618ac313d6bd7656dd4ddf010605557c48fd6d13dadf1e2f0eb7",
+    "apb_uart_core.v": "3191f18343981ca91dfb1726f636bd2adaacf081562734f44873a11c1b51d1fd",
+    "baud_timing.v": "ed9ca7082f1156c5aaf119087f8f5299c36e37f3d6c689d34ee63ae84f822bda",
+    "irq_ctrl.v": "34170c23c3b95724e809cb6ee070b61417d7a1ebe3f52c13930da08ec4c0f651",
+    "rts_ctrl.v": "86432cfa525d045bcaee79e7404e77963c485a616bf1beb2cd4f5b7f84c2c9f6",
+    "spi2apb.v": "78696e5295c9858d8a0635c2a2388a6455fb8855f7a9ff4b4fc779186263e41b",
+    "sync_2ff.v": "d72e5d78b19c91f00edc7f22f3689664efee14dc89f3e846c3d1aa7b221e774f",
+    "tt_um_hust_apb_uart.v": "5f9ab71cc2ac5411af0e69968c105eb19778bf0b1e6adf9298d46ba34c5ac741",
+    "uart_rx.v": "0f8883e751e923f9c346cbb27fe24a58e8ea1239ff23f00e9c03c9d8dda1cd94",
+    "uart_tx.v": "85a204527b8921f06bc30c6dcae882b7e876bd5417f35ea3b8c15ec9227e458f"
+  },
+  "style": "Black/white functional blocks; colored dashed functional regions; solid orthogonal wires; explicit bit-width ticks on every connection, including 1-bit signals.",
+  "abstraction": "Structural pages use actual instantiations and connection expressions. Leaf pages are functional projections of procedural RTL; Vietnamese control labels denote functional conditions, not additional RTL wires or instantiated modules.",
+  "pages": [
+    {
+      "module": "tt_um_hust_apb_uart",
+      "rtl_ports": 8,
+      "functional_blocks": 6,
+      "nets": 30,
+      "connected_edge_segments": 36,
+      "junctions": 3,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    },
+    {
+      "module": "apb_uart",
+      "rtl_ports": 16,
+      "functional_blocks": 2,
+      "nets": 19,
+      "connected_edge_segments": 19,
+      "junctions": 0,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    },
+    {
+      "module": "apb_uart_core",
+      "rtl_ports": 19,
+      "functional_blocks": 9,
+      "nets": 39,
+      "connected_edge_segments": 91,
+      "junctions": 26,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    },
+    {
+      "module": "spi2apb",
+      "rtl_ports": 15,
+      "functional_blocks": 3,
+      "nets": 22,
+      "connected_edge_segments": 34,
+      "junctions": 6,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    },
+    {
+      "module": "apb_regs",
+      "rtl_ports": 30,
+      "functional_blocks": 4,
+      "nets": 34,
+      "connected_edge_segments": 82,
+      "junctions": 24,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    },
+    {
+      "module": "baud_timing",
+      "rtl_ports": 6,
+      "functional_blocks": 3,
+      "nets": 10,
+      "connected_edge_segments": 12,
+      "junctions": 1,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    },
+    {
+      "module": "uart_tx",
+      "rtl_ports": 10,
+      "functional_blocks": 3,
+      "nets": 13,
+      "connected_edge_segments": 23,
+      "junctions": 5,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    },
+    {
+      "module": "uart_rx",
+      "rtl_ports": 13,
+      "functional_blocks": 3,
+      "nets": 18,
+      "connected_edge_segments": 36,
+      "junctions": 9,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    },
+    {
+      "module": "irq_ctrl",
+      "rtl_ports": 10,
+      "functional_blocks": 2,
+      "nets": 11,
+      "connected_edge_segments": 11,
+      "junctions": 0,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    },
+    {
+      "module": "rts_ctrl",
+      "rtl_ports": 6,
+      "functional_blocks": 2,
+      "nets": 7,
+      "connected_edge_segments": 9,
+      "junctions": 1,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    },
+    {
+      "module": "sync_2ff",
+      "rtl_ports": 4,
+      "functional_blocks": 2,
+      "nets": 5,
+      "connected_edge_segments": 9,
+      "junctions": 2,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0
+    }
+  ],
+  "drawio_sha256": "6ad4b56caefcc2f6654dbd789558d9c89476af0c8e7d7bf476a2d1ffb541569b",
+  "final_source_integrity": "PASS: all 11 RTL SHA256 hashes unchanged after generation and UI review.",
+  "native_ui_review": {
+    "date": "2026-12-11",
+    "application": "Draw.io Integration in Visual Studio Code",
+    "file_opened": true,
+    "page_menu_count": 11,
+    "visually_inspected_pages": [
+      "01 tt_um_hust_apb_uart",
+      "07 uart_tx"
+    ],
+    "observed": [
+      "Native editable Draw.io editor opens successfully",
+      "All 11 module pages listed in Pages menu",
+      "UART TX signal names, diagonal ticks and bit counts render in native editor"
+    ],
+    "temporary_view_changes": "Discarded; generated drawio SHA256 preserved."
+  }
+}

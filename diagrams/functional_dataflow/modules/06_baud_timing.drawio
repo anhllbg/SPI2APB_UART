@@ -1,0 +1,542 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="functional_baud_timing" name="06 baud_timing">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="3290" pageHeight="1396" connect="1" arrows="1" lineJumpsEnabled="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c1" value="baud_timing" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=30;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="1552.5" y="37.5" width="185.0" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="KIẾN TRÚC CHỨC NĂNG / DATAFLOW" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="1488.015625" y="92.0" width="313.96875" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="compare" value="SO SÁNH / SINH TICK" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;fontFamily=Arial;fontColor=#111111;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="2260" y="220" width="370" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="compare:in:baud_count" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="compare" vertex="1">
+          <mxGeometry x="0.0" y="0.22105263157894736" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="compare:in:baud_count_name" value="baud_count" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=right;verticalAlign=middle;whiteSpace=wrap;" parent="compare" vertex="1">
+          <mxGeometry x="-100.0" y="15.0" width="84.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="compare:in:baud_limit" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="compare" vertex="1">
+          <mxGeometry x="0.0" y="0.49473684210526314" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="compare:in:baud_limit_name" value="baud_limit" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=right;verticalAlign=middle;whiteSpace=wrap;" parent="compare" vertex="1">
+          <mxGeometry x="-90.0" y="67.0" width="74.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="compare:out:tick" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="compare" vertex="1">
+          <mxGeometry x="1.0" y="0.22105263157894736" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="compare:out:tick_name" value="tick" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" parent="compare" vertex="1">
+          <mxGeometry x="386.0" y="15.0" width="31.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="limit" value="TÍNH NGƯỠNG CHIA" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;fontFamily=Arial;fontColor=#111111;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="1370" y="220" width="370" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="limit:in:baud" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="limit" vertex="1">
+          <mxGeometry x="0.0" y="0.22105263157894736" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="limit:in:baud_name" value="baud" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=right;verticalAlign=middle;whiteSpace=wrap;" parent="limit" vertex="1">
+          <mxGeometry x="-56.0" y="15.0" width="40.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="limit:in:baud_sum" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="limit" vertex="1">
+          <mxGeometry x="0.0" y="0.49473684210526314" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="limit:in:baud_sum_name" value="baud_sum" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=right;verticalAlign=middle;whiteSpace=wrap;" parent="limit" vertex="1">
+          <mxGeometry x="-93.0" y="67.0" width="77.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="limit:out:baud_limit" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="limit" vertex="1">
+          <mxGeometry x="1.0" y="0.22105263157894736" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="limit:out:baud_limit_name" value="baud_limit" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" parent="limit" vertex="1">
+          <mxGeometry x="386.0" y="15.0" width="74.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="counter" value="ĐẾM / TÍCH LŨY PHÂN SỐ" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;fontFamily=Arial;fontColor=#111111;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="1370" y="560" width="370" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:in:baud_sum" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="counter" vertex="1">
+          <mxGeometry x="0.0" y="0.1875" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="counter:in:baud_sum_name" value="baud_sum" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=right;verticalAlign=middle;whiteSpace=wrap;" parent="counter" vertex="1">
+          <mxGeometry x="-93.0" y="15.0" width="77.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:in:tick" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="counter" vertex="1">
+          <mxGeometry x="0.0" y="0.41964285714285715" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="counter:in:tick_name" value="tick" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=right;verticalAlign=middle;whiteSpace=wrap;" parent="counter" vertex="1">
+          <mxGeometry x="-47.0" y="67.0" width="31.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:in:write_baud" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="counter" vertex="1">
+          <mxGeometry x="0.0" y="0.6517857142857143" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="counter:in:write_baud_name" value="write_baud" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=right;verticalAlign=middle;whiteSpace=wrap;" parent="counter" vertex="1">
+          <mxGeometry x="-95.0" y="119.0" width="79.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:out:baud_count" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="counter" vertex="1">
+          <mxGeometry x="1.0" y="0.1875" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="counter:out:baud_count_name" value="baud_count" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" parent="counter" vertex="1">
+          <mxGeometry x="386.0" y="15.0" width="84.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:out:baud_acc" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="counter" vertex="1">
+          <mxGeometry x="1.0" y="0.41964285714285715" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="counter:out:baud_acc_name" value="baud_acc" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" parent="counter" vertex="1">
+          <mxGeometry x="386.0" y="67.0" width="72.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:clock:pclk" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="counter" vertex="1">
+          <mxGeometry x="0.25" y="1.0" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="counter:clock:pclk_alias" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1461.5" y="827" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:clock:pclk_wire" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="counter:clock:pclk_alias" target="counter:clock:pclk" rtlNet="pclk" bitWidth="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:clock:pclk_name" value="pclk / 1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;" parent="counter" vertex="1">
+          <mxGeometry x="65.0" y="281.0" width="55.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:clock:presetn" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="counter" vertex="1">
+          <mxGeometry x="0.5" y="1.0" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="counter:clock:presetn_alias" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1554.0" y="827" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:clock:presetn_wire" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="counter:clock:presetn_alias" target="counter:clock:presetn" rtlNet="presetn" bitWidth="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:clock:presetn_name" value="presetn / 1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;" parent="counter" vertex="1">
+          <mxGeometry x="146.5" y="281.0" width="77.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:clock:soft_reset" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="counter" vertex="1">
+          <mxGeometry x="0.75" y="1.0" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="counter:clock:soft_reset_alias" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1646.5" y="827" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:clock:soft_reset_wire" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="counter:clock:soft_reset_alias" target="counter:clock:soft_reset" rtlNet="soft_reset" bitWidth="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="counter:clock:soft_reset_name" value="soft_reset / 1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;" parent="counter" vertex="1">
+          <mxGeometry x="231.0" y="281.0" width="93.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sum" value="CỘNG PHÂN SỐ BAUD" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;fontFamily=Arial;fontColor=#111111;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="480" y="220" width="370" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="sum:in:baud" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="sum" vertex="1">
+          <mxGeometry x="0.0" y="0.22105263157894736" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sum:in:baud_name" value="baud" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=right;verticalAlign=middle;whiteSpace=wrap;" parent="sum" vertex="1">
+          <mxGeometry x="-56.0" y="15.0" width="40.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sum:in:baud_acc" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="sum" vertex="1">
+          <mxGeometry x="0.0" y="0.49473684210526314" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sum:in:baud_acc_name" value="baud_acc" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=right;verticalAlign=middle;whiteSpace=wrap;" parent="sum" vertex="1">
+          <mxGeometry x="-88.0" y="67.0" width="72.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sum:out:baud_sum" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="sum" vertex="1">
+          <mxGeometry x="1.0" y="0.22105263157894736" width="3" height="3" relative="1" as="geometry">
+            <mxPoint x="-1.5" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sum:out:baud_sum_name" value="baud_sum" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" parent="sum" vertex="1">
+          <mxGeometry x="386.0" y="15.0" width="77.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="direct_baud_count" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="counter:out:baud_count" target="compare:in:baud_count" rtlNet="baud_count" bitWidth="12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2000.0" y="602" />
+              <mxPoint x="2000.0" y="262" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="direct_baud_count_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="direct_baud_count" vertex="1">
+          <mxGeometry x="0.0" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="direct_baud_count_bits" value="12" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="direct_baud_count" vertex="1">
+          <mxGeometry x="0.0" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alias_1" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="299" y="261" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c3" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="alias_1" target="sum:in:baud" rtlNet="baud" bitWidth="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c3_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_in_c3" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_in_c3_bits" value="16" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_in_c3" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c4" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="300" y="256" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_2" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1189" y="261" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c5" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="alias_2" target="limit:in:baud" rtlNet="baud" bitWidth="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c5_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_in_c5" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_in_c5_bits" value="16" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_in_c5" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c6" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="256" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_3" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1919" y="653" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_out_c7" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="counter:out:baud_acc" target="alias_3" rtlNet="baud_acc" bitWidth="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_out_c7_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_out_c7" vertex="1">
+          <mxGeometry x="0.6000000000000001" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_out_c7_bits" value="4" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_out_c7" vertex="1">
+          <mxGeometry x="0.6000000000000001" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="1920" y="648" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_4" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="299" y="313" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c9" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="alias_4" target="sum:in:baud_acc" rtlNet="baud_acc" bitWidth="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c9_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_in_c9" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_in_c9_bits" value="4" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_in_c9" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c10" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="300" y="308" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_5" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1029" y="261" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_out_c11" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="sum:out:baud_sum" target="alias_5" rtlNet="baud_sum" bitWidth="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_out_c11_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_out_c11" vertex="1">
+          <mxGeometry x="0.6000000000000001" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_out_c11_bits" value="5" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_out_c11" vertex="1">
+          <mxGeometry x="0.6000000000000001" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c12" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="1030" y="256" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_6" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1189" y="313" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c13" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="alias_6" target="limit:in:baud_sum" rtlNet="baud_sum" bitWidth="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c13_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_in_c13" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_in_c13_bits" value="5" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_in_c13" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c14" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="308" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_7" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1189" y="601" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c15" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="alias_7" target="counter:in:baud_sum" rtlNet="baud_sum" bitWidth="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c15_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_in_c15" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_in_c15_bits" value="5" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_in_c15" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c16" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="596" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_9" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="2809" y="261" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_out_c17" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="compare:out:tick" target="alias_9" rtlNet="tick" bitWidth="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_out_c17_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_out_c17" vertex="1">
+          <mxGeometry x="0.6000000000000001" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_out_c17_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_out_c17" vertex="1">
+          <mxGeometry x="0.6000000000000001" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c18" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="2810" y="256" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_10" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1189" y="653" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c19" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="alias_10" target="counter:in:tick" rtlNet="tick" bitWidth="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c19_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_in_c19" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_in_c19_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_in_c19" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c20" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="648" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_13" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1189" y="705" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c21" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="alias_13" target="counter:in:write_baud" rtlNet="write_baud" bitWidth="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c21_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_in_c21" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_in_c21_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_in_c21" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c22" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="1190" y="700" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_16" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1919" y="261" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_out_c23" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="limit:out:baud_limit" target="alias_16" rtlNet="baud_limit" bitWidth="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_out_c23_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_out_c23" vertex="1">
+          <mxGeometry x="0.6000000000000001" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_out_c23_bits" value="12" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_out_c23" vertex="1">
+          <mxGeometry x="0.6000000000000001" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c24" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="1920" y="256" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="alias_17" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="2079" y="313" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c25" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=classic;endFill=1;" parent="1" edge="1" source="alias_17" target="compare:in:baud_limit" rtlNet="baud_limit" bitWidth="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stub_in_c25_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="stub_in_c25" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stub_in_c25_bits" value="12" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="stub_in_c25" vertex="1">
+          <mxGeometry x="-0.6" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c26" value="" style="shape=line;direction=south;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="2080" y="308" width="0" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="TÍN HIỆU DÙNG CHUNG" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=17;fontStyle=1;align=left;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="480" y="923.0" width="200.0" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_src" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="479" y="1013" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_end" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="3109" y="1013" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="baud  ←  baud" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=1;align=left;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="480" y="973.5" width="118.0" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="tap_baud_0_target" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1306.5" y="986" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="tap_baud_0" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="1304.5" y="1011" width="6" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_0" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=none;" parent="1" edge="1" source="rail_baud_src" target="tap_baud_0" rtlNet="baud" bitWidth="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_0_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="rail_baud_0" vertex="1">
+          <mxGeometry x="0.0" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rail_baud_0_bits" value="16" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="rail_baud_0" vertex="1">
+          <mxGeometry x="0.0" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tap_baud_0_branch" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=none;" parent="1" edge="1" source="tap_baud_0" target="tap_baud_0_target" rtlNet="baud" bitWidth="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="sum.baud" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="1272.0" y="1032.5" width="71.0" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="tap_baud_1_target" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="2441.5" y="986" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="tap_baud_1" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="2439.5" y="1011" width="6" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_1" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=none;" parent="1" edge="1" source="tap_baud_0" target="tap_baud_1" rtlNet="baud" bitWidth="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tap_baud_1_branch" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=none;" parent="1" edge="1" source="tap_baud_1" target="tap_baud_1_target" rtlNet="baud" bitWidth="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="limit.baud" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="2408.0" y="1032.5" width="69.0" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_tail" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=none;" parent="1" edge="1" source="tap_baud_1" target="rail_baud_end" rtlNet="baud" bitWidth="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_sum_src" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="479" y="1129" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_sum_end" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="3109" y="1129" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="baud_sum  ←  sum.baud_sum" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=1;align=left;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="480" y="1089.5" width="239.0" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="tap_baud_sum_0_target" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1306.5" y="1102" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="tap_baud_sum_0" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="1304.5" y="1127" width="6" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_sum_0" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=none;" parent="1" edge="1" source="rail_baud_sum_src" target="tap_baud_sum_0" rtlNet="baud_sum" bitWidth="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_sum_0_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="rail_baud_sum_0" vertex="1">
+          <mxGeometry x="0.0" y="0" width="12" height="12" relative="1" as="geometry">
+            <mxPoint x="-6" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rail_baud_sum_0_bits" value="5" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;" parent="rail_baud_sum_0" vertex="1">
+          <mxGeometry x="0.0" y="0" width="32" height="22" relative="1" as="geometry">
+            <mxPoint x="-16" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tap_baud_sum_0_branch" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=none;" parent="1" edge="1" source="tap_baud_sum_0" target="tap_baud_sum_0_target" rtlNet="baud_sum" bitWidth="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="limit.baud_sum" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="1255.5" y="1148.5" width="104.0" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="tap_baud_sum_1_target" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="2441.5" y="1102" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="tap_baud_sum_1" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1">
+          <mxGeometry x="2439.5" y="1127" width="6" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_sum_1" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=none;" parent="1" edge="1" source="tap_baud_sum_0" target="tap_baud_sum_1" rtlNet="baud_sum" bitWidth="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tap_baud_sum_1_branch" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=none;" parent="1" edge="1" source="tap_baud_sum_1" target="tap_baud_sum_1_target" rtlNet="baud_sum" bitWidth="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="counter.baud_sum" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="2379.0" y="1148.5" width="127.0" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="rail_baud_sum_tail" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;endArrow=none;" parent="1" edge="1" source="tap_baud_sum_1" target="rail_baud_sum_end" rtlNet="baud_sum" bitWidth="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="IN: pclk, presetn, soft_reset, write_baud, baud[15:0]" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="480" y="1276.0" width="343.0" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="OUT: tick" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=0;align=left;verticalAlign=middle;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="480" y="1308.0" width="70.984375" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

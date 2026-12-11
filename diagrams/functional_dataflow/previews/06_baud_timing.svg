@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3290" height="1396" viewBox="0 0 3290 1396"><rect width="100%" height="100%" fill="white"/>
+<rect x="1550.5" y="36.5" width="189.0" height="37" fill="white"/>
+<text x="1556.5" y="67.5" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#111111">baud_timing</text>
+<rect x="1486.015625" y="91.0" width="317.96875" height="24" fill="white"/>
+<text x="1492.015625" y="109.0" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#111111">KIẾN TRÚC CHỨC NĂNG / DATAFLOW</text>
+<rect x="2260" y="220" width="370" height="190" fill="white" stroke="#111111" stroke-width="1.6"/>
+<rect x="2324.5" y="300.5" width="241.0" height="29" fill="white"/>
+<text x="2330.5" y="323.5" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#111111">SO SÁNH / SINH TICK</text>
+<rect x="2158.0" y="234.0" width="88.0" height="22" fill="white"/>
+<text x="2168.0" y="250.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud_count</text>
+<rect x="2168.0" y="286.0" width="78.0" height="22" fill="white"/>
+<text x="2178.0" y="302.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud_limit</text>
+<rect x="2644" y="234.0" width="35.0" height="22" fill="white"/>
+<text x="2646" y="250.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">tick</text>
+<rect x="1370" y="220" width="370" height="190" fill="white" stroke="#111111" stroke-width="1.6"/>
+<rect x="1439.0" y="300.5" width="232.0" height="29" fill="white"/>
+<text x="1445.0" y="323.5" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#111111">TÍNH NGƯỠNG CHIA</text>
+<rect x="1312.0" y="234.0" width="44.0" height="22" fill="white"/>
+<text x="1322.0" y="250.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud</text>
+<rect x="1275.0" y="286.0" width="81.0" height="22" fill="white"/>
+<text x="1285.0" y="302.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud_sum</text>
+<rect x="1754" y="234.0" width="78.0" height="22" fill="white"/>
+<text x="1756" y="250.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud_limit</text>
+<rect x="1370" y="560" width="370" height="224" fill="white" stroke="#111111" stroke-width="1.6"/>
+<rect x="1411.5" y="657.5" width="287.0" height="29" fill="white"/>
+<text x="1417.5" y="680.5" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#111111">ĐẾM / TÍCH LŨY PHÂN SỐ</text>
+<rect x="1275.0" y="574.0" width="81.0" height="22" fill="white"/>
+<text x="1285.0" y="590.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud_sum</text>
+<rect x="1321.0" y="626.0" width="35.0" height="22" fill="white"/>
+<text x="1331.0" y="642.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">tick</text>
+<rect x="1273.0" y="678.0" width="83.0" height="22" fill="white"/>
+<text x="1283.0" y="694.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">write_baud</text>
+<rect x="1754" y="574.0" width="88.0" height="22" fill="white"/>
+<text x="1756" y="590.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud_count</text>
+<rect x="1754" y="626.0" width="76.0" height="22" fill="white"/>
+<text x="1756" y="642.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud_acc</text>
+<polyline points="1462.5,828 1462.5,784" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1462.5,784 1457.5,794 1467.5,794" fill="#111111"/>
+<rect x="1433.0" y="840.0" width="59.0" height="22" fill="white"/>
+<text x="1439.0" y="856.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">pclk / 1</text>
+<polyline points="1555.0,828 1555.0,784" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1555.0,784 1550.0,794 1560.0,794" fill="#111111"/>
+<rect x="1514.5" y="840.0" width="81.0" height="22" fill="white"/>
+<text x="1520.5" y="856.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">presetn / 1</text>
+<polyline points="1647.5,828 1647.5,784" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1647.5,784 1642.5,794 1652.5,794" fill="#111111"/>
+<rect x="1599.0" y="840.0" width="97.0" height="22" fill="white"/>
+<text x="1605.0" y="856.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">soft_reset / 1</text>
+<rect x="480" y="220" width="370" height="190" fill="white" stroke="#111111" stroke-width="1.6"/>
+<rect x="537.5" y="300.5" width="255.0" height="29" fill="white"/>
+<text x="543.5" y="323.5" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#111111">CỘNG PHÂN SỐ BAUD</text>
+<rect x="422.0" y="234.0" width="44.0" height="22" fill="white"/>
+<text x="432.0" y="250.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud</text>
+<rect x="390.0" y="286.0" width="76.0" height="22" fill="white"/>
+<text x="400.0" y="302.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud_acc</text>
+<rect x="864" y="234.0" width="81.0" height="22" fill="white"/>
+<text x="866" y="250.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">baud_sum</text>
+<polyline points="1740,602 2000.0,602 2000.0,262 2260,262" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="2260,262 2250,257 2250,267" fill="#111111"/>
+<path d="M1995.0,437.0L2005.0,427.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="1986.0" y="442.0" width="28.0" height="22" fill="white"/>
+<text x="1992.0" y="458.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">12</text>
+<polyline points="300,262 480,262" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="480,262 470,257 470,267" fill="#111111"/>
+<path d="M331.0,267.0L341.0,257.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="322.0" y="272.0" width="28.0" height="22" fill="white"/>
+<text x="328.0" y="288.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">16</text>
+<path d="M300,256V268" stroke="#111111"/>
+<polyline points="1190,262 1370,262" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1370,262 1360,257 1360,267" fill="#111111"/>
+<path d="M1221.0,267.0L1231.0,257.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="1212.0" y="272.0" width="28.0" height="22" fill="white"/>
+<text x="1218.0" y="288.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">16</text>
+<path d="M1190,256V268" stroke="#111111"/>
+<polyline points="1740,654 1920,654" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1920,654 1910,649 1910,659" fill="#111111"/>
+<path d="M1879.0,659.0L1889.0,649.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="1874.0" y="664.0" width="20.0" height="22" fill="white"/>
+<text x="1880.0" y="680.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">4</text>
+<path d="M1920,648V660" stroke="#111111"/>
+<polyline points="300,314 480,314" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="480,314 470,309 470,319" fill="#111111"/>
+<path d="M331.0,319.0L341.0,309.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="326.0" y="324.0" width="20.0" height="22" fill="white"/>
+<text x="332.0" y="340.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">4</text>
+<path d="M300,308V320" stroke="#111111"/>
+<polyline points="850,262 1030,262" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1030,262 1020,257 1020,267" fill="#111111"/>
+<path d="M989.0,267.0L999.0,257.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="984.0" y="272.0" width="20.0" height="22" fill="white"/>
+<text x="990.0" y="288.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">5</text>
+<path d="M1030,256V268" stroke="#111111"/>
+<polyline points="1190,314 1370,314" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1370,314 1360,309 1360,319" fill="#111111"/>
+<path d="M1221.0,319.0L1231.0,309.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="1216.0" y="324.0" width="20.0" height="22" fill="white"/>
+<text x="1222.0" y="340.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">5</text>
+<path d="M1190,308V320" stroke="#111111"/>
+<polyline points="1190,602 1370,602" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1370,602 1360,597 1360,607" fill="#111111"/>
+<path d="M1221.0,607.0L1231.0,597.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="1216.0" y="612.0" width="20.0" height="22" fill="white"/>
+<text x="1222.0" y="628.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">5</text>
+<path d="M1190,596V608" stroke="#111111"/>
+<polyline points="2630,262 2810,262" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="2810,262 2800,257 2800,267" fill="#111111"/>
+<path d="M2769.0,267.0L2779.0,257.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="2764.0" y="272.0" width="20.0" height="22" fill="white"/>
+<text x="2770.0" y="288.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">1</text>
+<path d="M2810,256V268" stroke="#111111"/>
+<polyline points="1190,654 1370,654" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1370,654 1360,649 1360,659" fill="#111111"/>
+<path d="M1221.0,659.0L1231.0,649.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="1216.0" y="664.0" width="20.0" height="22" fill="white"/>
+<text x="1222.0" y="680.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">1</text>
+<path d="M1190,648V660" stroke="#111111"/>
+<polyline points="1190,706 1370,706" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1370,706 1360,701 1360,711" fill="#111111"/>
+<path d="M1221.0,711.0L1231.0,701.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="1216.0" y="716.0" width="20.0" height="22" fill="white"/>
+<text x="1222.0" y="732.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">1</text>
+<path d="M1190,700V712" stroke="#111111"/>
+<polyline points="1740,262 1920,262" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1920,262 1910,257 1910,267" fill="#111111"/>
+<path d="M1879.0,267.0L1889.0,257.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="1870.0" y="272.0" width="28.0" height="22" fill="white"/>
+<text x="1876.0" y="288.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">12</text>
+<path d="M1920,256V268" stroke="#111111"/>
+<polyline points="2080,314 2260,314" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="2260,314 2250,309 2250,319" fill="#111111"/>
+<path d="M2111.0,319.0L2121.0,309.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="2102.0" y="324.0" width="28.0" height="22" fill="white"/>
+<text x="2108.0" y="340.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">12</text>
+<path d="M2080,308V320" stroke="#111111"/>
+<rect x="478" y="922.0" width="204.0" height="24" fill="white"/>
+<text x="480" y="940.0" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#111111">TÍN HIỆU DÙNG CHUNG</text>
+<rect x="478" y="972.5" width="122.0" height="23" fill="white"/>
+<text x="480" y="989.5" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#111111">baud  ←  baud</text>
+<circle cx="1307.5" cy="1014" r="3" fill="#111111"/>
+<polyline points="480,1014 1307.5,1014" fill="none" stroke="#111111" stroke-width="1.5"/>
+<path d="M888.75,1019.0L898.75,1009.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="879.75" y="1024.0" width="28.0" height="22" fill="white"/>
+<text x="885.75" y="1040.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">16</text>
+<polyline points="1307.5,1014 1307.5,987" fill="none" stroke="#111111" stroke-width="1.5"/>
+<rect x="1270.0" y="1031.5" width="75.0" height="21" fill="white"/>
+<text x="1276.0" y="1046.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#111111">sum.baud</text>
+<circle cx="2442.5" cy="1014" r="3" fill="#111111"/>
+<polyline points="1307.5,1014 2442.5,1014" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polyline points="2442.5,1014 2442.5,987" fill="none" stroke="#111111" stroke-width="1.5"/>
+<rect x="2406.0" y="1031.5" width="73.0" height="21" fill="white"/>
+<text x="2412.0" y="1046.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#111111">limit.baud</text>
+<polyline points="2442.5,1014 3110,1014" fill="none" stroke="#111111" stroke-width="1.5"/>
+<rect x="478" y="1088.5" width="243.0" height="23" fill="white"/>
+<text x="480" y="1105.5" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#111111">baud_sum  ←  sum.baud_sum</text>
+<circle cx="1307.5" cy="1130" r="3" fill="#111111"/>
+<polyline points="480,1130 1307.5,1130" fill="none" stroke="#111111" stroke-width="1.5"/>
+<path d="M888.75,1135.0L898.75,1125.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="883.75" y="1140.0" width="20.0" height="22" fill="white"/>
+<text x="889.75" y="1156.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">5</text>
+<polyline points="1307.5,1130 1307.5,1103" fill="none" stroke="#111111" stroke-width="1.5"/>
+<rect x="1253.5" y="1147.5" width="108.0" height="21" fill="white"/>
+<text x="1259.5" y="1162.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#111111">limit.baud_sum</text>
+<circle cx="2442.5" cy="1130" r="3" fill="#111111"/>
+<polyline points="1307.5,1130 2442.5,1130" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polyline points="2442.5,1130 2442.5,1103" fill="none" stroke="#111111" stroke-width="1.5"/>
+<rect x="2377.0" y="1147.5" width="131.0" height="21" fill="white"/>
+<text x="2383.0" y="1162.5" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#111111">counter.baud_sum</text>
+<polyline points="2442.5,1130 3110,1130" fill="none" stroke="#111111" stroke-width="1.5"/>
+<rect x="478" y="1275.0" width="347.0" height="22" fill="white"/>
+<text x="480" y="1291.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">IN: pclk, presetn, soft_reset, write_baud, baud[15:0]</text>
+<rect x="478" y="1307.0" width="74.984375" height="22" fill="white"/>
+<text x="480" y="1323.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">OUT: tick</text>
+</svg>

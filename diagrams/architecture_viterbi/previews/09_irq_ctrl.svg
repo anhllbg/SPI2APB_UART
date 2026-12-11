@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2304" height="1044" viewBox="0 0 2304 1044" role="img" aria-labelledby="title desc"><title id="title">irq_ctrl</title><desc id="desc">Functional architecture derived from RTL, connected orthogonal wires with bus-width ticks.</desc><rect width="100%" height="100%" fill="white"/>
+<rect x="384" y="96" width="1536" height="852" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="1152" y="132" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#000">irq_ctrl</text>
+<rect x="636" y="180" width="1032" height="468" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="9 7"/>
+<text x="648" y="207" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#000">NGẮT MỨC</text>
+<polyline points="384,240 636,240 636,324 672,324" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,324 664,320 664,328" fill="black"/>
+<polyline points="1008,324 1296,324" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1296,324 1288,320 1288,328" fill="black"/>
+<polyline points="384,384 624,384 624,468 672,468" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,468 664,464 664,472" fill="black"/>
+<polyline points="1632,324 1884,324 1884,240 1920,240" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1920,240 1912,236 1912,244" fill="black"/>
+<polyline points="384,420 600,420 600,504 672,504" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,504 664,500 664,508" fill="black"/>
+<polyline points="384,348 612,348 612,432 672,432" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,432 664,428 664,436" fill="black"/>
+<polyline points="384,768 1404,768 1404,432" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1404,432 1400,440 1408,440" fill="black"/>
+<polyline points="384,828 1524,828 1524,432" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1524,432 1520,440 1528,440" fill="black"/>
+<polyline points="384,312 624,312 624,372 636,372 636,396 672,396" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,396 664,392 664,400" fill="black"/>
+<polyline points="384,888 840,888 840,612" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="840,612 836,620 844,620" fill="black"/>
+<polyline points="384,276 612,276 612,336 636,336 636,360 672,360" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,360 664,356 664,364" fill="black"/>
+<circle cx="624" cy="336" r="5" fill="white"/><path d="M624,330V342" stroke="black" fill="none"/><path d="M618,336A6,6 0 0 1 630,336" stroke="black" fill="none"/>
+<circle cx="612" cy="384" r="5" fill="white"/><path d="M612,378V390" stroke="black" fill="none"/><path d="M606,384A6,6 0 0 1 618,384" stroke="black" fill="none"/>
+<circle cx="624" cy="432" r="5" fill="white"/><path d="M624,426V438" stroke="black" fill="none"/><path d="M618,432A6,6 0 0 1 630,432" stroke="black" fill="none"/>
+<circle cx="840" cy="828" r="5" fill="white"/><path d="M840,822V834" stroke="black" fill="none"/><path d="M834,828A6,6 0 0 1 846,828" stroke="black" fill="none"/>
+<circle cx="612" cy="312" r="5" fill="white"/><path d="M612,306V318" stroke="black" fill="none"/><path d="M606,312A6,6 0 0 1 618,312" stroke="black" fill="none"/>
+<circle cx="840" cy="768" r="5" fill="white"/><path d="M840,762V774" stroke="black" fill="none"/><path d="M834,768A6,6 0 0 1 846,768" stroke="black" fill="none"/>
+<rect x="672" y="240" width="336" height="372" fill="white" stroke="#000000" stroke-width="1.5"/>
+<text x="840" y="267" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">IRQ MASK / OR / CLEAR</text>
+<polyline points="672,300 1008,300" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="684" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">ier</text>
+<circle cx="672" cy="324" r="2" fill="black"/>
+<text x="684" y="365" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">tx_done</text>
+<circle cx="672" cy="360" r="2" fill="black"/>
+<text x="684" y="401" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">rx_done</text>
+<circle cx="672" cy="396" r="2" fill="black"/>
+<text x="684" y="437" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">parity_err</text>
+<circle cx="672" cy="432" r="2" fill="black"/>
+<text x="684" y="473" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">frame_err</text>
+<circle cx="672" cy="468" r="2" fill="black"/>
+<text x="684" y="509" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">overrun</text>
+<circle cx="672" cy="504" r="2" fill="black"/>
+<text x="996" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">D:irq</text>
+<circle cx="1008" cy="324" r="2" fill="black"/>
+<text x="840" y="602" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">soft_reset</text>
+<circle cx="840" cy="612" r="2" fill="black"/>
+<rect x="1296" y="240" width="336" height="192" fill="white" stroke="#000000" stroke-width="1.5"/>
+<text x="1464" y="267" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">IRQ</text>
+<text x="1464" y="289" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">1 DFF</text>
+<polyline points="1296,300 1632,300" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="1308" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">D</text>
+<circle cx="1296" cy="324" r="2" fill="black"/>
+<text x="1620" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">Q: irq</text>
+<circle cx="1632" cy="324" r="2" fill="black"/>
+<polyline points="1396,432 1404,420 1412,432" fill="none" stroke="#000000" stroke-width="1.5"/>
+<text x="1404" y="422" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">pclk</text>
+<circle cx="1404" cy="432" r="2" fill="black"/>
+<text x="1524" y="422" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">presetn</text>
+<circle cx="1524" cy="432" r="2" fill="black"/>
+<polyline points="505,245 515,235" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="494" y="212" width="32" height="20" fill="white"/>
+<text x="510" y="227" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">3</text>
+<polyline points="1147,329 1157,319" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1136" y="296" width="32" height="20" fill="white"/>
+<text x="1152" y="311" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="499,389 509,379" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="488" y="356" width="32" height="20" fill="white"/>
+<text x="504" y="371" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1753,329 1763,319" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1742" y="296" width="32" height="20" fill="white"/>
+<text x="1758" y="311" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="487,425 497,415" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="476" y="392" width="32" height="20" fill="white"/>
+<text x="492" y="407" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="493,353 503,343" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="482" y="320" width="32" height="20" fill="white"/>
+<text x="498" y="335" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="889,773 899,763" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="878" y="740" width="32" height="20" fill="white"/>
+<text x="894" y="755" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="949,833 959,823" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="938" y="800" width="32" height="20" fill="white"/>
+<text x="954" y="815" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="499,317 509,307" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="488" y="284" width="32" height="20" fill="white"/>
+<text x="504" y="299" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="607,893 617,883" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="596" y="860" width="32" height="20" fill="white"/>
+<text x="612" y="875" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="493,281 503,271" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="482" y="248" width="32" height="20" fill="white"/>
+<text x="498" y="263" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="96,768 384,768" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,773 338.600,763" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="756" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="756" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">pclk</text>
+<polygon points="384,768 376,764 376,772" fill="black"/>
+<polyline points="96,828 384,828" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,833 338.600,823" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="816" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="816" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">presetn</text>
+<polygon points="384,828 376,824 376,832" fill="black"/>
+<polyline points="96,888 384,888" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,893 338.600,883" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="876" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="876" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">soft_reset</text>
+<polygon points="384,888 376,884 376,892" fill="black"/>
+<polyline points="96,240 384,240" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,245 338.600,235" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="228" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">3</text>
+<text x="196.800" y="228" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">ier</text>
+<polygon points="384,240 376,236 376,244" fill="black"/>
+<polyline points="96,276 384,276" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,281 338.600,271" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="264" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="264" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">tx_done</text>
+<polygon points="384,276 376,272 376,280" fill="black"/>
+<polyline points="96,312 384,312" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,317 338.600,307" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="300" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="300" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">rx_done</text>
+<polygon points="384,312 376,308 376,316" fill="black"/>
+<polyline points="96,348 384,348" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,353 338.600,343" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="336" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="336" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">parity_err</text>
+<polygon points="384,348 376,344 376,352" fill="black"/>
+<polyline points="96,384 384,384" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,389 338.600,379" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="372" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="372" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">frame_err</text>
+<polygon points="384,384 376,380 376,388" fill="black"/>
+<polyline points="96,420 384,420" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,425 338.600,415" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="408" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="408" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">overrun</text>
+<polygon points="384,420 376,416 376,424" fill="black"/>
+<polyline points="1920,240 2208,240" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="1965.400,245 1975.400,235" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="1970.400" y="228" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="2107.200" y="228" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">irq</text>
+<polygon points="2208,240 2200,236 2200,244" fill="black"/>
+</svg>

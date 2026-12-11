@@ -1,0 +1,7740 @@
+{
+  "status": "PASS",
+  "source_sha256": {
+    "apb_regs.v": "6a7ff940607cfaba352970e0ba6fe2ccd401047a34b70fe56640807a5229c407",
+    "apb_uart.v": "02a0c63a6d23618ac313d6bd7656dd4ddf010605557c48fd6d13dadf1e2f0eb7",
+    "apb_uart_core.v": "3191f18343981ca91dfb1726f636bd2adaacf081562734f44873a11c1b51d1fd",
+    "baud_timing.v": "ed9ca7082f1156c5aaf119087f8f5299c36e37f3d6c689d34ee63ae84f822bda",
+    "irq_ctrl.v": "34170c23c3b95724e809cb6ee070b61417d7a1ebe3f52c13930da08ec4c0f651",
+    "rts_ctrl.v": "86432cfa525d045bcaee79e7404e77963c485a616bf1beb2cd4f5b7f84c2c9f6",
+    "spi2apb.v": "78696e5295c9858d8a0635c2a2388a6455fb8855f7a9ff4b4fc779186263e41b",
+    "sync_2ff.v": "d72e5d78b19c91f00edc7f22f3689664efee14dc89f3e846c3d1aa7b221e774f",
+    "tt_um_hust_apb_uart.v": "5f9ab71cc2ac5411af0e69968c105eb19778bf0b1e6adf9298d46ba34c5ac741",
+    "uart_rx.v": "0f8883e751e923f9c346cbb27fe24a58e8ea1239ff23f00e9c03c9d8dda1cd94",
+    "uart_tx.v": "85a204527b8921f06bc30c6dcae882b7e876bd5417f35ea3b8c15ec9227e458f"
+  },
+  "specification": {
+    "path": "C:\\Engineering\\TKS_EDABK\\Bao_cao\\Huong_dan\\HD-APB-UART-tuong-tac.html",
+    "sha256": "c39ba342c7776988cb239b03de69a5430c60976f04dd8b4d3ed4960cd583e52f",
+    "revision": "1.1 / 01-11-2026"
+  },
+  "style": "Centered functional titles; all signal labels outside; direct forward dataflow, named net aliases for returns/dense routes, shared distribution rails below.",
+  "alias_scope": "Names apply only within each page. Same net label and same width means the same electrical net. Bottom taps connect by these labels to block terminals.",
+  "pages": [
+    {
+      "module": "tt_um_hust_apb_uart",
+      "functional_blocks": 6,
+      "rtl_ports": 8,
+      "nets": {
+        "zero_8": {
+          "width": 8,
+          "source": [
+            "constant",
+            "zero_8"
+          ],
+          "sinks": [
+            [
+              "@",
+              "uio_out"
+            ],
+            [
+              "@",
+              "uio_oe"
+            ]
+          ]
+        },
+        "clk": {
+          "width": 1,
+          "source": [
+            "@",
+            "clk"
+          ],
+          "sinks": [
+            [
+              "bridge",
+              "pclk"
+            ],
+            [
+              "core",
+              "pclk"
+            ]
+          ]
+        },
+        "rst_n": {
+          "width": 1,
+          "source": [
+            "@",
+            "rst_n"
+          ],
+          "sinks": [
+            [
+              "bridge",
+              "presetn"
+            ],
+            [
+              "core",
+              "presetn"
+            ]
+          ]
+        },
+        "ui_in[2]": {
+          "width": 1,
+          "source": [
+            "pin_in",
+            "ui_in[2]"
+          ],
+          "sinks": [
+            [
+              "bridge",
+              "spi_cs_n"
+            ]
+          ]
+        },
+        "ui_in[3]": {
+          "width": 1,
+          "source": [
+            "pin_in",
+            "ui_in[3]"
+          ],
+          "sinks": [
+            [
+              "bridge",
+              "spi_sclk"
+            ]
+          ]
+        },
+        "ui_in[4]": {
+          "width": 1,
+          "source": [
+            "pin_in",
+            "ui_in[4]"
+          ],
+          "sinks": [
+            [
+              "bridge",
+              "spi_mosi"
+            ]
+          ]
+        },
+        "prdata": {
+          "width": 32,
+          "source": [
+            "core",
+            "prdata"
+          ],
+          "sinks": [
+            [
+              "bridge",
+              "prdata"
+            ]
+          ]
+        },
+        "pready": {
+          "width": 1,
+          "source": [
+            "core",
+            "pready"
+          ],
+          "sinks": [
+            [
+              "bridge",
+              "pready"
+            ]
+          ]
+        },
+        "pslverr": {
+          "width": 1,
+          "source": [
+            "core",
+            "pslverr"
+          ],
+          "sinks": [
+            [
+              "bridge",
+              "pslverr"
+            ]
+          ]
+        },
+        "psel": {
+          "width": 1,
+          "source": [
+            "bridge",
+            "psel"
+          ],
+          "sinks": [
+            [
+              "core",
+              "psel"
+            ]
+          ]
+        },
+        "penable": {
+          "width": 1,
+          "source": [
+            "bridge",
+            "penable"
+          ],
+          "sinks": [
+            [
+              "core",
+              "penable"
+            ]
+          ]
+        },
+        "pwrite": {
+          "width": 1,
+          "source": [
+            "bridge",
+            "pwrite"
+          ],
+          "sinks": [
+            [
+              "core",
+              "pwrite"
+            ]
+          ]
+        },
+        "paddr": {
+          "width": 12,
+          "source": [
+            "bridge",
+            "paddr"
+          ],
+          "sinks": [
+            [
+              "core",
+              "paddr"
+            ]
+          ]
+        },
+        "pstrb": {
+          "width": 4,
+          "source": [
+            "bridge",
+            "pstrb"
+          ],
+          "sinks": [
+            [
+              "core",
+              "pstrb"
+            ]
+          ]
+        },
+        "pwdata": {
+          "width": 32,
+          "source": [
+            "bridge",
+            "pwdata"
+          ],
+          "sinks": [
+            [
+              "core",
+              "pwdata"
+            ]
+          ]
+        },
+        "ui_in[0]": {
+          "width": 1,
+          "source": [
+            "pin_in",
+            "ui_in[0]"
+          ],
+          "sinks": [
+            [
+              "core",
+              "rx"
+            ]
+          ]
+        },
+        "ui_in[1]": {
+          "width": 1,
+          "source": [
+            "pin_in",
+            "ui_in[1]"
+          ],
+          "sinks": [
+            [
+              "core",
+              "cts_n"
+            ]
+          ]
+        },
+        "ui_in": {
+          "width": 8,
+          "source": [
+            "@",
+            "ui_in"
+          ],
+          "sinks": [
+            [
+              "pin_in",
+              "ui_in"
+            ]
+          ]
+        },
+        "ui_in[7:5]": {
+          "width": 3,
+          "source": [
+            "pin_in",
+            "ui_in[7:5]"
+          ],
+          "sinks": [
+            [
+              "unused",
+              "ui_in[7:5]"
+            ]
+          ]
+        },
+        "uio_in": {
+          "width": 8,
+          "source": [
+            "@",
+            "uio_in"
+          ],
+          "sinks": [
+            [
+              "unused",
+              "uio_in"
+            ]
+          ]
+        },
+        "ena": {
+          "width": 1,
+          "source": [
+            "@",
+            "ena"
+          ],
+          "sinks": [
+            [
+              "unused",
+              "ena"
+            ]
+          ]
+        },
+        "uo_out[0]": {
+          "width": 1,
+          "source": [
+            "core",
+            "tx"
+          ],
+          "sinks": [
+            [
+              "pin_out",
+              "uo_out[0]"
+            ]
+          ]
+        },
+        "uo_out[1]": {
+          "width": 1,
+          "source": [
+            "core",
+            "rts_n"
+          ],
+          "sinks": [
+            [
+              "pin_out",
+              "uo_out[1]"
+            ]
+          ]
+        },
+        "uo_out[2]": {
+          "width": 1,
+          "source": [
+            "bridge",
+            "spi_miso"
+          ],
+          "sinks": [
+            [
+              "pin_out",
+              "uo_out[2]"
+            ]
+          ]
+        },
+        "uo_out[3]": {
+          "width": 1,
+          "source": [
+            "core",
+            "tx_done"
+          ],
+          "sinks": [
+            [
+              "pin_out",
+              "uo_out[3]"
+            ]
+          ]
+        },
+        "uo_out[4]": {
+          "width": 1,
+          "source": [
+            "core",
+            "rx_done"
+          ],
+          "sinks": [
+            [
+              "pin_out",
+              "uo_out[4]"
+            ]
+          ]
+        },
+        "uo_out[5]": {
+          "width": 1,
+          "source": [
+            "core",
+            "parity_err"
+          ],
+          "sinks": [
+            [
+              "pin_out",
+              "uo_out[5]"
+            ]
+          ]
+        },
+        "uo_out[6]": {
+          "width": 1,
+          "source": [
+            "core",
+            "irq"
+          ],
+          "sinks": [
+            [
+              "pin_out",
+              "uo_out[6]"
+            ]
+          ]
+        },
+        "uo_out[7]": {
+          "width": 1,
+          "source": [
+            "constant",
+            "zero_1"
+          ],
+          "sinks": [
+            [
+              "pin_out",
+              "uo_out[7]"
+            ]
+          ]
+        },
+        "uo_out": {
+          "width": 8,
+          "source": [
+            "pin_out",
+            "uo_out"
+          ],
+          "sinks": [
+            [
+              "@",
+              "uo_out"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 0,
+      "bottom_shared_rails": {
+        "clk": {
+          "source": [
+            "@",
+            "clk"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "bridge",
+              "pclk"
+            ],
+            [
+              "core",
+              "pclk"
+            ]
+          ]
+        },
+        "rst_n": {
+          "source": [
+            "@",
+            "rst_n"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "bridge",
+              "presetn"
+            ],
+            [
+              "core",
+              "presetn"
+            ]
+          ]
+        }
+      },
+      "direct_channels": [
+        "pwdata",
+        "paddr"
+      ],
+      "aliases": [
+        {
+          "net": "zero_8",
+          "width": 8,
+          "endpoint": [
+            "constant",
+            "zero_8"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_0"
+        },
+        {
+          "net": "zero_8",
+          "width": 8,
+          "endpoint": [
+            "@",
+            "uio_out"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "zero_8",
+          "width": 8,
+          "endpoint": [
+            "@",
+            "uio_oe"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "clk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "clk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rst_n",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rst_n"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "ui_in[2]",
+          "width": 1,
+          "endpoint": [
+            "pin_in",
+            "ui_in[2]"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_5"
+        },
+        {
+          "net": "ui_in[2]",
+          "width": 1,
+          "endpoint": [
+            "bridge",
+            "spi_cs_n"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_6"
+        },
+        {
+          "net": "ui_in[3]",
+          "width": 1,
+          "endpoint": [
+            "pin_in",
+            "ui_in[3]"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_7"
+        },
+        {
+          "net": "ui_in[3]",
+          "width": 1,
+          "endpoint": [
+            "bridge",
+            "spi_sclk"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_8"
+        },
+        {
+          "net": "ui_in[4]",
+          "width": 1,
+          "endpoint": [
+            "pin_in",
+            "ui_in[4]"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_9"
+        },
+        {
+          "net": "ui_in[4]",
+          "width": 1,
+          "endpoint": [
+            "bridge",
+            "spi_mosi"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_10"
+        },
+        {
+          "net": "prdata",
+          "width": 32,
+          "endpoint": [
+            "core",
+            "prdata"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_11"
+        },
+        {
+          "net": "prdata",
+          "width": 32,
+          "endpoint": [
+            "bridge",
+            "prdata"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_12"
+        },
+        {
+          "net": "pready",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "pready"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_13"
+        },
+        {
+          "net": "pready",
+          "width": 1,
+          "endpoint": [
+            "bridge",
+            "pready"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_14"
+        },
+        {
+          "net": "pslverr",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "pslverr"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_15"
+        },
+        {
+          "net": "pslverr",
+          "width": 1,
+          "endpoint": [
+            "bridge",
+            "pslverr"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_16"
+        },
+        {
+          "net": "psel",
+          "width": 1,
+          "endpoint": [
+            "bridge",
+            "psel"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_17"
+        },
+        {
+          "net": "psel",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "psel"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_18"
+        },
+        {
+          "net": "penable",
+          "width": 1,
+          "endpoint": [
+            "bridge",
+            "penable"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_19"
+        },
+        {
+          "net": "penable",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "penable"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_20"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "bridge",
+            "pwrite"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_21"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "pwrite"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_22"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "bridge",
+            "pstrb"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_23"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "core",
+            "pstrb"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_24"
+        },
+        {
+          "net": "ui_in[0]",
+          "width": 1,
+          "endpoint": [
+            "pin_in",
+            "ui_in[0]"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_25"
+        },
+        {
+          "net": "ui_in[0]",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "rx"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_26"
+        },
+        {
+          "net": "ui_in[1]",
+          "width": 1,
+          "endpoint": [
+            "pin_in",
+            "ui_in[1]"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_27"
+        },
+        {
+          "net": "ui_in[1]",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "cts_n"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_28"
+        },
+        {
+          "net": "ui_in",
+          "width": 8,
+          "endpoint": [
+            "@",
+            "ui_in"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "ui_in",
+          "width": 8,
+          "endpoint": [
+            "pin_in",
+            "ui_in"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_30"
+        },
+        {
+          "net": "ui_in[7:5]",
+          "width": 3,
+          "endpoint": [
+            "pin_in",
+            "ui_in[7:5]"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_31"
+        },
+        {
+          "net": "ui_in[7:5]",
+          "width": 3,
+          "endpoint": [
+            "unused",
+            "ui_in[7:5]"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_32"
+        },
+        {
+          "net": "uio_in",
+          "width": 8,
+          "endpoint": [
+            "@",
+            "uio_in"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "uio_in",
+          "width": 8,
+          "endpoint": [
+            "unused",
+            "uio_in"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_34"
+        },
+        {
+          "net": "ena",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "ena"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "ena",
+          "width": 1,
+          "endpoint": [
+            "unused",
+            "ena"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_36"
+        },
+        {
+          "net": "uo_out[0]",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "tx"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_37"
+        },
+        {
+          "net": "uo_out[0]",
+          "width": 1,
+          "endpoint": [
+            "pin_out",
+            "uo_out[0]"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_38"
+        },
+        {
+          "net": "uo_out[1]",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "rts_n"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_39"
+        },
+        {
+          "net": "uo_out[1]",
+          "width": 1,
+          "endpoint": [
+            "pin_out",
+            "uo_out[1]"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_40"
+        },
+        {
+          "net": "uo_out[2]",
+          "width": 1,
+          "endpoint": [
+            "bridge",
+            "spi_miso"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_41"
+        },
+        {
+          "net": "uo_out[2]",
+          "width": 1,
+          "endpoint": [
+            "pin_out",
+            "uo_out[2]"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_42"
+        },
+        {
+          "net": "uo_out[3]",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "tx_done"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_43"
+        },
+        {
+          "net": "uo_out[3]",
+          "width": 1,
+          "endpoint": [
+            "pin_out",
+            "uo_out[3]"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_44"
+        },
+        {
+          "net": "uo_out[4]",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "rx_done"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_45"
+        },
+        {
+          "net": "uo_out[4]",
+          "width": 1,
+          "endpoint": [
+            "pin_out",
+            "uo_out[4]"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_46"
+        },
+        {
+          "net": "uo_out[5]",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "parity_err"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_47"
+        },
+        {
+          "net": "uo_out[5]",
+          "width": 1,
+          "endpoint": [
+            "pin_out",
+            "uo_out[5]"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_48"
+        },
+        {
+          "net": "uo_out[6]",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "irq"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_49"
+        },
+        {
+          "net": "uo_out[6]",
+          "width": 1,
+          "endpoint": [
+            "pin_out",
+            "uo_out[6]"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_50"
+        },
+        {
+          "net": "uo_out[7]",
+          "width": 1,
+          "endpoint": [
+            "constant",
+            "zero_1"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_51"
+        },
+        {
+          "net": "uo_out[7]",
+          "width": 1,
+          "endpoint": [
+            "pin_out",
+            "uo_out[7]"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_52"
+        },
+        {
+          "net": "uo_out",
+          "width": 8,
+          "endpoint": [
+            "pin_out",
+            "uo_out"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_53"
+        },
+        {
+          "net": "uo_out",
+          "width": 8,
+          "endpoint": [
+            "@",
+            "uo_out"
+          ],
+          "role": "module_output"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    },
+    {
+      "module": "apb_uart",
+      "functional_blocks": 2,
+      "rtl_ports": 16,
+      "nets": {
+        "pclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "sinks": [
+            [
+              "core",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "width": 1,
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "sinks": [
+            [
+              "core",
+              "presetn"
+            ]
+          ]
+        },
+        "psel": {
+          "width": 1,
+          "source": [
+            "@",
+            "psel"
+          ],
+          "sinks": [
+            [
+              "core",
+              "psel"
+            ]
+          ]
+        },
+        "penable": {
+          "width": 1,
+          "source": [
+            "@",
+            "penable"
+          ],
+          "sinks": [
+            [
+              "core",
+              "penable"
+            ]
+          ]
+        },
+        "pwrite": {
+          "width": 1,
+          "source": [
+            "@",
+            "pwrite"
+          ],
+          "sinks": [
+            [
+              "core",
+              "pwrite"
+            ]
+          ]
+        },
+        "paddr": {
+          "width": 12,
+          "source": [
+            "@",
+            "paddr"
+          ],
+          "sinks": [
+            [
+              "core",
+              "paddr"
+            ]
+          ]
+        },
+        "pstrb": {
+          "width": 4,
+          "source": [
+            "@",
+            "pstrb"
+          ],
+          "sinks": [
+            [
+              "core",
+              "pstrb"
+            ]
+          ]
+        },
+        "pwdata": {
+          "width": 32,
+          "source": [
+            "@",
+            "pwdata"
+          ],
+          "sinks": [
+            [
+              "core",
+              "pwdata"
+            ]
+          ]
+        },
+        "rx": {
+          "width": 1,
+          "source": [
+            "@",
+            "rx"
+          ],
+          "sinks": [
+            [
+              "core",
+              "rx"
+            ]
+          ]
+        },
+        "cts_n": {
+          "width": 1,
+          "source": [
+            "@",
+            "cts_n"
+          ],
+          "sinks": [
+            [
+              "core",
+              "cts_n"
+            ]
+          ]
+        },
+        "tx_done": {
+          "width": 1,
+          "source": [
+            "core",
+            "tx_done"
+          ],
+          "sinks": [
+            [
+              "status_sink",
+              "tx_done"
+            ]
+          ]
+        },
+        "rx_done": {
+          "width": 1,
+          "source": [
+            "core",
+            "rx_done"
+          ],
+          "sinks": [
+            [
+              "status_sink",
+              "rx_done"
+            ]
+          ]
+        },
+        "parity_err": {
+          "width": 1,
+          "source": [
+            "core",
+            "parity_err"
+          ],
+          "sinks": [
+            [
+              "status_sink",
+              "parity_err"
+            ]
+          ]
+        },
+        "pready": {
+          "width": 1,
+          "source": [
+            "core",
+            "pready"
+          ],
+          "sinks": [
+            [
+              "@",
+              "pready"
+            ]
+          ]
+        },
+        "pslverr": {
+          "width": 1,
+          "source": [
+            "core",
+            "pslverr"
+          ],
+          "sinks": [
+            [
+              "@",
+              "pslverr"
+            ]
+          ]
+        },
+        "prdata": {
+          "width": 32,
+          "source": [
+            "core",
+            "prdata"
+          ],
+          "sinks": [
+            [
+              "@",
+              "prdata"
+            ]
+          ]
+        },
+        "tx": {
+          "width": 1,
+          "source": [
+            "core",
+            "tx"
+          ],
+          "sinks": [
+            [
+              "@",
+              "tx"
+            ]
+          ]
+        },
+        "rts_n": {
+          "width": 1,
+          "source": [
+            "core",
+            "rts_n"
+          ],
+          "sinks": [
+            [
+              "@",
+              "rts_n"
+            ]
+          ]
+        },
+        "irq": {
+          "width": 1,
+          "source": [
+            "core",
+            "irq"
+          ],
+          "sinks": [
+            [
+              "@",
+              "irq"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 0,
+      "bottom_shared_rails": {},
+      "direct_channels": [],
+      "aliases": [
+        {
+          "net": "pclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "presetn",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "presetn"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "psel",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "psel"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "psel",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "psel"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_3"
+        },
+        {
+          "net": "penable",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "penable"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "penable",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "penable"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_5"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pwrite"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "pwrite"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_7"
+        },
+        {
+          "net": "paddr",
+          "width": 12,
+          "endpoint": [
+            "@",
+            "paddr"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "paddr",
+          "width": 12,
+          "endpoint": [
+            "core",
+            "paddr"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_9"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "@",
+            "pstrb"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "core",
+            "pstrb"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_11"
+        },
+        {
+          "net": "pwdata",
+          "width": 32,
+          "endpoint": [
+            "@",
+            "pwdata"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pwdata",
+          "width": 32,
+          "endpoint": [
+            "core",
+            "pwdata"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_13"
+        },
+        {
+          "net": "rx",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "rx"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_15"
+        },
+        {
+          "net": "cts_n",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "cts_n"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "cts_n",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "cts_n"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_17"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "tx_done"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_18"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "status_sink",
+            "tx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_19"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "rx_done"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_20"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "status_sink",
+            "rx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_21"
+        },
+        {
+          "net": "parity_err",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "parity_err"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_22"
+        },
+        {
+          "net": "parity_err",
+          "width": 1,
+          "endpoint": [
+            "status_sink",
+            "parity_err"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_23"
+        },
+        {
+          "net": "pready",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "pready"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_24"
+        },
+        {
+          "net": "pready",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pready"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "pslverr",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "pslverr"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_26"
+        },
+        {
+          "net": "pslverr",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pslverr"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "prdata",
+          "width": 32,
+          "endpoint": [
+            "core",
+            "prdata"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_28"
+        },
+        {
+          "net": "prdata",
+          "width": 32,
+          "endpoint": [
+            "@",
+            "prdata"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "tx",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "tx"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_30"
+        },
+        {
+          "net": "tx",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "tx"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "rts_n",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "rts_n"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_32"
+        },
+        {
+          "net": "rts_n",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rts_n"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "irq",
+          "width": 1,
+          "endpoint": [
+            "core",
+            "irq"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_34"
+        },
+        {
+          "net": "irq",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "irq"
+          ],
+          "role": "module_output"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    },
+    {
+      "module": "apb_uart_core",
+      "functional_blocks": 9,
+      "rtl_ports": 19,
+      "nets": {
+        "pclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "sinks": [
+            [
+              "u_rx_sync",
+              "pclk"
+            ],
+            [
+              "u_cts_sync",
+              "pclk"
+            ],
+            [
+              "u_apb_regs",
+              "pclk"
+            ],
+            [
+              "u_baud_timing",
+              "pclk"
+            ],
+            [
+              "u_uart_tx",
+              "pclk"
+            ],
+            [
+              "u_uart_rx",
+              "pclk"
+            ],
+            [
+              "u_irq_ctrl",
+              "pclk"
+            ],
+            [
+              "u_rts_ctrl",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "width": 1,
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "sinks": [
+            [
+              "u_rx_sync",
+              "presetn"
+            ],
+            [
+              "u_cts_sync",
+              "presetn"
+            ],
+            [
+              "u_apb_regs",
+              "presetn"
+            ],
+            [
+              "u_baud_timing",
+              "presetn"
+            ],
+            [
+              "u_uart_tx",
+              "presetn"
+            ],
+            [
+              "u_uart_rx",
+              "presetn"
+            ],
+            [
+              "u_irq_ctrl",
+              "presetn"
+            ],
+            [
+              "u_rts_ctrl",
+              "presetn"
+            ]
+          ]
+        },
+        "rx": {
+          "width": 1,
+          "source": [
+            "@",
+            "rx"
+          ],
+          "sinks": [
+            [
+              "u_rx_sync",
+              "din"
+            ]
+          ]
+        },
+        "cts_n": {
+          "width": 1,
+          "source": [
+            "@",
+            "cts_n"
+          ],
+          "sinks": [
+            [
+              "u_cts_sync",
+              "din"
+            ]
+          ]
+        },
+        "psel": {
+          "width": 1,
+          "source": [
+            "@",
+            "psel"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "psel"
+            ]
+          ]
+        },
+        "penable": {
+          "width": 1,
+          "source": [
+            "@",
+            "penable"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "penable"
+            ]
+          ]
+        },
+        "pwrite": {
+          "width": 1,
+          "source": [
+            "@",
+            "pwrite"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "pwrite"
+            ]
+          ]
+        },
+        "paddr": {
+          "width": 12,
+          "source": [
+            "@",
+            "paddr"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "paddr"
+            ]
+          ]
+        },
+        "pstrb": {
+          "width": 4,
+          "source": [
+            "@",
+            "pstrb"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "pstrb"
+            ]
+          ]
+        },
+        "pwdata": {
+          "width": 32,
+          "source": [
+            "@",
+            "pwdata"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "pwdata"
+            ]
+          ]
+        },
+        "tx_done": {
+          "width": 1,
+          "source": [
+            "u_uart_tx",
+            "tx_done"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "tx_done"
+            ],
+            [
+              "u_irq_ctrl",
+              "tx_done"
+            ],
+            [
+              "@",
+              "tx_done"
+            ]
+          ]
+        },
+        "rx_busy": {
+          "width": 1,
+          "source": [
+            "u_uart_rx",
+            "rx_busy"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "rx_busy"
+            ]
+          ]
+        },
+        "rx_complete": {
+          "width": 1,
+          "source": [
+            "u_uart_rx",
+            "rx_complete"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "rx_complete"
+            ]
+          ]
+        },
+        "rx_shift": {
+          "width": 8,
+          "source": [
+            "u_uart_rx",
+            "rx_shift"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "rx_shift"
+            ]
+          ]
+        },
+        "rx_parity_bad": {
+          "width": 1,
+          "source": [
+            "u_uart_rx",
+            "rx_parity_bad"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "rx_parity_bad"
+            ]
+          ]
+        },
+        "rx_frame_bad": {
+          "width": 1,
+          "source": [
+            "u_uart_rx",
+            "rx_frame_bad"
+          ],
+          "sinks": [
+            [
+              "u_apb_regs",
+              "rx_frame_bad"
+            ]
+          ]
+        },
+        "soft_reset": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "soft_reset"
+          ],
+          "sinks": [
+            [
+              "u_baud_timing",
+              "soft_reset"
+            ],
+            [
+              "u_uart_tx",
+              "soft_reset"
+            ],
+            [
+              "u_uart_rx",
+              "soft_reset"
+            ],
+            [
+              "u_irq_ctrl",
+              "soft_reset"
+            ]
+          ]
+        },
+        "write_baud": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "write_baud"
+          ],
+          "sinks": [
+            [
+              "u_baud_timing",
+              "write_baud"
+            ],
+            [
+              "u_uart_rx",
+              "write_baud"
+            ]
+          ]
+        },
+        "baud": {
+          "width": 16,
+          "source": [
+            "u_apb_regs",
+            "baud"
+          ],
+          "sinks": [
+            [
+              "u_baud_timing",
+              "baud"
+            ]
+          ]
+        },
+        "tick": {
+          "width": 1,
+          "source": [
+            "u_baud_timing",
+            "tick"
+          ],
+          "sinks": [
+            [
+              "u_uart_tx",
+              "tick"
+            ],
+            [
+              "u_uart_rx",
+              "tick"
+            ]
+          ]
+        },
+        "start_tx": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "start_tx"
+          ],
+          "sinks": [
+            [
+              "u_uart_tx",
+              "start_tx"
+            ]
+          ]
+        },
+        "cts_sync": {
+          "width": 1,
+          "source": [
+            "u_cts_sync",
+            "dout"
+          ],
+          "sinks": [
+            [
+              "u_uart_tx",
+              "cts_sync"
+            ]
+          ]
+        },
+        "tx_data": {
+          "width": 8,
+          "source": [
+            "u_apb_regs",
+            "tx_data"
+          ],
+          "sinks": [
+            [
+              "u_uart_tx",
+              "tx_data"
+            ]
+          ]
+        },
+        "cfg": {
+          "width": 7,
+          "source": [
+            "u_apb_regs",
+            "cfg"
+          ],
+          "sinks": [
+            [
+              "u_uart_tx",
+              "cfg"
+            ],
+            [
+              "u_uart_rx",
+              "cfg"
+            ],
+            [
+              "slice_cfg",
+              "cfg"
+            ]
+          ]
+        },
+        "rx_sync": {
+          "width": 1,
+          "source": [
+            "u_rx_sync",
+            "dout"
+          ],
+          "sinks": [
+            [
+              "u_uart_rx",
+              "rx_sync"
+            ]
+          ]
+        },
+        "write_cfg": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "write_cfg"
+          ],
+          "sinks": [
+            [
+              "u_uart_rx",
+              "write_cfg"
+            ]
+          ]
+        },
+        "ier": {
+          "width": 3,
+          "source": [
+            "u_apb_regs",
+            "ier"
+          ],
+          "sinks": [
+            [
+              "u_irq_ctrl",
+              "ier"
+            ]
+          ]
+        },
+        "rx_done": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "rx_done"
+          ],
+          "sinks": [
+            [
+              "u_irq_ctrl",
+              "rx_done"
+            ],
+            [
+              "u_rts_ctrl",
+              "rx_done"
+            ],
+            [
+              "@",
+              "rx_done"
+            ]
+          ]
+        },
+        "parity_err": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "parity_err"
+          ],
+          "sinks": [
+            [
+              "u_irq_ctrl",
+              "parity_err"
+            ],
+            [
+              "@",
+              "parity_err"
+            ]
+          ]
+        },
+        "frame_err": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "frame_err"
+          ],
+          "sinks": [
+            [
+              "u_irq_ctrl",
+              "frame_err"
+            ]
+          ]
+        },
+        "overrun": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "overrun"
+          ],
+          "sinks": [
+            [
+              "u_irq_ctrl",
+              "overrun"
+            ]
+          ]
+        },
+        "reset_hold": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "reset_hold"
+          ],
+          "sinks": [
+            [
+              "u_rts_ctrl",
+              "reset_hold"
+            ]
+          ]
+        },
+        "cfg[6]": {
+          "width": 1,
+          "source": [
+            "slice_cfg",
+            "cfg[6]"
+          ],
+          "sinks": [
+            [
+              "u_rts_ctrl",
+              "rx_dis"
+            ]
+          ]
+        },
+        "pready": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "pready"
+          ],
+          "sinks": [
+            [
+              "@",
+              "pready"
+            ]
+          ]
+        },
+        "pslverr": {
+          "width": 1,
+          "source": [
+            "u_apb_regs",
+            "pslverr"
+          ],
+          "sinks": [
+            [
+              "@",
+              "pslverr"
+            ]
+          ]
+        },
+        "prdata": {
+          "width": 32,
+          "source": [
+            "u_apb_regs",
+            "prdata"
+          ],
+          "sinks": [
+            [
+              "@",
+              "prdata"
+            ]
+          ]
+        },
+        "tx": {
+          "width": 1,
+          "source": [
+            "u_uart_tx",
+            "tx"
+          ],
+          "sinks": [
+            [
+              "@",
+              "tx"
+            ]
+          ]
+        },
+        "rts_n": {
+          "width": 1,
+          "source": [
+            "u_rts_ctrl",
+            "rts_n"
+          ],
+          "sinks": [
+            [
+              "@",
+              "rts_n"
+            ]
+          ]
+        },
+        "irq": {
+          "width": 1,
+          "source": [
+            "u_irq_ctrl",
+            "irq"
+          ],
+          "sinks": [
+            [
+              "@",
+              "irq"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 0,
+      "bottom_shared_rails": {
+        "pclk": {
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "u_rx_sync",
+              "pclk"
+            ],
+            [
+              "u_cts_sync",
+              "pclk"
+            ],
+            [
+              "u_apb_regs",
+              "pclk"
+            ],
+            [
+              "u_baud_timing",
+              "pclk"
+            ],
+            [
+              "u_uart_tx",
+              "pclk"
+            ],
+            [
+              "u_uart_rx",
+              "pclk"
+            ],
+            [
+              "u_irq_ctrl",
+              "pclk"
+            ],
+            [
+              "u_rts_ctrl",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "u_rx_sync",
+              "presetn"
+            ],
+            [
+              "u_cts_sync",
+              "presetn"
+            ],
+            [
+              "u_apb_regs",
+              "presetn"
+            ],
+            [
+              "u_baud_timing",
+              "presetn"
+            ],
+            [
+              "u_uart_tx",
+              "presetn"
+            ],
+            [
+              "u_uart_rx",
+              "presetn"
+            ],
+            [
+              "u_irq_ctrl",
+              "presetn"
+            ],
+            [
+              "u_rts_ctrl",
+              "presetn"
+            ]
+          ]
+        },
+        "soft_reset": {
+          "source": [
+            "u_apb_regs",
+            "soft_reset"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "u_baud_timing",
+              "soft_reset"
+            ],
+            [
+              "u_uart_tx",
+              "soft_reset"
+            ],
+            [
+              "u_uart_rx",
+              "soft_reset"
+            ],
+            [
+              "u_irq_ctrl",
+              "soft_reset"
+            ]
+          ]
+        },
+        "cfg": {
+          "source": [
+            "u_apb_regs",
+            "cfg"
+          ],
+          "width": 7,
+          "sinks": [
+            [
+              "u_uart_tx",
+              "cfg"
+            ],
+            [
+              "u_uart_rx",
+              "cfg"
+            ],
+            [
+              "slice_cfg",
+              "cfg"
+            ]
+          ]
+        },
+        "rx_done": {
+          "source": [
+            "u_apb_regs",
+            "rx_done"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "u_irq_ctrl",
+              "rx_done"
+            ],
+            [
+              "u_rts_ctrl",
+              "rx_done"
+            ]
+          ]
+        },
+        "tick": {
+          "source": [
+            "u_baud_timing",
+            "tick"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "u_uart_tx",
+              "tick"
+            ],
+            [
+              "u_uart_rx",
+              "tick"
+            ]
+          ]
+        },
+        "tx_done": {
+          "source": [
+            "u_uart_tx",
+            "tx_done"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "u_apb_regs",
+              "tx_done"
+            ],
+            [
+              "u_irq_ctrl",
+              "tx_done"
+            ]
+          ]
+        },
+        "write_baud": {
+          "source": [
+            "u_apb_regs",
+            "write_baud"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "u_baud_timing",
+              "write_baud"
+            ],
+            [
+              "u_uart_rx",
+              "write_baud"
+            ]
+          ]
+        }
+      },
+      "direct_channels": [
+        "baud",
+        "tx_data",
+        "rx_sync"
+      ],
+      "aliases": [
+        {
+          "net": "pclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "presetn",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "presetn"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx",
+          "width": 1,
+          "endpoint": [
+            "u_rx_sync",
+            "din"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_3"
+        },
+        {
+          "net": "cts_n",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "cts_n"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "cts_n",
+          "width": 1,
+          "endpoint": [
+            "u_cts_sync",
+            "din"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_5"
+        },
+        {
+          "net": "psel",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "psel"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "psel",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "psel"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_7"
+        },
+        {
+          "net": "penable",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "penable"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "penable",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "penable"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_9"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pwrite"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "pwrite"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_11"
+        },
+        {
+          "net": "paddr",
+          "width": 12,
+          "endpoint": [
+            "@",
+            "paddr"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "paddr",
+          "width": 12,
+          "endpoint": [
+            "u_apb_regs",
+            "paddr"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_13"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "@",
+            "pstrb"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "u_apb_regs",
+            "pstrb"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_15"
+        },
+        {
+          "net": "pwdata",
+          "width": 32,
+          "endpoint": [
+            "@",
+            "pwdata"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pwdata",
+          "width": 32,
+          "endpoint": [
+            "u_apb_regs",
+            "pwdata"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_17"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "u_uart_tx",
+            "tx_done"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_18"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "tx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_19"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "u_irq_ctrl",
+            "tx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_20"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "tx_done"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "rx_busy",
+          "width": 1,
+          "endpoint": [
+            "u_uart_rx",
+            "rx_busy"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_22"
+        },
+        {
+          "net": "rx_busy",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "rx_busy"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_23"
+        },
+        {
+          "net": "rx_complete",
+          "width": 1,
+          "endpoint": [
+            "u_uart_rx",
+            "rx_complete"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_24"
+        },
+        {
+          "net": "rx_complete",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "rx_complete"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_25"
+        },
+        {
+          "net": "rx_shift",
+          "width": 8,
+          "endpoint": [
+            "u_uart_rx",
+            "rx_shift"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_26"
+        },
+        {
+          "net": "rx_shift",
+          "width": 8,
+          "endpoint": [
+            "u_apb_regs",
+            "rx_shift"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_27"
+        },
+        {
+          "net": "rx_parity_bad",
+          "width": 1,
+          "endpoint": [
+            "u_uart_rx",
+            "rx_parity_bad"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_28"
+        },
+        {
+          "net": "rx_parity_bad",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "rx_parity_bad"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_29"
+        },
+        {
+          "net": "rx_frame_bad",
+          "width": 1,
+          "endpoint": [
+            "u_uart_rx",
+            "rx_frame_bad"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_30"
+        },
+        {
+          "net": "rx_frame_bad",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "rx_frame_bad"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_31"
+        },
+        {
+          "net": "soft_reset",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "soft_reset"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_32"
+        },
+        {
+          "net": "write_baud",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "write_baud"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_33"
+        },
+        {
+          "net": "write_baud",
+          "width": 1,
+          "endpoint": [
+            "u_baud_timing",
+            "write_baud"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_34"
+        },
+        {
+          "net": "write_baud",
+          "width": 1,
+          "endpoint": [
+            "u_uart_rx",
+            "write_baud"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_35"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "u_baud_timing",
+            "tick"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_36"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "u_uart_tx",
+            "tick"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_37"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "u_uart_rx",
+            "tick"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_38"
+        },
+        {
+          "net": "start_tx",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "start_tx"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_39"
+        },
+        {
+          "net": "start_tx",
+          "width": 1,
+          "endpoint": [
+            "u_uart_tx",
+            "start_tx"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_40"
+        },
+        {
+          "net": "cts_sync",
+          "width": 1,
+          "endpoint": [
+            "u_cts_sync",
+            "dout"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_41"
+        },
+        {
+          "net": "cts_sync",
+          "width": 1,
+          "endpoint": [
+            "u_uart_tx",
+            "cts_sync"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_42"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "u_apb_regs",
+            "cfg"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_43"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "u_uart_tx",
+            "cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_44"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "u_uart_rx",
+            "cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_45"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "slice_cfg",
+            "cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_46"
+        },
+        {
+          "net": "write_cfg",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "write_cfg"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_47"
+        },
+        {
+          "net": "write_cfg",
+          "width": 1,
+          "endpoint": [
+            "u_uart_rx",
+            "write_cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_48"
+        },
+        {
+          "net": "ier",
+          "width": 3,
+          "endpoint": [
+            "u_apb_regs",
+            "ier"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_49"
+        },
+        {
+          "net": "ier",
+          "width": 3,
+          "endpoint": [
+            "u_irq_ctrl",
+            "ier"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_50"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "rx_done"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_51"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "u_irq_ctrl",
+            "rx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_52"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "u_rts_ctrl",
+            "rx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_53"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_done"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "parity_err",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "parity_err"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_55"
+        },
+        {
+          "net": "parity_err",
+          "width": 1,
+          "endpoint": [
+            "u_irq_ctrl",
+            "parity_err"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_56"
+        },
+        {
+          "net": "parity_err",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "parity_err"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "frame_err",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "frame_err"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_58"
+        },
+        {
+          "net": "frame_err",
+          "width": 1,
+          "endpoint": [
+            "u_irq_ctrl",
+            "frame_err"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_59"
+        },
+        {
+          "net": "overrun",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "overrun"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_60"
+        },
+        {
+          "net": "overrun",
+          "width": 1,
+          "endpoint": [
+            "u_irq_ctrl",
+            "overrun"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_61"
+        },
+        {
+          "net": "reset_hold",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "reset_hold"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_62"
+        },
+        {
+          "net": "reset_hold",
+          "width": 1,
+          "endpoint": [
+            "u_rts_ctrl",
+            "reset_hold"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_63"
+        },
+        {
+          "net": "cfg[6]",
+          "width": 1,
+          "endpoint": [
+            "slice_cfg",
+            "cfg[6]"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_64"
+        },
+        {
+          "net": "cfg[6]",
+          "width": 1,
+          "endpoint": [
+            "u_rts_ctrl",
+            "rx_dis"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_65"
+        },
+        {
+          "net": "pready",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "pready"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_66"
+        },
+        {
+          "net": "pready",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pready"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "pslverr",
+          "width": 1,
+          "endpoint": [
+            "u_apb_regs",
+            "pslverr"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_68"
+        },
+        {
+          "net": "pslverr",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pslverr"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "prdata",
+          "width": 32,
+          "endpoint": [
+            "u_apb_regs",
+            "prdata"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_70"
+        },
+        {
+          "net": "prdata",
+          "width": 32,
+          "endpoint": [
+            "@",
+            "prdata"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "tx",
+          "width": 1,
+          "endpoint": [
+            "u_uart_tx",
+            "tx"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_72"
+        },
+        {
+          "net": "tx",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "tx"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "rts_n",
+          "width": 1,
+          "endpoint": [
+            "u_rts_ctrl",
+            "rts_n"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_74"
+        },
+        {
+          "net": "rts_n",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rts_n"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "irq",
+          "width": 1,
+          "endpoint": [
+            "u_irq_ctrl",
+            "irq"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_76"
+        },
+        {
+          "net": "irq",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "irq"
+          ],
+          "role": "module_output"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    },
+    {
+      "module": "spi2apb",
+      "functional_blocks": 4,
+      "rtl_ports": 15,
+      "nets": {
+        "spi_cs_n": {
+          "width": 1,
+          "source": [
+            "@",
+            "spi_cs_n"
+          ],
+          "sinks": [
+            [
+              "sync",
+              "spi_cs_n"
+            ]
+          ]
+        },
+        "spi_mosi": {
+          "width": 1,
+          "source": [
+            "@",
+            "spi_mosi"
+          ],
+          "sinks": [
+            [
+              "sync",
+              "spi_mosi"
+            ]
+          ]
+        },
+        "spi_sclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "spi_sclk"
+          ],
+          "sinks": [
+            [
+              "sync",
+              "spi_sclk"
+            ]
+          ]
+        },
+        "pclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "sinks": [
+            [
+              "sync",
+              "pclk"
+            ],
+            [
+              "engine",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "width": 1,
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "sinks": [
+            [
+              "sync",
+              "presetn"
+            ],
+            [
+              "engine",
+              "presetn"
+            ]
+          ]
+        },
+        "bit_count": {
+          "width": 6,
+          "source": [
+            "engine",
+            "bit_count"
+          ],
+          "sinks": [
+            [
+              "index",
+              "bit_count"
+            ]
+          ]
+        },
+        "bus_state": {
+          "width": 2,
+          "source": [
+            "engine",
+            "bus_state"
+          ],
+          "sinks": [
+            [
+              "outputs",
+              "bus_state"
+            ]
+          ]
+        },
+        "cs_sync": {
+          "width": 1,
+          "source": [
+            "sync",
+            "cs_sync"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "cs_sync"
+            ],
+            [
+              "outputs",
+              "cs_sync"
+            ]
+          ]
+        },
+        "miso_bit": {
+          "width": 1,
+          "source": [
+            "engine",
+            "miso_bit"
+          ],
+          "sinks": [
+            [
+              "outputs",
+              "miso_bit"
+            ]
+          ]
+        },
+        "mosi_sync": {
+          "width": 1,
+          "source": [
+            "sync",
+            "mosi_sync"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "mosi_sync"
+            ]
+          ]
+        },
+        "paddr": {
+          "width": 12,
+          "source": [
+            "engine",
+            "paddr"
+          ],
+          "sinks": [
+            [
+              "@",
+              "paddr"
+            ]
+          ]
+        },
+        "prdata": {
+          "width": 32,
+          "source": [
+            "@",
+            "prdata"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "prdata"
+            ]
+          ]
+        },
+        "pready": {
+          "width": 1,
+          "source": [
+            "@",
+            "pready"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "pready"
+            ]
+          ]
+        },
+        "pslverr": {
+          "width": 1,
+          "source": [
+            "@",
+            "pslverr"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "pslverr"
+            ]
+          ]
+        },
+        "pwdata": {
+          "width": 32,
+          "source": [
+            "engine",
+            "pwdata"
+          ],
+          "sinks": [
+            [
+              "@",
+              "pwdata"
+            ]
+          ]
+        },
+        "pwrite": {
+          "width": 1,
+          "source": [
+            "engine",
+            "pwrite"
+          ],
+          "sinks": [
+            [
+              "outputs",
+              "pwrite"
+            ],
+            [
+              "@",
+              "pwrite"
+            ]
+          ]
+        },
+        "response_index": {
+          "width": 5,
+          "source": [
+            "index",
+            "response_index"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "response_index"
+            ]
+          ]
+        },
+        "sclk_prev": {
+          "width": 1,
+          "source": [
+            "sync",
+            "sclk_prev"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "sclk_prev"
+            ]
+          ]
+        },
+        "sclk_sync": {
+          "width": 1,
+          "source": [
+            "sync",
+            "sclk_sync"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "sclk_sync"
+            ]
+          ]
+        },
+        "spi_miso": {
+          "width": 1,
+          "source": [
+            "outputs",
+            "spi_miso"
+          ],
+          "sinks": [
+            [
+              "@",
+              "spi_miso"
+            ]
+          ]
+        },
+        "psel": {
+          "width": 1,
+          "source": [
+            "outputs",
+            "psel"
+          ],
+          "sinks": [
+            [
+              "@",
+              "psel"
+            ]
+          ]
+        },
+        "penable": {
+          "width": 1,
+          "source": [
+            "outputs",
+            "penable"
+          ],
+          "sinks": [
+            [
+              "@",
+              "penable"
+            ]
+          ]
+        },
+        "pstrb": {
+          "width": 4,
+          "source": [
+            "outputs",
+            "pstrb"
+          ],
+          "sinks": [
+            [
+              "@",
+              "pstrb"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 20,
+      "bottom_shared_rails": {
+        "pclk": {
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "sync",
+              "pclk"
+            ],
+            [
+              "engine",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "sync",
+              "presetn"
+            ],
+            [
+              "engine",
+              "presetn"
+            ]
+          ]
+        },
+        "cs_sync": {
+          "source": [
+            "sync",
+            "cs_sync"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "engine",
+              "cs_sync"
+            ],
+            [
+              "outputs",
+              "cs_sync"
+            ]
+          ]
+        }
+      },
+      "direct_channels": [
+        "bus_state",
+        "mosi_sync"
+      ],
+      "aliases": [
+        {
+          "net": "spi_cs_n",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "spi_cs_n"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "spi_cs_n",
+          "width": 1,
+          "endpoint": [
+            "sync",
+            "spi_cs_n"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_1"
+        },
+        {
+          "net": "spi_mosi",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "spi_mosi"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "spi_mosi",
+          "width": 1,
+          "endpoint": [
+            "sync",
+            "spi_mosi"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_3"
+        },
+        {
+          "net": "spi_sclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "spi_sclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "spi_sclk",
+          "width": 1,
+          "endpoint": [
+            "sync",
+            "spi_sclk"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_5"
+        },
+        {
+          "net": "pclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "presetn",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "presetn"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "bit_count",
+          "width": 6,
+          "endpoint": [
+            "engine",
+            "bit_count"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_8"
+        },
+        {
+          "net": "bit_count",
+          "width": 6,
+          "endpoint": [
+            "index",
+            "bit_count"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_9"
+        },
+        {
+          "net": "cs_sync",
+          "width": 1,
+          "endpoint": [
+            "sync",
+            "cs_sync"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_10"
+        },
+        {
+          "net": "cs_sync",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "cs_sync"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_11"
+        },
+        {
+          "net": "cs_sync",
+          "width": 1,
+          "endpoint": [
+            "outputs",
+            "cs_sync"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_12"
+        },
+        {
+          "net": "miso_bit",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "miso_bit"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_13"
+        },
+        {
+          "net": "miso_bit",
+          "width": 1,
+          "endpoint": [
+            "outputs",
+            "miso_bit"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_14"
+        },
+        {
+          "net": "paddr",
+          "width": 12,
+          "endpoint": [
+            "engine",
+            "paddr"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_15"
+        },
+        {
+          "net": "paddr",
+          "width": 12,
+          "endpoint": [
+            "@",
+            "paddr"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "prdata",
+          "width": 32,
+          "endpoint": [
+            "@",
+            "prdata"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "prdata",
+          "width": 32,
+          "endpoint": [
+            "engine",
+            "prdata"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_18"
+        },
+        {
+          "net": "pready",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pready"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pready",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "pready"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_20"
+        },
+        {
+          "net": "pslverr",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pslverr"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pslverr",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "pslverr"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_22"
+        },
+        {
+          "net": "pwdata",
+          "width": 32,
+          "endpoint": [
+            "engine",
+            "pwdata"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_23"
+        },
+        {
+          "net": "pwdata",
+          "width": 32,
+          "endpoint": [
+            "@",
+            "pwdata"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "pwrite"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_25"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "outputs",
+            "pwrite"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_26"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pwrite"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "response_index",
+          "width": 5,
+          "endpoint": [
+            "index",
+            "response_index"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_28"
+        },
+        {
+          "net": "response_index",
+          "width": 5,
+          "endpoint": [
+            "engine",
+            "response_index"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_29"
+        },
+        {
+          "net": "sclk_prev",
+          "width": 1,
+          "endpoint": [
+            "sync",
+            "sclk_prev"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_30"
+        },
+        {
+          "net": "sclk_prev",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "sclk_prev"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_31"
+        },
+        {
+          "net": "sclk_sync",
+          "width": 1,
+          "endpoint": [
+            "sync",
+            "sclk_sync"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_32"
+        },
+        {
+          "net": "sclk_sync",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "sclk_sync"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_33"
+        },
+        {
+          "net": "spi_miso",
+          "width": 1,
+          "endpoint": [
+            "outputs",
+            "spi_miso"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_34"
+        },
+        {
+          "net": "spi_miso",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "spi_miso"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "psel",
+          "width": 1,
+          "endpoint": [
+            "outputs",
+            "psel"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_36"
+        },
+        {
+          "net": "psel",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "psel"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "penable",
+          "width": 1,
+          "endpoint": [
+            "outputs",
+            "penable"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_38"
+        },
+        {
+          "net": "penable",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "penable"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "outputs",
+            "pstrb"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_40"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "@",
+            "pstrb"
+          ],
+          "role": "module_output"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    },
+    {
+      "module": "apb_regs",
+      "functional_blocks": 4,
+      "rtl_ports": 30,
+      "nets": {
+        "baud": {
+          "width": 16,
+          "source": [
+            "ctrl",
+            "baud"
+          ],
+          "sinks": [
+            [
+              "access",
+              "baud"
+            ],
+            [
+              "read",
+              "baud"
+            ],
+            [
+              "@",
+              "baud"
+            ]
+          ]
+        },
+        "paddr": {
+          "width": 12,
+          "source": [
+            "@",
+            "paddr"
+          ],
+          "sinks": [
+            [
+              "access",
+              "paddr"
+            ],
+            [
+              "ctrl",
+              "paddr"
+            ],
+            [
+              "read",
+              "paddr"
+            ]
+          ]
+        },
+        "penable": {
+          "width": 1,
+          "source": [
+            "@",
+            "penable"
+          ],
+          "sinks": [
+            [
+              "access",
+              "penable"
+            ]
+          ]
+        },
+        "presetn": {
+          "width": 1,
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "sinks": [
+            [
+              "access",
+              "presetn"
+            ],
+            [
+              "ctrl",
+              "presetn"
+            ],
+            [
+              "rx",
+              "presetn"
+            ]
+          ]
+        },
+        "psel": {
+          "width": 1,
+          "source": [
+            "@",
+            "psel"
+          ],
+          "sinks": [
+            [
+              "access",
+              "psel"
+            ]
+          ]
+        },
+        "pstrb": {
+          "width": 4,
+          "source": [
+            "@",
+            "pstrb"
+          ],
+          "sinks": [
+            [
+              "access",
+              "pstrb"
+            ],
+            [
+              "ctrl",
+              "pstrb"
+            ]
+          ]
+        },
+        "pwdata": {
+          "width": 32,
+          "source": [
+            "@",
+            "pwdata"
+          ],
+          "sinks": [
+            [
+              "access",
+              "pwdata"
+            ],
+            [
+              "ctrl",
+              "pwdata"
+            ]
+          ]
+        },
+        "pwrite": {
+          "width": 1,
+          "source": [
+            "@",
+            "pwrite"
+          ],
+          "sinks": [
+            [
+              "access",
+              "pwrite"
+            ],
+            [
+              "read",
+              "pwrite"
+            ]
+          ]
+        },
+        "reset_hold": {
+          "width": 1,
+          "source": [
+            "ctrl",
+            "reset_hold"
+          ],
+          "sinks": [
+            [
+              "access",
+              "reset_hold"
+            ],
+            [
+              "@",
+              "reset_hold"
+            ]
+          ]
+        },
+        "rx_busy": {
+          "width": 1,
+          "source": [
+            "@",
+            "rx_busy"
+          ],
+          "sinks": [
+            [
+              "access",
+              "rx_busy"
+            ],
+            [
+              "read",
+              "rx_busy"
+            ]
+          ]
+        },
+        "tx_done": {
+          "width": 1,
+          "source": [
+            "@",
+            "tx_done"
+          ],
+          "sinks": [
+            [
+              "access",
+              "tx_done"
+            ],
+            [
+              "read",
+              "tx_done"
+            ]
+          ]
+        },
+        "baud_next": {
+          "width": 16,
+          "source": [
+            "access",
+            "baud_next"
+          ],
+          "sinks": [
+            [
+              "ctrl",
+              "baud_next"
+            ]
+          ]
+        },
+        "cfg": {
+          "width": 7,
+          "source": [
+            "ctrl",
+            "cfg"
+          ],
+          "sinks": [
+            [
+              "read",
+              "cfg"
+            ],
+            [
+              "@",
+              "cfg"
+            ]
+          ]
+        },
+        "ier": {
+          "width": 3,
+          "source": [
+            "ctrl",
+            "ier"
+          ],
+          "sinks": [
+            [
+              "read",
+              "ier"
+            ],
+            [
+              "@",
+              "ier"
+            ]
+          ]
+        },
+        "soft_reset": {
+          "width": 1,
+          "source": [
+            "access",
+            "soft_reset"
+          ],
+          "sinks": [
+            [
+              "ctrl",
+              "soft_reset"
+            ],
+            [
+              "rx",
+              "soft_reset"
+            ],
+            [
+              "@",
+              "soft_reset"
+            ]
+          ]
+        },
+        "tx_data": {
+          "width": 8,
+          "source": [
+            "ctrl",
+            "tx_data"
+          ],
+          "sinks": [
+            [
+              "read",
+              "tx_data"
+            ],
+            [
+              "@",
+              "tx_data"
+            ]
+          ]
+        },
+        "write_baud": {
+          "width": 1,
+          "source": [
+            "access",
+            "write_baud"
+          ],
+          "sinks": [
+            [
+              "ctrl",
+              "write_baud"
+            ],
+            [
+              "@",
+              "write_baud"
+            ]
+          ]
+        },
+        "write_cfg": {
+          "width": 1,
+          "source": [
+            "access",
+            "write_cfg"
+          ],
+          "sinks": [
+            [
+              "ctrl",
+              "write_cfg"
+            ],
+            [
+              "@",
+              "write_cfg"
+            ]
+          ]
+        },
+        "write_ok": {
+          "width": 1,
+          "source": [
+            "access",
+            "write_ok"
+          ],
+          "sinks": [
+            [
+              "ctrl",
+              "write_ok"
+            ]
+          ]
+        },
+        "pclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "sinks": [
+            [
+              "ctrl",
+              "pclk"
+            ],
+            [
+              "rx",
+              "pclk"
+            ]
+          ]
+        },
+        "frame_err": {
+          "width": 1,
+          "source": [
+            "rx",
+            "frame_err"
+          ],
+          "sinks": [
+            [
+              "read",
+              "frame_err"
+            ],
+            [
+              "@",
+              "frame_err"
+            ]
+          ]
+        },
+        "overrun": {
+          "width": 1,
+          "source": [
+            "rx",
+            "overrun"
+          ],
+          "sinks": [
+            [
+              "read",
+              "overrun"
+            ],
+            [
+              "@",
+              "overrun"
+            ]
+          ]
+        },
+        "parity_err": {
+          "width": 1,
+          "source": [
+            "rx",
+            "parity_err"
+          ],
+          "sinks": [
+            [
+              "read",
+              "parity_err"
+            ],
+            [
+              "@",
+              "parity_err"
+            ]
+          ]
+        },
+        "read_rx": {
+          "width": 1,
+          "source": [
+            "access",
+            "read_rx"
+          ],
+          "sinks": [
+            [
+              "rx",
+              "read_rx"
+            ]
+          ]
+        },
+        "rx_complete": {
+          "width": 1,
+          "source": [
+            "@",
+            "rx_complete"
+          ],
+          "sinks": [
+            [
+              "rx",
+              "rx_complete"
+            ]
+          ]
+        },
+        "rx_data": {
+          "width": 8,
+          "source": [
+            "rx",
+            "rx_data"
+          ],
+          "sinks": [
+            [
+              "read",
+              "rx_data"
+            ]
+          ]
+        },
+        "rx_done": {
+          "width": 1,
+          "source": [
+            "rx",
+            "rx_done"
+          ],
+          "sinks": [
+            [
+              "read",
+              "rx_done"
+            ],
+            [
+              "@",
+              "rx_done"
+            ]
+          ]
+        },
+        "rx_frame_bad": {
+          "width": 1,
+          "source": [
+            "@",
+            "rx_frame_bad"
+          ],
+          "sinks": [
+            [
+              "rx",
+              "rx_frame_bad"
+            ]
+          ]
+        },
+        "rx_parity_bad": {
+          "width": 1,
+          "source": [
+            "@",
+            "rx_parity_bad"
+          ],
+          "sinks": [
+            [
+              "rx",
+              "rx_parity_bad"
+            ]
+          ]
+        },
+        "rx_shift": {
+          "width": 8,
+          "source": [
+            "@",
+            "rx_shift"
+          ],
+          "sinks": [
+            [
+              "rx",
+              "rx_shift"
+            ]
+          ]
+        },
+        "access": {
+          "width": 1,
+          "source": [
+            "access",
+            "access"
+          ],
+          "sinks": [
+            [
+              "read",
+              "access"
+            ]
+          ]
+        },
+        "pready": {
+          "width": 1,
+          "source": [
+            "access",
+            "pready"
+          ],
+          "sinks": [
+            [
+              "@",
+              "pready"
+            ]
+          ]
+        },
+        "pslverr": {
+          "width": 1,
+          "source": [
+            "access",
+            "pslverr"
+          ],
+          "sinks": [
+            [
+              "@",
+              "pslverr"
+            ]
+          ]
+        },
+        "prdata": {
+          "width": 32,
+          "source": [
+            "read",
+            "prdata"
+          ],
+          "sinks": [
+            [
+              "@",
+              "prdata"
+            ]
+          ]
+        },
+        "start_tx": {
+          "width": 1,
+          "source": [
+            "access",
+            "start_tx"
+          ],
+          "sinks": [
+            [
+              "@",
+              "start_tx"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 19,
+      "bottom_shared_rails": {
+        "pclk": {
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "ctrl",
+              "pclk"
+            ],
+            [
+              "rx",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "access",
+              "presetn"
+            ],
+            [
+              "ctrl",
+              "presetn"
+            ],
+            [
+              "rx",
+              "presetn"
+            ]
+          ]
+        },
+        "soft_reset": {
+          "source": [
+            "access",
+            "soft_reset"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "ctrl",
+              "soft_reset"
+            ],
+            [
+              "rx",
+              "soft_reset"
+            ]
+          ]
+        },
+        "baud": {
+          "source": [
+            "ctrl",
+            "baud"
+          ],
+          "width": 16,
+          "sinks": [
+            [
+              "access",
+              "baud"
+            ],
+            [
+              "read",
+              "baud"
+            ]
+          ]
+        },
+        "paddr": {
+          "source": [
+            "@",
+            "paddr"
+          ],
+          "width": 12,
+          "sinks": [
+            [
+              "access",
+              "paddr"
+            ],
+            [
+              "ctrl",
+              "paddr"
+            ],
+            [
+              "read",
+              "paddr"
+            ]
+          ]
+        },
+        "pstrb": {
+          "source": [
+            "@",
+            "pstrb"
+          ],
+          "width": 4,
+          "sinks": [
+            [
+              "access",
+              "pstrb"
+            ],
+            [
+              "ctrl",
+              "pstrb"
+            ]
+          ]
+        },
+        "pwdata": {
+          "source": [
+            "@",
+            "pwdata"
+          ],
+          "width": 32,
+          "sinks": [
+            [
+              "access",
+              "pwdata"
+            ],
+            [
+              "ctrl",
+              "pwdata"
+            ]
+          ]
+        },
+        "pwrite": {
+          "source": [
+            "@",
+            "pwrite"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "access",
+              "pwrite"
+            ],
+            [
+              "read",
+              "pwrite"
+            ]
+          ]
+        },
+        "rx_busy": {
+          "source": [
+            "@",
+            "rx_busy"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "access",
+              "rx_busy"
+            ],
+            [
+              "read",
+              "rx_busy"
+            ]
+          ]
+        },
+        "tx_done": {
+          "source": [
+            "@",
+            "tx_done"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "access",
+              "tx_done"
+            ],
+            [
+              "read",
+              "tx_done"
+            ]
+          ]
+        }
+      },
+      "direct_channels": [
+        "baud_next",
+        "rx_data"
+      ],
+      "aliases": [
+        {
+          "net": "baud",
+          "width": 16,
+          "endpoint": [
+            "ctrl",
+            "baud"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_0"
+        },
+        {
+          "net": "baud",
+          "width": 16,
+          "endpoint": [
+            "access",
+            "baud"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_1"
+        },
+        {
+          "net": "baud",
+          "width": 16,
+          "endpoint": [
+            "read",
+            "baud"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_2"
+        },
+        {
+          "net": "baud",
+          "width": 16,
+          "endpoint": [
+            "@",
+            "baud"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "paddr",
+          "width": 12,
+          "endpoint": [
+            "@",
+            "paddr"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "paddr",
+          "width": 12,
+          "endpoint": [
+            "access",
+            "paddr"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_5"
+        },
+        {
+          "net": "paddr",
+          "width": 12,
+          "endpoint": [
+            "ctrl",
+            "paddr"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_6"
+        },
+        {
+          "net": "paddr",
+          "width": 12,
+          "endpoint": [
+            "read",
+            "paddr"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_7"
+        },
+        {
+          "net": "penable",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "penable"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "penable",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "penable"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_9"
+        },
+        {
+          "net": "presetn",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "presetn"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "psel",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "psel"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "psel",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "psel"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_12"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "@",
+            "pstrb"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "access",
+            "pstrb"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_14"
+        },
+        {
+          "net": "pstrb",
+          "width": 4,
+          "endpoint": [
+            "ctrl",
+            "pstrb"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_15"
+        },
+        {
+          "net": "pwdata",
+          "width": 32,
+          "endpoint": [
+            "@",
+            "pwdata"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pwdata",
+          "width": 32,
+          "endpoint": [
+            "access",
+            "pwdata"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_17"
+        },
+        {
+          "net": "pwdata",
+          "width": 32,
+          "endpoint": [
+            "ctrl",
+            "pwdata"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_18"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pwrite"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "pwrite"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_20"
+        },
+        {
+          "net": "pwrite",
+          "width": 1,
+          "endpoint": [
+            "read",
+            "pwrite"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_21"
+        },
+        {
+          "net": "reset_hold",
+          "width": 1,
+          "endpoint": [
+            "ctrl",
+            "reset_hold"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_22"
+        },
+        {
+          "net": "reset_hold",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "reset_hold"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_23"
+        },
+        {
+          "net": "reset_hold",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "reset_hold"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "rx_busy",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_busy"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx_busy",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "rx_busy"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_26"
+        },
+        {
+          "net": "rx_busy",
+          "width": 1,
+          "endpoint": [
+            "read",
+            "rx_busy"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_27"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "tx_done"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "tx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_29"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "read",
+            "tx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_30"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "ctrl",
+            "cfg"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_31"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "read",
+            "cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_32"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "@",
+            "cfg"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "ier",
+          "width": 3,
+          "endpoint": [
+            "ctrl",
+            "ier"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_34"
+        },
+        {
+          "net": "ier",
+          "width": 3,
+          "endpoint": [
+            "read",
+            "ier"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_35"
+        },
+        {
+          "net": "ier",
+          "width": 3,
+          "endpoint": [
+            "@",
+            "ier"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "soft_reset",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "soft_reset"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_37"
+        },
+        {
+          "net": "soft_reset",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "soft_reset"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "tx_data",
+          "width": 8,
+          "endpoint": [
+            "ctrl",
+            "tx_data"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_39"
+        },
+        {
+          "net": "tx_data",
+          "width": 8,
+          "endpoint": [
+            "read",
+            "tx_data"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_40"
+        },
+        {
+          "net": "tx_data",
+          "width": 8,
+          "endpoint": [
+            "@",
+            "tx_data"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "write_baud",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "write_baud"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_42"
+        },
+        {
+          "net": "write_baud",
+          "width": 1,
+          "endpoint": [
+            "ctrl",
+            "write_baud"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_43"
+        },
+        {
+          "net": "write_baud",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "write_baud"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "write_cfg",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "write_cfg"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_45"
+        },
+        {
+          "net": "write_cfg",
+          "width": 1,
+          "endpoint": [
+            "ctrl",
+            "write_cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_46"
+        },
+        {
+          "net": "write_cfg",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "write_cfg"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "write_ok",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "write_ok"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_48"
+        },
+        {
+          "net": "write_ok",
+          "width": 1,
+          "endpoint": [
+            "ctrl",
+            "write_ok"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_49"
+        },
+        {
+          "net": "pclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "frame_err",
+          "width": 1,
+          "endpoint": [
+            "rx",
+            "frame_err"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_51"
+        },
+        {
+          "net": "frame_err",
+          "width": 1,
+          "endpoint": [
+            "read",
+            "frame_err"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_52"
+        },
+        {
+          "net": "frame_err",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "frame_err"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "overrun",
+          "width": 1,
+          "endpoint": [
+            "rx",
+            "overrun"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_54"
+        },
+        {
+          "net": "overrun",
+          "width": 1,
+          "endpoint": [
+            "read",
+            "overrun"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_55"
+        },
+        {
+          "net": "overrun",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "overrun"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "parity_err",
+          "width": 1,
+          "endpoint": [
+            "rx",
+            "parity_err"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_57"
+        },
+        {
+          "net": "parity_err",
+          "width": 1,
+          "endpoint": [
+            "read",
+            "parity_err"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_58"
+        },
+        {
+          "net": "parity_err",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "parity_err"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "read_rx",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "read_rx"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_60"
+        },
+        {
+          "net": "read_rx",
+          "width": 1,
+          "endpoint": [
+            "rx",
+            "read_rx"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_61"
+        },
+        {
+          "net": "rx_complete",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_complete"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx_complete",
+          "width": 1,
+          "endpoint": [
+            "rx",
+            "rx_complete"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_63"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "rx",
+            "rx_done"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_64"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "read",
+            "rx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_65"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_done"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "rx_frame_bad",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_frame_bad"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx_frame_bad",
+          "width": 1,
+          "endpoint": [
+            "rx",
+            "rx_frame_bad"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_68"
+        },
+        {
+          "net": "rx_parity_bad",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_parity_bad"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx_parity_bad",
+          "width": 1,
+          "endpoint": [
+            "rx",
+            "rx_parity_bad"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_70"
+        },
+        {
+          "net": "rx_shift",
+          "width": 8,
+          "endpoint": [
+            "@",
+            "rx_shift"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx_shift",
+          "width": 8,
+          "endpoint": [
+            "rx",
+            "rx_shift"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_72"
+        },
+        {
+          "net": "access",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "access"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_73"
+        },
+        {
+          "net": "access",
+          "width": 1,
+          "endpoint": [
+            "read",
+            "access"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_74"
+        },
+        {
+          "net": "pready",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "pready"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_75"
+        },
+        {
+          "net": "pready",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pready"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "pslverr",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "pslverr"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_77"
+        },
+        {
+          "net": "pslverr",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pslverr"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "prdata",
+          "width": 32,
+          "endpoint": [
+            "read",
+            "prdata"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_79"
+        },
+        {
+          "net": "prdata",
+          "width": 32,
+          "endpoint": [
+            "@",
+            "prdata"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "start_tx",
+          "width": 1,
+          "endpoint": [
+            "access",
+            "start_tx"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_81"
+        },
+        {
+          "net": "start_tx",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "start_tx"
+          ],
+          "role": "module_output"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    },
+    {
+      "module": "baud_timing",
+      "functional_blocks": 4,
+      "rtl_ports": 6,
+      "nets": {
+        "baud": {
+          "width": 16,
+          "source": [
+            "@",
+            "baud"
+          ],
+          "sinks": [
+            [
+              "sum",
+              "baud"
+            ],
+            [
+              "limit",
+              "baud"
+            ]
+          ]
+        },
+        "baud_acc": {
+          "width": 4,
+          "source": [
+            "counter",
+            "baud_acc"
+          ],
+          "sinks": [
+            [
+              "sum",
+              "baud_acc"
+            ]
+          ]
+        },
+        "baud_sum": {
+          "width": 5,
+          "source": [
+            "sum",
+            "baud_sum"
+          ],
+          "sinks": [
+            [
+              "limit",
+              "baud_sum"
+            ],
+            [
+              "counter",
+              "baud_sum"
+            ]
+          ]
+        },
+        "baud_count": {
+          "width": 12,
+          "source": [
+            "counter",
+            "baud_count"
+          ],
+          "sinks": [
+            [
+              "compare",
+              "baud_count"
+            ]
+          ]
+        },
+        "soft_reset": {
+          "width": 1,
+          "source": [
+            "@",
+            "soft_reset"
+          ],
+          "sinks": [
+            [
+              "counter",
+              "soft_reset"
+            ]
+          ]
+        },
+        "tick": {
+          "width": 1,
+          "source": [
+            "compare",
+            "tick"
+          ],
+          "sinks": [
+            [
+              "counter",
+              "tick"
+            ],
+            [
+              "@",
+              "tick"
+            ]
+          ]
+        },
+        "write_baud": {
+          "width": 1,
+          "source": [
+            "@",
+            "write_baud"
+          ],
+          "sinks": [
+            [
+              "counter",
+              "write_baud"
+            ]
+          ]
+        },
+        "pclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "sinks": [
+            [
+              "counter",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "width": 1,
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "sinks": [
+            [
+              "counter",
+              "presetn"
+            ]
+          ]
+        },
+        "baud_limit": {
+          "width": 12,
+          "source": [
+            "limit",
+            "baud_limit"
+          ],
+          "sinks": [
+            [
+              "compare",
+              "baud_limit"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 4,
+      "bottom_shared_rails": {
+        "baud": {
+          "source": [
+            "@",
+            "baud"
+          ],
+          "width": 16,
+          "sinks": [
+            [
+              "sum",
+              "baud"
+            ],
+            [
+              "limit",
+              "baud"
+            ]
+          ]
+        },
+        "baud_sum": {
+          "source": [
+            "sum",
+            "baud_sum"
+          ],
+          "width": 5,
+          "sinks": [
+            [
+              "limit",
+              "baud_sum"
+            ],
+            [
+              "counter",
+              "baud_sum"
+            ]
+          ]
+        }
+      },
+      "direct_channels": [
+        "baud_count"
+      ],
+      "aliases": [
+        {
+          "net": "baud",
+          "width": 16,
+          "endpoint": [
+            "@",
+            "baud"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "baud",
+          "width": 16,
+          "endpoint": [
+            "sum",
+            "baud"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_1"
+        },
+        {
+          "net": "baud",
+          "width": 16,
+          "endpoint": [
+            "limit",
+            "baud"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_2"
+        },
+        {
+          "net": "baud_acc",
+          "width": 4,
+          "endpoint": [
+            "counter",
+            "baud_acc"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_3"
+        },
+        {
+          "net": "baud_acc",
+          "width": 4,
+          "endpoint": [
+            "sum",
+            "baud_acc"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_4"
+        },
+        {
+          "net": "baud_sum",
+          "width": 5,
+          "endpoint": [
+            "sum",
+            "baud_sum"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_5"
+        },
+        {
+          "net": "baud_sum",
+          "width": 5,
+          "endpoint": [
+            "limit",
+            "baud_sum"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_6"
+        },
+        {
+          "net": "baud_sum",
+          "width": 5,
+          "endpoint": [
+            "counter",
+            "baud_sum"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_7"
+        },
+        {
+          "net": "soft_reset",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "soft_reset"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "compare",
+            "tick"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_9"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "counter",
+            "tick"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_10"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "tick"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "write_baud",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "write_baud"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "write_baud",
+          "width": 1,
+          "endpoint": [
+            "counter",
+            "write_baud"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_13"
+        },
+        {
+          "net": "pclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "presetn",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "presetn"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "baud_limit",
+          "width": 12,
+          "endpoint": [
+            "limit",
+            "baud_limit"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_16"
+        },
+        {
+          "net": "baud_limit",
+          "width": 12,
+          "endpoint": [
+            "compare",
+            "baud_limit"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_17"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    },
+    {
+      "module": "uart_tx",
+      "functional_blocks": 3,
+      "rtl_ports": 10,
+      "nets": {
+        "cfg": {
+          "width": 7,
+          "source": [
+            "@",
+            "cfg"
+          ],
+          "sinks": [
+            [
+              "format",
+              "cfg"
+            ],
+            [
+              "engine",
+              "cfg"
+            ]
+          ]
+        },
+        "cts_sync": {
+          "width": 1,
+          "source": [
+            "@",
+            "cts_sync"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "cts_sync"
+            ]
+          ]
+        },
+        "last_bit": {
+          "width": 3,
+          "source": [
+            "format",
+            "last_bit"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "last_bit"
+            ]
+          ]
+        },
+        "soft_reset": {
+          "width": 1,
+          "source": [
+            "@",
+            "soft_reset"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "soft_reset"
+            ]
+          ]
+        },
+        "start_tx": {
+          "width": 1,
+          "source": [
+            "@",
+            "start_tx"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "start_tx"
+            ]
+          ]
+        },
+        "tick": {
+          "width": 1,
+          "source": [
+            "@",
+            "tick"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "tick"
+            ]
+          ]
+        },
+        "tx": {
+          "width": 1,
+          "source": [
+            "engine",
+            "tx"
+          ],
+          "sinks": [
+            [
+              "@",
+              "tx"
+            ]
+          ]
+        },
+        "tx_data": {
+          "width": 8,
+          "source": [
+            "@",
+            "tx_data"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "tx_data"
+            ]
+          ]
+        },
+        "tx_state": {
+          "width": 3,
+          "source": [
+            "engine",
+            "tx_state"
+          ],
+          "sinks": [
+            [
+              "done",
+              "tx_state"
+            ]
+          ]
+        },
+        "pclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "width": 1,
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "presetn"
+            ]
+          ]
+        },
+        "tx_done": {
+          "width": 1,
+          "source": [
+            "done",
+            "tx_done"
+          ],
+          "sinks": [
+            [
+              "@",
+              "tx_done"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 12,
+      "bottom_shared_rails": {
+        "cfg": {
+          "source": [
+            "@",
+            "cfg"
+          ],
+          "width": 7,
+          "sinks": [
+            [
+              "format",
+              "cfg"
+            ],
+            [
+              "engine",
+              "cfg"
+            ]
+          ]
+        }
+      },
+      "direct_channels": [
+        "last_bit",
+        "tx_state"
+      ],
+      "aliases": [
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "@",
+            "cfg"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "format",
+            "cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_1"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "engine",
+            "cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_2"
+        },
+        {
+          "net": "cts_sync",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "cts_sync"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "cts_sync",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "cts_sync"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_4"
+        },
+        {
+          "net": "soft_reset",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "soft_reset"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "start_tx",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "start_tx"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "start_tx",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "start_tx"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_7"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "tick"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "tick"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_9"
+        },
+        {
+          "net": "tx",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "tx"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_10"
+        },
+        {
+          "net": "tx",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "tx"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "tx_data",
+          "width": 8,
+          "endpoint": [
+            "@",
+            "tx_data"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "tx_data",
+          "width": 8,
+          "endpoint": [
+            "engine",
+            "tx_data"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_13"
+        },
+        {
+          "net": "pclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "presetn",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "presetn"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "done",
+            "tx_done"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_16"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "tx_done"
+          ],
+          "role": "module_output"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    },
+    {
+      "module": "uart_rx",
+      "functional_blocks": 4,
+      "rtl_ports": 13,
+      "nets": {
+        "cfg": {
+          "width": 7,
+          "source": [
+            "@",
+            "cfg"
+          ],
+          "sinks": [
+            [
+              "format",
+              "cfg"
+            ],
+            [
+              "engine",
+              "cfg"
+            ],
+            [
+              "status",
+              "cfg"
+            ]
+          ]
+        },
+        "last_bit": {
+          "width": 3,
+          "source": [
+            "format",
+            "last_bit"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "last_bit"
+            ]
+          ]
+        },
+        "rx_complete": {
+          "width": 1,
+          "source": [
+            "status",
+            "rx_complete"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "rx_complete"
+            ],
+            [
+              "@",
+              "rx_complete"
+            ]
+          ]
+        },
+        "rx_parity_bad": {
+          "width": 1,
+          "source": [
+            "engine",
+            "rx_parity_bad"
+          ],
+          "sinks": [
+            [
+              "@",
+              "rx_parity_bad"
+            ]
+          ]
+        },
+        "rx_phase": {
+          "width": 4,
+          "source": [
+            "engine",
+            "rx_phase"
+          ],
+          "sinks": [
+            [
+              "sample",
+              "rx_phase"
+            ]
+          ]
+        },
+        "rx_sample": {
+          "width": 1,
+          "source": [
+            "sample",
+            "rx_sample"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "rx_sample"
+            ],
+            [
+              "status",
+              "rx_sample"
+            ]
+          ]
+        },
+        "rx_second_stop": {
+          "width": 1,
+          "source": [
+            "engine",
+            "rx_second_stop"
+          ],
+          "sinks": [
+            [
+              "status",
+              "rx_second_stop"
+            ]
+          ]
+        },
+        "rx_shift": {
+          "width": 8,
+          "source": [
+            "engine",
+            "rx_shift"
+          ],
+          "sinks": [
+            [
+              "@",
+              "rx_shift"
+            ]
+          ]
+        },
+        "rx_state": {
+          "width": 3,
+          "source": [
+            "engine",
+            "rx_state"
+          ],
+          "sinks": [
+            [
+              "status",
+              "rx_state"
+            ]
+          ]
+        },
+        "rx_stop_bad": {
+          "width": 1,
+          "source": [
+            "engine",
+            "rx_stop_bad"
+          ],
+          "sinks": [
+            [
+              "status",
+              "rx_stop_bad"
+            ]
+          ]
+        },
+        "rx_sync": {
+          "width": 1,
+          "source": [
+            "@",
+            "rx_sync"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "rx_sync"
+            ],
+            [
+              "status",
+              "rx_sync"
+            ]
+          ]
+        },
+        "soft_reset": {
+          "width": 1,
+          "source": [
+            "@",
+            "soft_reset"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "soft_reset"
+            ]
+          ]
+        },
+        "tick": {
+          "width": 1,
+          "source": [
+            "@",
+            "tick"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "tick"
+            ],
+            [
+              "sample",
+              "tick"
+            ]
+          ]
+        },
+        "write_baud": {
+          "width": 1,
+          "source": [
+            "@",
+            "write_baud"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "write_baud"
+            ]
+          ]
+        },
+        "write_cfg": {
+          "width": 1,
+          "source": [
+            "@",
+            "write_cfg"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "write_cfg"
+            ]
+          ]
+        },
+        "pclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "width": 1,
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "sinks": [
+            [
+              "engine",
+              "presetn"
+            ]
+          ]
+        },
+        "rx_busy": {
+          "width": 1,
+          "source": [
+            "status",
+            "rx_busy"
+          ],
+          "sinks": [
+            [
+              "@",
+              "rx_busy"
+            ]
+          ]
+        },
+        "rx_frame_bad": {
+          "width": 1,
+          "source": [
+            "status",
+            "rx_frame_bad"
+          ],
+          "sinks": [
+            [
+              "@",
+              "rx_frame_bad"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 18,
+      "bottom_shared_rails": {
+        "cfg": {
+          "source": [
+            "@",
+            "cfg"
+          ],
+          "width": 7,
+          "sinks": [
+            [
+              "format",
+              "cfg"
+            ],
+            [
+              "engine",
+              "cfg"
+            ],
+            [
+              "status",
+              "cfg"
+            ]
+          ]
+        },
+        "rx_sample": {
+          "source": [
+            "sample",
+            "rx_sample"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "engine",
+              "rx_sample"
+            ],
+            [
+              "status",
+              "rx_sample"
+            ]
+          ]
+        },
+        "rx_sync": {
+          "source": [
+            "@",
+            "rx_sync"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "engine",
+              "rx_sync"
+            ],
+            [
+              "status",
+              "rx_sync"
+            ]
+          ]
+        },
+        "tick": {
+          "source": [
+            "@",
+            "tick"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "engine",
+              "tick"
+            ],
+            [
+              "sample",
+              "tick"
+            ]
+          ]
+        }
+      },
+      "direct_channels": [
+        "last_bit",
+        "rx_phase",
+        "rx_state"
+      ],
+      "aliases": [
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "@",
+            "cfg"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "format",
+            "cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_1"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "engine",
+            "cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_2"
+        },
+        {
+          "net": "cfg",
+          "width": 7,
+          "endpoint": [
+            "status",
+            "cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_3"
+        },
+        {
+          "net": "rx_complete",
+          "width": 1,
+          "endpoint": [
+            "status",
+            "rx_complete"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_4"
+        },
+        {
+          "net": "rx_complete",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "rx_complete"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_5"
+        },
+        {
+          "net": "rx_complete",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_complete"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "rx_parity_bad",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "rx_parity_bad"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_7"
+        },
+        {
+          "net": "rx_parity_bad",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_parity_bad"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "rx_sample",
+          "width": 1,
+          "endpoint": [
+            "sample",
+            "rx_sample"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_9"
+        },
+        {
+          "net": "rx_sample",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "rx_sample"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_10"
+        },
+        {
+          "net": "rx_sample",
+          "width": 1,
+          "endpoint": [
+            "status",
+            "rx_sample"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_11"
+        },
+        {
+          "net": "rx_second_stop",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "rx_second_stop"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_12"
+        },
+        {
+          "net": "rx_second_stop",
+          "width": 1,
+          "endpoint": [
+            "status",
+            "rx_second_stop"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_13"
+        },
+        {
+          "net": "rx_shift",
+          "width": 8,
+          "endpoint": [
+            "engine",
+            "rx_shift"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_14"
+        },
+        {
+          "net": "rx_shift",
+          "width": 8,
+          "endpoint": [
+            "@",
+            "rx_shift"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "rx_stop_bad",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "rx_stop_bad"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_16"
+        },
+        {
+          "net": "rx_stop_bad",
+          "width": 1,
+          "endpoint": [
+            "status",
+            "rx_stop_bad"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_17"
+        },
+        {
+          "net": "rx_sync",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_sync"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx_sync",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "rx_sync"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_19"
+        },
+        {
+          "net": "rx_sync",
+          "width": 1,
+          "endpoint": [
+            "status",
+            "rx_sync"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_20"
+        },
+        {
+          "net": "soft_reset",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "soft_reset"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "tick"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "tick"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_23"
+        },
+        {
+          "net": "tick",
+          "width": 1,
+          "endpoint": [
+            "sample",
+            "tick"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_24"
+        },
+        {
+          "net": "write_baud",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "write_baud"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "write_baud",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "write_baud"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_26"
+        },
+        {
+          "net": "write_cfg",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "write_cfg"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "write_cfg",
+          "width": 1,
+          "endpoint": [
+            "engine",
+            "write_cfg"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_28"
+        },
+        {
+          "net": "pclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "presetn",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "presetn"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx_busy",
+          "width": 1,
+          "endpoint": [
+            "status",
+            "rx_busy"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_31"
+        },
+        {
+          "net": "rx_busy",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_busy"
+          ],
+          "role": "module_output"
+        },
+        {
+          "net": "rx_frame_bad",
+          "width": 1,
+          "endpoint": [
+            "status",
+            "rx_frame_bad"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_33"
+        },
+        {
+          "net": "rx_frame_bad",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_frame_bad"
+          ],
+          "role": "module_output"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    },
+    {
+      "module": "irq_ctrl",
+      "functional_blocks": 1,
+      "rtl_ports": 10,
+      "nets": {
+        "frame_err": {
+          "width": 1,
+          "source": [
+            "@",
+            "frame_err"
+          ],
+          "sinks": [
+            [
+              "irq",
+              "frame_err"
+            ]
+          ]
+        },
+        "ier": {
+          "width": 3,
+          "source": [
+            "@",
+            "ier"
+          ],
+          "sinks": [
+            [
+              "irq",
+              "ier"
+            ]
+          ]
+        },
+        "overrun": {
+          "width": 1,
+          "source": [
+            "@",
+            "overrun"
+          ],
+          "sinks": [
+            [
+              "irq",
+              "overrun"
+            ]
+          ]
+        },
+        "parity_err": {
+          "width": 1,
+          "source": [
+            "@",
+            "parity_err"
+          ],
+          "sinks": [
+            [
+              "irq",
+              "parity_err"
+            ]
+          ]
+        },
+        "rx_done": {
+          "width": 1,
+          "source": [
+            "@",
+            "rx_done"
+          ],
+          "sinks": [
+            [
+              "irq",
+              "rx_done"
+            ]
+          ]
+        },
+        "soft_reset": {
+          "width": 1,
+          "source": [
+            "@",
+            "soft_reset"
+          ],
+          "sinks": [
+            [
+              "irq",
+              "soft_reset"
+            ]
+          ]
+        },
+        "tx_done": {
+          "width": 1,
+          "source": [
+            "@",
+            "tx_done"
+          ],
+          "sinks": [
+            [
+              "irq",
+              "tx_done"
+            ]
+          ]
+        },
+        "pclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "sinks": [
+            [
+              "irq",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "width": 1,
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "sinks": [
+            [
+              "irq",
+              "presetn"
+            ]
+          ]
+        },
+        "irq": {
+          "width": 1,
+          "source": [
+            "irq",
+            "irq"
+          ],
+          "sinks": [
+            [
+              "@",
+              "irq"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 1,
+      "bottom_shared_rails": {},
+      "direct_channels": [],
+      "aliases": [
+        {
+          "net": "frame_err",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "frame_err"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "frame_err",
+          "width": 1,
+          "endpoint": [
+            "irq",
+            "frame_err"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_1"
+        },
+        {
+          "net": "ier",
+          "width": 3,
+          "endpoint": [
+            "@",
+            "ier"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "ier",
+          "width": 3,
+          "endpoint": [
+            "irq",
+            "ier"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_3"
+        },
+        {
+          "net": "overrun",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "overrun"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "overrun",
+          "width": 1,
+          "endpoint": [
+            "irq",
+            "overrun"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_5"
+        },
+        {
+          "net": "parity_err",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "parity_err"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "parity_err",
+          "width": 1,
+          "endpoint": [
+            "irq",
+            "parity_err"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_7"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_done"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "irq",
+            "rx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_9"
+        },
+        {
+          "net": "soft_reset",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "soft_reset"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "tx_done"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "tx_done",
+          "width": 1,
+          "endpoint": [
+            "irq",
+            "tx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_12"
+        },
+        {
+          "net": "pclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "presetn",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "presetn"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "irq",
+          "width": 1,
+          "endpoint": [
+            "irq",
+            "irq"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_15"
+        },
+        {
+          "net": "irq",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "irq"
+          ],
+          "role": "module_output"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    },
+    {
+      "module": "rts_ctrl",
+      "functional_blocks": 2,
+      "rtl_ports": 6,
+      "nets": {
+        "pclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "sinks": [
+            [
+              "recovery",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "width": 1,
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "sinks": [
+            [
+              "recovery",
+              "presetn"
+            ],
+            [
+              "ready",
+              "presetn"
+            ]
+          ]
+        },
+        "reset_hold": {
+          "width": 1,
+          "source": [
+            "@",
+            "reset_hold"
+          ],
+          "sinks": [
+            [
+              "ready",
+              "reset_hold"
+            ]
+          ]
+        },
+        "reset_pending": {
+          "width": 1,
+          "source": [
+            "recovery",
+            "reset_pending"
+          ],
+          "sinks": [
+            [
+              "ready",
+              "reset_pending"
+            ]
+          ]
+        },
+        "rx_dis": {
+          "width": 1,
+          "source": [
+            "@",
+            "rx_dis"
+          ],
+          "sinks": [
+            [
+              "ready",
+              "rx_dis"
+            ]
+          ]
+        },
+        "rx_done": {
+          "width": 1,
+          "source": [
+            "@",
+            "rx_done"
+          ],
+          "sinks": [
+            [
+              "ready",
+              "rx_done"
+            ]
+          ]
+        },
+        "rts_n": {
+          "width": 1,
+          "source": [
+            "ready",
+            "rts_n"
+          ],
+          "sinks": [
+            [
+              "@",
+              "rts_n"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 0,
+      "bottom_shared_rails": {
+        "presetn": {
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "recovery",
+              "presetn"
+            ],
+            [
+              "ready",
+              "presetn"
+            ]
+          ]
+        }
+      },
+      "direct_channels": [
+        "reset_pending"
+      ],
+      "aliases": [
+        {
+          "net": "pclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "presetn",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "presetn"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "reset_hold",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "reset_hold"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "reset_hold",
+          "width": 1,
+          "endpoint": [
+            "ready",
+            "reset_hold"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_3"
+        },
+        {
+          "net": "rx_dis",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_dis"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx_dis",
+          "width": 1,
+          "endpoint": [
+            "ready",
+            "rx_dis"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_5"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rx_done"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "rx_done",
+          "width": 1,
+          "endpoint": [
+            "ready",
+            "rx_done"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_7"
+        },
+        {
+          "net": "rts_n",
+          "width": 1,
+          "endpoint": [
+            "ready",
+            "rts_n"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_8"
+        },
+        {
+          "net": "rts_n",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "rts_n"
+          ],
+          "role": "module_output"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    },
+    {
+      "module": "sync_2ff",
+      "functional_blocks": 2,
+      "rtl_ports": 4,
+      "nets": {
+        "din": {
+          "width": 1,
+          "source": [
+            "@",
+            "din"
+          ],
+          "sinks": [
+            [
+              "meta",
+              "din"
+            ]
+          ]
+        },
+        "pclk": {
+          "width": 1,
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "sinks": [
+            [
+              "meta",
+              "pclk"
+            ],
+            [
+              "dout",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "width": 1,
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "sinks": [
+            [
+              "meta",
+              "presetn"
+            ],
+            [
+              "dout",
+              "presetn"
+            ]
+          ]
+        },
+        "meta": {
+          "width": 1,
+          "source": [
+            "meta",
+            "meta"
+          ],
+          "sinks": [
+            [
+              "dout",
+              "meta"
+            ]
+          ]
+        },
+        "dout": {
+          "width": 1,
+          "source": [
+            "dout",
+            "dout"
+          ],
+          "sinks": [
+            [
+              "@",
+              "dout"
+            ]
+          ]
+        }
+      },
+      "internal_connections_collapsed": 0,
+      "bottom_shared_rails": {
+        "pclk": {
+          "source": [
+            "@",
+            "pclk"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "meta",
+              "pclk"
+            ],
+            [
+              "dout",
+              "pclk"
+            ]
+          ]
+        },
+        "presetn": {
+          "source": [
+            "@",
+            "presetn"
+          ],
+          "width": 1,
+          "sinks": [
+            [
+              "meta",
+              "presetn"
+            ],
+            [
+              "dout",
+              "presetn"
+            ]
+          ]
+        }
+      },
+      "direct_channels": [
+        "meta"
+      ],
+      "aliases": [
+        {
+          "net": "din",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "din"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "din",
+          "width": 1,
+          "endpoint": [
+            "meta",
+            "din"
+          ],
+          "role": "sink",
+          "alias_anchor": "alias_1"
+        },
+        {
+          "net": "pclk",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "pclk"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "presetn",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "presetn"
+          ],
+          "role": "module_input"
+        },
+        {
+          "net": "dout",
+          "width": 1,
+          "endpoint": [
+            "dout",
+            "dout"
+          ],
+          "role": "source",
+          "alias_anchor": "alias_4"
+        },
+        {
+          "net": "dout",
+          "width": 1,
+          "endpoint": [
+            "@",
+            "dout"
+          ],
+          "role": "module_output"
+        }
+      ],
+      "all_endpoints_represented": true,
+      "all_signal_labels_outside_blocks": true,
+      "all_titles_centered": true,
+      "wire_node_collisions": 0,
+      "different_net_wire_crossings": 0
+    }
+  ],
+  "drawio_sha256": "22c0063a3e8512e2238da3a9b387c29b2303d041831d6e5490aaecab259c8206",
+  "verification_scope": "Functional projection preserves every source/sink crossing a block boundary from the reviewed RTL graph; collapsed internal connections stay inside the same function. Geometry checks cover orthogonal wires, no block transit and external label placement.",
+  "native_ui_review": {
+    "date": "2026-12-11",
+    "application": "Draw.io Integration in VS Code",
+    "observed": [
+      "Combined editable file opens successfully",
+      "11 module page buttons found",
+      "Top page shows centered block titles, external port labels and shared rails below"
+    ]
+  },
+  "task_state": "DONE",
+  "source_integrity": "11/11 RTL hashes unchanged",
+  "totals": {
+    "pages": 11,
+    "functional_blocks": 41,
+    "nets_between_functions_and_io": 209,
+    "different_net_wire_crossings": 0,
+    "wire_node_collisions": 0
+  }
+}

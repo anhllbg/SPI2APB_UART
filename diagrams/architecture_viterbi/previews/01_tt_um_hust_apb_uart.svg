@@ -1,0 +1,404 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3888" height="1524" viewBox="0 0 3888 1524" role="img" aria-labelledby="title desc"><title id="title">tt_um_hust_apb_uart</title><desc id="desc">Functional architecture derived from RTL, connected orthogonal wires with bus-width ticks.</desc><rect width="100%" height="100%" fill="white"/>
+<rect x="384" y="96" width="3120" height="1332" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="1944" y="132" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#000">tt_um_hust_apb_uart</text>
+<rect x="1356" y="180" width="1176" height="576" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="9 7"/>
+<text x="1368" y="207" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#000">SPI–APB / UART</text>
+<rect x="636" y="180" width="456" height="948" fill="none" stroke="#16803D" stroke-width="1.5" stroke-dasharray="9 7"/>
+<text x="648" y="207" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#000">CHÂN NGÕ VÀO</text>
+<rect x="2796" y="180" width="456" height="912" fill="none" stroke="#B45309" stroke-width="1.5" stroke-dasharray="9 7"/>
+<text x="2808" y="207" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#000">CHÂN NGÕ RA</text>
+<polyline points="3216,972 3468,972 3468,312" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polyline points="3468,312 3504,312" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3504,312 3496,308 3496,316" fill="black"/>
+<polyline points="3468,312 3468,276 3504,276" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3504,276 3496,272 3496,280" fill="black"/>
+<polyline points="384,1248 1524,1248 1524,756" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polyline points="1524,756 2244,756 2244,720" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2244,720 2240,728 2248,728" fill="black"/>
+<polyline points="1524,756 1524,648" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1524,648 1520,656 1528,656" fill="black"/>
+<polyline points="384,1308 1644,1308 1644,780" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polyline points="1644,780 2364,780 2364,720" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2364,720 2360,728 2368,728" fill="black"/>
+<polyline points="1644,780 1644,648" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1644,648 1640,656 1648,656" fill="black"/>
+<polyline points="2496,396 2544,396 2544,204 1344,204 1344,396 1392,396" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1392,396 1384,392 1384,400" fill="black"/>
+<polyline points="1776,504 2112,504" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2112,504 2104,500 2104,508" fill="black"/>
+<polyline points="1776,432 2112,432" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2112,432 2104,428 2104,436" fill="black"/>
+<polyline points="384,240 636,240 636,324 672,324" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,324 664,320 664,328" fill="black"/>
+<polyline points="384,276 612,276 612,972 672,972" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,972 664,968 664,976" fill="black"/>
+<polyline points="3216,324 3444,324 3444,240 3504,240" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="3504,240 3496,236 3496,244" fill="black"/>
+<polyline points="1776,468 2112,468" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2112,468 2104,464 2104,472" fill="black"/>
+<polyline points="1056,504 1092,504 1092,1128 636,1128 636,1044 672,1044" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,1044 664,1040 664,1048" fill="black"/>
+<polyline points="384,312 588,312 588,1008 672,1008" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,1008 664,1004 664,1012" fill="black"/>
+<polyline points="1776,360 2112,360" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2112,360 2104,356 2104,364" fill="black"/>
+<polyline points="2496,324 2532,324 2532,180 1356,180 1356,324 1392,324" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1392,324 1384,320 1384,328" fill="black"/>
+<polyline points="1776,324 2112,324" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2112,324 2104,320 2104,328" fill="black"/>
+<polyline points="2496,360 2556,360 2556,804 1332,804 1332,360 1392,360" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1392,360 1384,356 1384,364" fill="black"/>
+<polyline points="1776,396 2112,396" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2112,396 2104,392 2104,400" fill="black"/>
+<polyline points="1056,432 1308,432 1308,696 2064,696 2064,540 2112,540" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2112,540 2104,536 2104,544" fill="black"/>
+<polyline points="1056,468 1284,468 1284,720 2076,720 2076,576 2112,576" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2112,576 2104,572 2104,580" fill="black"/>
+<polyline points="1056,324 1320,324 1320,432 1392,432" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1392,432 1384,428 1384,436" fill="black"/>
+<polyline points="1056,360 1296,360 1296,468 1392,468" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1392,468 1384,464 1384,472" fill="black"/>
+<polyline points="1056,396 1260,396 1260,504 1392,504" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1392,504 1384,500 1384,508" fill="black"/>
+<polyline points="2496,432 2784,432 2784,324 2832,324" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2832,324 2824,320 2824,328" fill="black"/>
+<polyline points="2496,468 2760,468 2760,360 2832,360" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2832,360 2824,356 2824,364" fill="black"/>
+<polyline points="1776,540 2040,540 2040,828 2784,828 2784,456 2796,456 2796,432 2832,432" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2832,432 2824,428 2824,436" fill="black"/>
+<polyline points="2496,504 2772,504 2772,396 2832,396" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2832,396 2824,392 2824,400" fill="black"/>
+<polyline points="2496,540 2760,540 2760,492 2796,492 2796,468 2832,468" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2832,468 2824,464 2824,472" fill="black"/>
+<polyline points="2496,576 2772,576 2772,528 2796,528 2796,504 2832,504" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2832,504 2824,500 2824,508" fill="black"/>
+<polyline points="2496,612 2760,612 2760,564 2796,564 2796,540 2832,540" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2832,540 2824,536 2824,544" fill="black"/>
+<polyline points="3216,1008 3252,1008 3252,1092 2796,1092 2796,576 2832,576" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2832,576 2824,572 2824,580" fill="black"/>
+<circle cx="2772" cy="492" r="5" fill="white"/><path d="M2772,486V498" stroke="black" fill="none"/><path d="M2766,492A6,6 0 0 1 2778,492" stroke="black" fill="none"/>
+<circle cx="2040" cy="756" r="5" fill="white"/><path d="M2040,750V762" stroke="black" fill="none"/><path d="M2034,756A6,6 0 0 1 2046,756" stroke="black" fill="none"/>
+<circle cx="1344" cy="360" r="5" fill="white"/><path d="M1344,354V366" stroke="black" fill="none"/><path d="M1338,360A6,6 0 0 1 1350,360" stroke="black" fill="none"/>
+<circle cx="2556" cy="468" r="5" fill="white"/><path d="M2556,462V474" stroke="black" fill="none"/><path d="M2550,468A6,6 0 0 1 2562,468" stroke="black" fill="none"/>
+<circle cx="1284" cy="504" r="5" fill="white"/><path d="M1284,498V510" stroke="black" fill="none"/><path d="M1278,504A6,6 0 0 1 1290,504" stroke="black" fill="none"/>
+<circle cx="2760" cy="432" r="5" fill="white"/><path d="M2760,426V438" stroke="black" fill="none"/><path d="M2754,432A6,6 0 0 1 2766,432" stroke="black" fill="none"/>
+<circle cx="1332" cy="468" r="5" fill="white"/><path d="M1332,462V474" stroke="black" fill="none"/><path d="M1326,468A6,6 0 0 1 1338,468" stroke="black" fill="none"/>
+<circle cx="2040" cy="780" r="5" fill="white"/><path d="M2040,774V786" stroke="black" fill="none"/><path d="M2034,780A6,6 0 0 1 2046,780" stroke="black" fill="none"/>
+<circle cx="1524" cy="696" r="5" fill="white"/><path d="M1524,690V702" stroke="black" fill="none"/><path d="M1518,696A6,6 0 0 1 1530,696" stroke="black" fill="none"/>
+<circle cx="1308" cy="504" r="5" fill="white"/><path d="M1308,498V510" stroke="black" fill="none"/><path d="M1302,504A6,6 0 0 1 1314,504" stroke="black" fill="none"/>
+<circle cx="1296" cy="432" r="5" fill="white"/><path d="M1296,426V438" stroke="black" fill="none"/><path d="M1290,432A6,6 0 0 1 1302,432" stroke="black" fill="none"/>
+<circle cx="2556" cy="504" r="5" fill="white"/><path d="M2556,498V510" stroke="black" fill="none"/><path d="M2550,504A6,6 0 0 1 2562,504" stroke="black" fill="none"/>
+<circle cx="2040" cy="804" r="5" fill="white"/><path d="M2040,798V810" stroke="black" fill="none"/><path d="M2034,804A6,6 0 0 1 2046,804" stroke="black" fill="none"/>
+<circle cx="1644" cy="804" r="5" fill="white"/><path d="M1644,798V810" stroke="black" fill="none"/><path d="M1638,804A6,6 0 0 1 1650,804" stroke="black" fill="none"/>
+<circle cx="1524" cy="720" r="5" fill="white"/><path d="M1524,714V726" stroke="black" fill="none"/><path d="M1518,720A6,6 0 0 1 1530,720" stroke="black" fill="none"/>
+<circle cx="1332" cy="504" r="5" fill="white"/><path d="M1332,498V510" stroke="black" fill="none"/><path d="M1326,504A6,6 0 0 1 1338,504" stroke="black" fill="none"/>
+<circle cx="2772" cy="564" r="5" fill="white"/><path d="M2772,558V570" stroke="black" fill="none"/><path d="M2766,564A6,6 0 0 1 2778,564" stroke="black" fill="none"/>
+<circle cx="2532" cy="204" r="5" fill="white"/><path d="M2532,198V210" stroke="black" fill="none"/><path d="M2526,204A6,6 0 0 1 2538,204" stroke="black" fill="none"/>
+<circle cx="1332" cy="696" r="5" fill="white"/><path d="M1332,690V702" stroke="black" fill="none"/><path d="M1326,696A6,6 0 0 1 1338,696" stroke="black" fill="none"/>
+<circle cx="2556" cy="540" r="5" fill="white"/><path d="M2556,534V546" stroke="black" fill="none"/><path d="M2550,540A6,6 0 0 1 2562,540" stroke="black" fill="none"/>
+<circle cx="1332" cy="720" r="5" fill="white"/><path d="M1332,714V726" stroke="black" fill="none"/><path d="M1326,720A6,6 0 0 1 1338,720" stroke="black" fill="none"/>
+<circle cx="2784" cy="492" r="5" fill="white"/><path d="M2784,486V498" stroke="black" fill="none"/><path d="M2778,492A6,6 0 0 1 2790,492" stroke="black" fill="none"/>
+<circle cx="2760" cy="504" r="5" fill="white"/><path d="M2760,498V510" stroke="black" fill="none"/><path d="M2754,504A6,6 0 0 1 2766,504" stroke="black" fill="none"/>
+<circle cx="1644" cy="696" r="5" fill="white"/><path d="M1644,690V702" stroke="black" fill="none"/><path d="M1638,696A6,6 0 0 1 1650,696" stroke="black" fill="none"/>
+<circle cx="2772" cy="432" r="5" fill="white"/><path d="M2772,426V438" stroke="black" fill="none"/><path d="M2766,432A6,6 0 0 1 2778,432" stroke="black" fill="none"/>
+<circle cx="2556" cy="576" r="5" fill="white"/><path d="M2556,570V582" stroke="black" fill="none"/><path d="M2550,576A6,6 0 0 1 2562,576" stroke="black" fill="none"/>
+<circle cx="1260" cy="432" r="5" fill="white"/><path d="M1260,426V438" stroke="black" fill="none"/><path d="M1254,432A6,6 0 0 1 1266,432" stroke="black" fill="none"/>
+<circle cx="2040" cy="696" r="5" fill="white"/><path d="M2040,690V702" stroke="black" fill="none"/><path d="M2034,696A6,6 0 0 1 2046,696" stroke="black" fill="none"/>
+<circle cx="2784" cy="528" r="5" fill="white"/><path d="M2784,522V534" stroke="black" fill="none"/><path d="M2778,528A6,6 0 0 1 2790,528" stroke="black" fill="none"/>
+<circle cx="1356" cy="204" r="5" fill="white"/><path d="M1356,198V210" stroke="black" fill="none"/><path d="M1350,204A6,6 0 0 1 1362,204" stroke="black" fill="none"/>
+<circle cx="2784" cy="396" r="5" fill="white"/><path d="M2784,390V402" stroke="black" fill="none"/><path d="M2778,396A6,6 0 0 1 2790,396" stroke="black" fill="none"/>
+<circle cx="1524" cy="804" r="5" fill="white"/><path d="M1524,798V810" stroke="black" fill="none"/><path d="M1518,804A6,6 0 0 1 1530,804" stroke="black" fill="none"/>
+<circle cx="2784" cy="360" r="5" fill="white"/><path d="M2784,354V366" stroke="black" fill="none"/><path d="M2778,360A6,6 0 0 1 2790,360" stroke="black" fill="none"/>
+<circle cx="1644" cy="720" r="5" fill="white"/><path d="M1644,714V726" stroke="black" fill="none"/><path d="M1638,720A6,6 0 0 1 1650,720" stroke="black" fill="none"/>
+<circle cx="2544" cy="360" r="5" fill="white"/><path d="M2544,354V366" stroke="black" fill="none"/><path d="M2538,360A6,6 0 0 1 2550,360" stroke="black" fill="none"/>
+<circle cx="2040" cy="720" r="5" fill="white"/><path d="M2040,714V726" stroke="black" fill="none"/><path d="M2034,720A6,6 0 0 1 2046,720" stroke="black" fill="none"/>
+<circle cx="2556" cy="432" r="5" fill="white"/><path d="M2556,426V438" stroke="black" fill="none"/><path d="M2550,432A6,6 0 0 1 2562,432" stroke="black" fill="none"/>
+<circle cx="2556" cy="612" r="5" fill="white"/><path d="M2556,606V618" stroke="black" fill="none"/><path d="M2550,612A6,6 0 0 1 2562,612" stroke="black" fill="none"/>
+<circle cx="1260" cy="468" r="5" fill="white"/><path d="M1260,462V474" stroke="black" fill="none"/><path d="M1254,468A6,6 0 0 1 1266,468" stroke="black" fill="none"/>
+<circle cx="2784" cy="564" r="5" fill="white"/><path d="M2784,558V570" stroke="black" fill="none"/><path d="M2778,564A6,6 0 0 1 2790,564" stroke="black" fill="none"/>
+<circle cx="2760" cy="576" r="5" fill="white"/><path d="M2760,570V582" stroke="black" fill="none"/><path d="M2754,576A6,6 0 0 1 2766,576" stroke="black" fill="none"/>
+<circle cx="1332" cy="432" r="5" fill="white"/><path d="M1332,426V438" stroke="black" fill="none"/><path d="M1326,432A6,6 0 0 1 1338,432" stroke="black" fill="none"/>
+<circle cx="1308" cy="468" r="5" fill="white"/><path d="M1308,462V474" stroke="black" fill="none"/><path d="M1302,468A6,6 0 0 1 1314,468" stroke="black" fill="none"/>
+<circle cx="1644" cy="756" r="5" fill="white"/><path d="M1644,750V762" stroke="black" fill="none"/><path d="M1638,756A6,6 0 0 1 1650,756" stroke="black" fill="none"/>
+<circle cx="3468" cy="312" r="3" fill="black"/>
+<circle cx="1524" cy="756" r="3" fill="black"/>
+<circle cx="1644" cy="780" r="3" fill="black"/>
+<rect x="1392" y="240" width="384" height="408" fill="white" stroke="#000000" stroke-width="1.5"/>
+<text x="1584" y="267" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">spi2apb</text>
+<text x="1584" y="289" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">bridge</text>
+<polyline points="1392,300 1776,300" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="1404" y="437" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">spi_cs_n</text>
+<circle cx="1392" cy="432" r="2" fill="black"/>
+<text x="1404" y="473" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">spi_sclk</text>
+<circle cx="1392" cy="468" r="2" fill="black"/>
+<text x="1404" y="509" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">spi_mosi</text>
+<circle cx="1392" cy="504" r="2" fill="black"/>
+<text x="1404" y="401" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">prdata</text>
+<circle cx="1392" cy="396" r="2" fill="black"/>
+<text x="1404" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">pready</text>
+<circle cx="1392" cy="324" r="2" fill="black"/>
+<text x="1404" y="365" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">pslverr</text>
+<circle cx="1392" cy="360" r="2" fill="black"/>
+<text x="1764" y="545" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">spi_miso</text>
+<circle cx="1776" cy="540" r="2" fill="black"/>
+<text x="1764" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">psel</text>
+<circle cx="1776" cy="324" r="2" fill="black"/>
+<text x="1764" y="365" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">penable</text>
+<circle cx="1776" cy="360" r="2" fill="black"/>
+<text x="1764" y="401" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">pwrite</text>
+<circle cx="1776" cy="396" r="2" fill="black"/>
+<text x="1764" y="437" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">paddr</text>
+<circle cx="1776" cy="432" r="2" fill="black"/>
+<text x="1764" y="473" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">pstrb</text>
+<circle cx="1776" cy="468" r="2" fill="black"/>
+<text x="1764" y="509" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">pwdata</text>
+<circle cx="1776" cy="504" r="2" fill="black"/>
+<text x="1524" y="638" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">pclk</text>
+<circle cx="1524" cy="648" r="2" fill="black"/>
+<text x="1644" y="638" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">presetn</text>
+<circle cx="1644" cy="648" r="2" fill="black"/>
+<rect x="2112" y="240" width="384" height="480" fill="white" stroke="#000000" stroke-width="1.5"/>
+<text x="2304" y="267" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">apb_uart_core</text>
+<text x="2304" y="289" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">core</text>
+<polyline points="2112,300 2496,300" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="2124" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">psel</text>
+<circle cx="2112" cy="324" r="2" fill="black"/>
+<text x="2124" y="365" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">penable</text>
+<circle cx="2112" cy="360" r="2" fill="black"/>
+<text x="2124" y="401" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">pwrite</text>
+<circle cx="2112" cy="396" r="2" fill="black"/>
+<text x="2124" y="437" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">paddr</text>
+<circle cx="2112" cy="432" r="2" fill="black"/>
+<text x="2124" y="473" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">pstrb</text>
+<circle cx="2112" cy="468" r="2" fill="black"/>
+<text x="2124" y="509" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">pwdata</text>
+<circle cx="2112" cy="504" r="2" fill="black"/>
+<text x="2124" y="545" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">rx</text>
+<circle cx="2112" cy="540" r="2" fill="black"/>
+<text x="2124" y="581" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">cts_n</text>
+<circle cx="2112" cy="576" r="2" fill="black"/>
+<text x="2484" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">pready</text>
+<circle cx="2496" cy="324" r="2" fill="black"/>
+<text x="2484" y="365" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">pslverr</text>
+<circle cx="2496" cy="360" r="2" fill="black"/>
+<text x="2484" y="401" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">prdata</text>
+<circle cx="2496" cy="396" r="2" fill="black"/>
+<text x="2484" y="437" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">tx</text>
+<circle cx="2496" cy="432" r="2" fill="black"/>
+<text x="2484" y="473" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">rts_n</text>
+<circle cx="2496" cy="468" r="2" fill="black"/>
+<text x="2484" y="617" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">irq</text>
+<circle cx="2496" cy="612" r="2" fill="black"/>
+<text x="2484" y="509" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">tx_done</text>
+<circle cx="2496" cy="504" r="2" fill="black"/>
+<text x="2484" y="545" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">rx_done</text>
+<circle cx="2496" cy="540" r="2" fill="black"/>
+<text x="2484" y="581" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">parity_err</text>
+<circle cx="2496" cy="576" r="2" fill="black"/>
+<text x="2244" y="710" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">pclk</text>
+<circle cx="2244" cy="720" r="2" fill="black"/>
+<text x="2364" y="710" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">presetn</text>
+<circle cx="2364" cy="720" r="2" fill="black"/>
+<rect x="672" y="240" width="384" height="312" fill="white" stroke="#000000" stroke-width="1.5"/>
+<text x="864" y="267" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">Ánh xạ chân vào</text>
+<polyline points="672,300 1056,300" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="684" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">ui_in</text>
+<circle cx="672" cy="324" r="2" fill="black"/>
+<text x="1044" y="437" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">ui_in[0]</text>
+<circle cx="1056" cy="432" r="2" fill="black"/>
+<text x="1044" y="473" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">ui_in[1]</text>
+<circle cx="1056" cy="468" r="2" fill="black"/>
+<text x="1044" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">ui_in[2]</text>
+<circle cx="1056" cy="324" r="2" fill="black"/>
+<text x="1044" y="365" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">ui_in[3]</text>
+<circle cx="1056" cy="360" r="2" fill="black"/>
+<text x="1044" y="401" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">ui_in[4]</text>
+<circle cx="1056" cy="396" r="2" fill="black"/>
+<text x="1044" y="509" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">ui_in[7:5]</text>
+<circle cx="1056" cy="504" r="2" fill="black"/>
+<rect x="672" y="888" width="384" height="204" fill="white" stroke="#000000" stroke-width="1.5"/>
+<text x="864" y="915" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">Ngõ vào không sử dụng</text>
+<polyline points="672,948 1056,948" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="684" y="1049" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">ui_in[7:5]</text>
+<circle cx="672" cy="1044" r="2" fill="black"/>
+<text x="684" y="977" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">uio_in</text>
+<circle cx="672" cy="972" r="2" fill="black"/>
+<text x="684" y="1013" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">ena</text>
+<circle cx="672" cy="1008" r="2" fill="black"/>
+<rect x="2832" y="240" width="384" height="384" fill="white" stroke="#000000" stroke-width="1.5"/>
+<text x="3024" y="267" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">Ánh xạ chân ra</text>
+<polyline points="2832,300 3216,300" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="2844" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">uo_out[0]</text>
+<circle cx="2832" cy="324" r="2" fill="black"/>
+<text x="2844" y="365" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">uo_out[1]</text>
+<circle cx="2832" cy="360" r="2" fill="black"/>
+<text x="2844" y="437" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">uo_out[2]</text>
+<circle cx="2832" cy="432" r="2" fill="black"/>
+<text x="2844" y="401" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">uo_out[3]</text>
+<circle cx="2832" cy="396" r="2" fill="black"/>
+<text x="2844" y="473" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">uo_out[4]</text>
+<circle cx="2832" cy="468" r="2" fill="black"/>
+<text x="2844" y="509" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">uo_out[5]</text>
+<circle cx="2832" cy="504" r="2" fill="black"/>
+<text x="2844" y="545" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">uo_out[6]</text>
+<circle cx="2832" cy="540" r="2" fill="black"/>
+<text x="2844" y="581" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">uo_out[7]</text>
+<circle cx="2832" cy="576" r="2" fill="black"/>
+<text x="3204" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">uo_out</text>
+<circle cx="3216" cy="324" r="2" fill="black"/>
+<rect x="2832" y="888" width="384" height="168" fill="white" stroke="#000000" stroke-width="1.5"/>
+<text x="3024" y="915" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">Giá trị cố định</text>
+<polyline points="2832,948 3216,948" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="3204" y="1013" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">zero_1</text>
+<circle cx="3216" cy="1008" r="2" fill="black"/>
+<text x="3204" y="977" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">zero_8</text>
+<circle cx="3216" cy="972" r="2" fill="black"/>
+<polyline points="3463,647 3473,637" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="3476" y="632" width="32" height="20" fill="white"/>
+<text x="3492" y="647" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<polyline points="3481,317 3491,307" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="3470" y="284" width="32" height="20" fill="white"/>
+<text x="3486" y="299" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<polyline points="3481,281 3491,271" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="3470" y="248" width="32" height="20" fill="white"/>
+<text x="3486" y="263" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<polyline points="949,1253 959,1243" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="938" y="1220" width="32" height="20" fill="white"/>
+<text x="954" y="1235" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1879,761 1889,751" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1868" y="728" width="32" height="20" fill="white"/>
+<text x="1884" y="743" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1519,685.400 1529,675.400" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1532" y="670.400" width="32" height="20" fill="white"/>
+<text x="1548" y="685.400" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1009,1313 1019,1303" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="998" y="1280" width="32" height="20" fill="white"/>
+<text x="1014" y="1295" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="2359,755 2369,745" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="2372" y="740" width="32" height="20" fill="white"/>
+<text x="2388" y="755" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1639,692.600 1649,682.600" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1652" y="677.600" width="32" height="20" fill="white"/>
+<text x="1668" y="692.600" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="2539,305 2549,295" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="2552" y="290" width="32" height="20" fill="white"/>
+<text x="2568" y="305" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">32</text>
+<polyline points="1939,509 1949,499" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1928" y="476" width="32" height="20" fill="white"/>
+<text x="1944" y="491" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">32</text>
+<polyline points="1939,437 1949,427" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1928" y="404" width="32" height="20" fill="white"/>
+<text x="1944" y="419" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">12</text>
+<polyline points="505,245 515,235" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="494" y="212" width="32" height="20" fill="white"/>
+<text x="510" y="227" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<polyline points="607,629 617,619" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="620" y="614" width="32" height="20" fill="white"/>
+<text x="636" y="629" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<polyline points="3325,329 3335,319" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="3314" y="296" width="32" height="20" fill="white"/>
+<text x="3330" y="311" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<polyline points="1939,473 1949,463" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1928" y="440" width="32" height="20" fill="white"/>
+<text x="1944" y="455" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">4</text>
+<polyline points="1087,821 1097,811" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1100" y="806" width="32" height="20" fill="white"/>
+<text x="1116" y="821" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">3</text>
+<polyline points="481,317 491,307" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="470" y="284" width="32" height="20" fill="white"/>
+<text x="486" y="299" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1939,365 1949,355" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1928" y="332" width="32" height="20" fill="white"/>
+<text x="1944" y="347" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1939,185 1949,175" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1928" y="152" width="32" height="20" fill="white"/>
+<text x="1944" y="167" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1939,329 1949,319" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1928" y="296" width="32" height="20" fill="white"/>
+<text x="1944" y="311" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1327,587 1337,577" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1340" y="572" width="32" height="20" fill="white"/>
+<text x="1356" y="587" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1939,401 1949,391" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1928" y="368" width="32" height="20" fill="white"/>
+<text x="1944" y="383" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1832.200,701 1842.200,691" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1821.200" y="668" width="32" height="20" fill="white"/>
+<text x="1837.200" y="683" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1165,473 1175,463" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1154" y="440" width="32" height="20" fill="white"/>
+<text x="1170" y="455" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1183,329 1193,319" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1172" y="296" width="32" height="20" fill="white"/>
+<text x="1188" y="311" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1171,365 1181,355" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1160" y="332" width="32" height="20" fill="white"/>
+<text x="1176" y="347" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1153,401 1163,391" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1142" y="368" width="32" height="20" fill="white"/>
+<text x="1158" y="383" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="2635,437 2645,427" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="2624" y="404" width="32" height="20" fill="white"/>
+<text x="2640" y="419" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="2623,473 2633,463" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="2612" y="440" width="32" height="20" fill="white"/>
+<text x="2628" y="455" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1903,545 1913,535" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1892" y="512" width="32" height="20" fill="white"/>
+<text x="1908" y="527" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="2629,509 2639,499" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="2618" y="476" width="32" height="20" fill="white"/>
+<text x="2634" y="491" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="2623,545 2633,535" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="2612" y="512" width="32" height="20" fill="white"/>
+<text x="2628" y="527" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="2629,581 2639,571" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="2618" y="548" width="32" height="20" fill="white"/>
+<text x="2634" y="563" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="2623,617 2633,607" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="2612" y="584" width="32" height="20" fill="white"/>
+<text x="2628" y="599" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="2791,839 2801,829" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="2804" y="824" width="32" height="20" fill="white"/>
+<text x="2820" y="839" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="96,240 384,240" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,245 338.600,235" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="228" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<text x="196.800" y="228" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">ui_in</text>
+<polygon points="384,240 376,236 376,244" fill="black"/>
+<polyline points="3504,240 3792,240" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="3549.400,245 3559.400,235" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="3554.400" y="228" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<text x="3691.200" y="228" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">uo_out</text>
+<polygon points="3792,240 3784,236 3784,244" fill="black"/>
+<polyline points="96,276 384,276" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,281 338.600,271" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="264" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<text x="196.800" y="264" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">uio_in</text>
+<polygon points="384,276 376,272 376,280" fill="black"/>
+<polyline points="3504,276 3792,276" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="3549.400,281 3559.400,271" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="3554.400" y="264" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<text x="3691.200" y="264" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">uio_out</text>
+<polygon points="3792,276 3784,272 3784,280" fill="black"/>
+<polyline points="3504,312 3792,312" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="3549.400,317 3559.400,307" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="3554.400" y="300" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">8</text>
+<text x="3691.200" y="300" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">uio_oe</text>
+<polygon points="3792,312 3784,308 3784,316" fill="black"/>
+<polyline points="96,312 384,312" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,317 338.600,307" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="300" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="300" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">ena</text>
+<polygon points="384,312 376,308 376,316" fill="black"/>
+<polyline points="96,1248 384,1248" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,1253 338.600,1243" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="1236" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="1236" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">clk</text>
+<polygon points="384,1248 376,1244 376,1252" fill="black"/>
+<polyline points="96,1308 384,1308" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,1313 338.600,1303" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="1296" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="1296" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">rst_n</text>
+<polygon points="384,1308 376,1304 376,1312" fill="black"/>
+</svg>

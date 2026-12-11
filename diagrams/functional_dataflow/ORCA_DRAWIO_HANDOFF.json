@@ -1,0 +1,95 @@
+{
+  "task": "UART-APB diagrams: overall architecture, functional architecture and FSMD in each existing module page",
+  "prepared_date": "2026-12-11",
+  "owner": "Codex prompt preparation",
+  "state": "BLOCKED",
+  "prompt_state": "READY",
+  "worker_dispatches_in_this_task": 0,
+  "required_orca_workers": 2,
+  "blocker": {
+    "command": "orca skills get orchestration",
+    "error": "The term 'orca' is not recognized as a name of a cmdlet, function, script file, or executable program.",
+    "orca_environment_variables_present": false
+  },
+  "target_drawio": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\APB_UART_FUNCTIONAL_DATAFLOW.drawio",
+  "target_sha256": "22c0063a3e8512e2238da3a9b387c29b2303d041831d6e5490aaecab259c8206",
+  "target_pages": [
+    {
+      "id": "functional_tt_um_hust_apb_uart",
+      "name": "01 tt_um_hust_apb_uart"
+    },
+    {
+      "id": "functional_apb_uart",
+      "name": "02 apb_uart"
+    },
+    {
+      "id": "functional_apb_uart_core",
+      "name": "03 apb_uart_core"
+    },
+    {
+      "id": "functional_spi2apb",
+      "name": "04 spi2apb"
+    },
+    {
+      "id": "functional_apb_regs",
+      "name": "05 apb_regs"
+    },
+    {
+      "id": "functional_baud_timing",
+      "name": "06 baud_timing"
+    },
+    {
+      "id": "functional_uart_tx",
+      "name": "07 uart_tx"
+    },
+    {
+      "id": "functional_uart_rx",
+      "name": "08 uart_rx"
+    },
+    {
+      "id": "functional_irq_ctrl",
+      "name": "09 irq_ctrl"
+    },
+    {
+      "id": "functional_rts_ctrl",
+      "name": "10 rts_ctrl"
+    },
+    {
+      "id": "functional_sync_2ff",
+      "name": "11 sync_2ff"
+    }
+  ],
+  "prior_verification_hash_matches_current_file": true,
+  "rtl_sha256": {
+    "apb_regs.v": "6a7ff940607cfaba352970e0ba6fe2ccd401047a34b70fe56640807a5229c407",
+    "apb_uart.v": "02a0c63a6d23618ac313d6bd7656dd4ddf010605557c48fd6d13dadf1e2f0eb7",
+    "apb_uart_core.v": "3191f18343981ca91dfb1726f636bd2adaacf081562734f44873a11c1b51d1fd",
+    "baud_timing.v": "ed9ca7082f1156c5aaf119087f8f5299c36e37f3d6c689d34ee63ae84f822bda",
+    "irq_ctrl.v": "34170c23c3b95724e809cb6ee070b61417d7a1ebe3f52c13930da08ec4c0f651",
+    "rts_ctrl.v": "86432cfa525d045bcaee79e7404e77963c485a616bf1beb2cd4f5b7f84c2c9f6",
+    "spi2apb.v": "78696e5295c9858d8a0635c2a2388a6455fb8855f7a9ff4b4fc779186263e41b",
+    "sync_2ff.v": "d72e5d78b19c91f00edc7f22f3689664efee14dc89f3e846c3d1aa7b221e774f",
+    "tt_um_hust_apb_uart.v": "5f9ab71cc2ac5411af0e69968c105eb19778bf0b1e6adf9298d46ba34c5ac741",
+    "uart_rx.v": "0f8883e751e923f9c346cbb27fe24a58e8ea1239ff23f00e9c03c9d8dda1cd94",
+    "uart_tx.v": "85a204527b8921f06bc30c6dcae882b7e876bd5417f35ea3b8c15ec9227e458f"
+  },
+  "rtl_matches_prior_review": true,
+  "prompt": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\PROMPT_ORCA_2_AGENTS_DRAWIO.md",
+  "prompt_sha256": "43e39bb84d7037f379242a36a7b732c66bf30a93eae58bf401b262b60280c388",
+  "allowed_changes": [
+    "Existing canonical drawio; preserve filename and existing page IDs",
+    "Current previews, modules, README and VERIFICATION when needed for synchronization"
+  ],
+  "prohibited_changes": [
+    "RTL and specifications",
+    "Unrelated TKS/Viterbi projects",
+    "Concurrent writes to the single mxfile",
+    "Replacing Orca workers with another agent system"
+  ],
+  "write_ownership_order": [
+    "Agent A: architecture/dataflow",
+    "Agent B: FSMD and independent review",
+    "Agent A: read-only cross-review; explicit writer handoff for any corrections"
+  ],
+  "next_action": "Load this prompt in an Orca session with a working version-matched CLI; validate actual worker/model availability and user unsaved diagram content before dispatch."
+}

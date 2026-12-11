@@ -1,0 +1,23 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Generated simulation output and local caches
+*.vcd
+*.fst
+*.vvp
+*.log
+__pycache__/
+*.py[cod]
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*~

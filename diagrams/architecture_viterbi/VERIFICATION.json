@@ -1,0 +1,2787 @@
+{
+  "status": "PASS",
+  "canonical_rtl": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\rtl",
+  "git": "No Git repository found at the selected project; read-only RTL snapshot hashes recorded.",
+  "source_sha256": {
+    "apb_regs.v": "6a7ff940607cfaba352970e0ba6fe2ccd401047a34b70fe56640807a5229c407",
+    "apb_uart.v": "02a0c63a6d23618ac313d6bd7656dd4ddf010605557c48fd6d13dadf1e2f0eb7",
+    "apb_uart_core.v": "3191f18343981ca91dfb1726f636bd2adaacf081562734f44873a11c1b51d1fd",
+    "baud_timing.v": "ed9ca7082f1156c5aaf119087f8f5299c36e37f3d6c689d34ee63ae84f822bda",
+    "irq_ctrl.v": "34170c23c3b95724e809cb6ee070b61417d7a1ebe3f52c13930da08ec4c0f651",
+    "rts_ctrl.v": "86432cfa525d045bcaee79e7404e77963c485a616bf1beb2cd4f5b7f84c2c9f6",
+    "spi2apb.v": "78696e5295c9858d8a0635c2a2388a6455fb8855f7a9ff4b4fc779186263e41b",
+    "sync_2ff.v": "d72e5d78b19c91f00edc7f22f3689664efee14dc89f3e846c3d1aa7b221e774f",
+    "tt_um_hust_apb_uart.v": "5f9ab71cc2ac5411af0e69968c105eb19778bf0b1e6adf9298d46ba34c5ac741",
+    "uart_rx.v": "0f8883e751e923f9c346cbb27fe24a58e8ea1239ff23f00e9c03c9d8dda1cd94",
+    "uart_tx.v": "85a204527b8921f06bc30c6dcae882b7e876bd5417f35ea3b8c15ec9227e458f"
+  },
+  "style": "Black/white functional blocks; colored dashed functional regions; solid orthogonal wires; explicit bit-width ticks on every connection, including 1-bit signals.",
+  "abstraction": "Structural pages map actual module instances. Leaf pages show current-state registers, combinational expressions and D:n next-state projections, derived from procedural RTL data/control dependencies. No clock cycles or registers are added. Conservative control dependencies are not synthesis-minimized.",
+  "pages": [
+    {
+      "module": "tt_um_hust_apb_uart",
+      "rtl_ports": 8,
+      "functional_blocks": 6,
+      "nets": 30,
+      "connected_edge_segments": 36,
+      "junctions": 3,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 44,
+      "all_driver_sink_paths_checked": true
+    },
+    {
+      "module": "apb_uart",
+      "rtl_ports": 16,
+      "functional_blocks": 2,
+      "nets": 19,
+      "connected_edge_segments": 19,
+      "junctions": 0,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 11,
+      "all_driver_sink_paths_checked": true
+    },
+    {
+      "module": "apb_uart_core",
+      "rtl_ports": 19,
+      "functional_blocks": 9,
+      "nets": 39,
+      "connected_edge_segments": 90,
+      "junctions": 25,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 216,
+      "all_driver_sink_paths_checked": true
+    },
+    {
+      "module": "spi2apb",
+      "rtl_ports": 15,
+      "functional_blocks": 5,
+      "nets": 37,
+      "connected_edge_segments": 57,
+      "junctions": 10,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 140,
+      "all_driver_sink_paths_checked": true
+    },
+    {
+      "module": "apb_regs",
+      "rtl_ports": 30,
+      "functional_blocks": 6,
+      "nets": 45,
+      "connected_edge_segments": 111,
+      "junctions": 33,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 397,
+      "all_driver_sink_paths_checked": true
+    },
+    {
+      "module": "baud_timing",
+      "rtl_ports": 6,
+      "functional_blocks": 5,
+      "nets": 12,
+      "connected_edge_segments": 22,
+      "junctions": 5,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 14,
+      "all_driver_sink_paths_checked": true
+    },
+    {
+      "module": "uart_tx",
+      "rtl_ports": 10,
+      "functional_blocks": 4,
+      "nets": 22,
+      "connected_edge_segments": 28,
+      "junctions": 3,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 47,
+      "all_driver_sink_paths_checked": true
+    },
+    {
+      "module": "uart_rx",
+      "rtl_ports": 13,
+      "functional_blocks": 5,
+      "nets": 31,
+      "connected_edge_segments": 55,
+      "junctions": 12,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 181,
+      "all_driver_sink_paths_checked": true
+    },
+    {
+      "module": "irq_ctrl",
+      "rtl_ports": 10,
+      "functional_blocks": 2,
+      "nets": 11,
+      "connected_edge_segments": 11,
+      "junctions": 0,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 6,
+      "all_driver_sink_paths_checked": true
+    },
+    {
+      "module": "rts_ctrl",
+      "rtl_ports": 6,
+      "functional_blocks": 2,
+      "nets": 7,
+      "connected_edge_segments": 9,
+      "junctions": 1,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 5,
+      "all_driver_sink_paths_checked": true
+    },
+    {
+      "module": "sync_2ff",
+      "rtl_ports": 4,
+      "functional_blocks": 2,
+      "nets": 5,
+      "connected_edge_segments": 9,
+      "junctions": 2,
+      "all_ports_covered": true,
+      "all_widths_checked": true,
+      "floating_edges": 0,
+      "wire_node_collisions": 0,
+      "distinct_net_stroke_overlaps": 0,
+      "wire_crossings": 1,
+      "all_driver_sink_paths_checked": true
+    }
+  ],
+  "drawio_sha256": "9faf8d581d6fcb0b5dfa3470acd1153dc2f83928aef459266ad7102d8638547d",
+  "specification": {
+    "path": "C:\\Engineering\\TKS_EDABK\\Bao_cao\\Huong_dan\\HD-APB-UART-tuong-tac.html",
+    "sha256": "c39ba342c7776988cb239b03de69a5430c60976f04dd8b4d3ed4960cd583e52f",
+    "revision": "1.1 / 01-11-2026"
+  },
+  "diagram_skill": {
+    "path": "C:\\Users\\tuana\\.codex\\plugins\\cache\\diagram-design\\diagram-design\\2.6.232\\skills\\diagram-design",
+    "applied": "left-to-right dataflow, grouped functions, orthogonal routing, branch dots, no foreign box transit, width-label clearance; black/white user style"
+  },
+  "procedural_audit": {
+    "spi2apb": {
+      "state_bits": 103,
+      "state_widths": {
+        "pwrite": 1,
+        "sclk_meta": 1,
+        "sclk_prev": 1,
+        "mosi_sync": 1,
+        "pwdata": 32,
+        "miso_bit": 1,
+        "sclk_sync": 1,
+        "cmd_error": 1,
+        "paddr": 12,
+        "apb_error": 1,
+        "cs_meta": 1,
+        "response": 32,
+        "bus_state": 2,
+        "bit_count": 6,
+        "cs_sync": 1,
+        "command_bits": 8,
+        "mosi_meta": 1
+      },
+      "group_owners": {
+        "cs_meta": "sync",
+        "cs_sync": "sync",
+        "sclk_meta": "sync",
+        "sclk_sync": "sync",
+        "sclk_prev": "sync",
+        "mosi_meta": "sync",
+        "mosi_sync": "sync",
+        "D:bit_count": "next",
+        "D:command_bits": "next",
+        "D:cmd_error": "next",
+        "D:miso_bit": "next",
+        "D:pwrite": "next",
+        "D:paddr": "next",
+        "D:pwdata": "next",
+        "D:bus_state": "next",
+        "D:response": "next",
+        "D:apb_error": "next",
+        "bit_count": "state",
+        "command_bits": "state",
+        "cmd_error": "state",
+        "miso_bit": "state",
+        "pwrite": "state",
+        "paddr": "state",
+        "pwdata": "state",
+        "bus_state": "state",
+        "response": "state",
+        "apb_error": "state",
+        "response_index": "index",
+        "psel": "outputs",
+        "penable": "outputs",
+        "pstrb": "outputs",
+        "spi_miso": "outputs"
+      },
+      "group_input_dependencies": {
+        "sync": [
+          "spi_cs_n",
+          "spi_mosi",
+          "spi_sclk"
+        ],
+        "next": [
+          "apb_error",
+          "bit_count",
+          "bus_state",
+          "cmd_error",
+          "command_bits",
+          "cs_sync",
+          "miso_bit",
+          "mosi_sync",
+          "paddr",
+          "prdata",
+          "pready",
+          "pslverr",
+          "pwdata",
+          "pwrite",
+          "response",
+          "response_index",
+          "sclk_prev",
+          "sclk_sync"
+        ],
+        "state": [
+          "D:apb_error",
+          "D:bit_count",
+          "D:bus_state",
+          "D:cmd_error",
+          "D:command_bits",
+          "D:miso_bit",
+          "D:paddr",
+          "D:pwdata",
+          "D:pwrite",
+          "D:response"
+        ],
+        "index": [
+          "bit_count"
+        ],
+        "outputs": [
+          "bus_state",
+          "cs_sync",
+          "miso_bit",
+          "pwrite"
+        ]
+      },
+      "assignment_evidence": {
+        "unused_command_bit": [
+          {
+            "lhs": "unused_command_bit",
+            "rhs": "&{1'b0, command_bits[7]}",
+            "controls": []
+          }
+        ],
+        "response_index": [
+          {
+            "lhs": "response_index",
+            "rhs": "5'd31 - bit_count[4:0] + 5'd16",
+            "controls": []
+          }
+        ],
+        "spi_miso": [
+          {
+            "lhs": "spi_miso ",
+            "rhs": "!cs_sync && miso_bit",
+            "controls": []
+          }
+        ],
+        "psel": [
+          {
+            "lhs": "psel ",
+            "rhs": "bus_state != APB_IDLE",
+            "controls": []
+          }
+        ],
+        "penable": [
+          {
+            "lhs": "penable ",
+            "rhs": "bus_state == APB_ACCESS",
+            "controls": []
+          }
+        ],
+        "pstrb": [
+          {
+            "lhs": "pstrb ",
+            "rhs": "pwrite ? 4'hf : 4'h0",
+            "controls": []
+          }
+        ],
+        "cs_meta": [
+          {
+            "lhs": "cs_meta",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "cs_meta",
+            "rhs": "spi_cs_n",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ],
+        "cs_sync": [
+          {
+            "lhs": "cs_sync",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "cs_sync",
+            "rhs": "cs_meta",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ],
+        "sclk_meta": [
+          {
+            "lhs": "sclk_meta",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "sclk_meta",
+            "rhs": "spi_sclk",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ],
+        "sclk_sync": [
+          {
+            "lhs": "sclk_sync",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "sclk_sync",
+            "rhs": "sclk_meta",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ],
+        "sclk_prev": [
+          {
+            "lhs": "sclk_prev",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "sclk_prev",
+            "rhs": "sclk_sync",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ],
+        "mosi_meta": [
+          {
+            "lhs": "mosi_meta",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "mosi_meta",
+            "rhs": "spi_mosi",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ],
+        "mosi_sync": [
+          {
+            "lhs": "mosi_sync",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "mosi_sync",
+            "rhs": "mosi_meta",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ],
+        "bit_count": [
+          {
+            "lhs": "bit_count",
+            "rhs": "6'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "bit_count",
+            "rhs": "6'd0",
+            "controls": [
+              "cs_sync",
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "bit_count",
+            "rhs": "bit_count + 6'd1",
+            "controls": [
+              "bit_count",
+              "cs_sync",
+              "presetn",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          }
+        ],
+        "command_bits": [
+          {
+            "lhs": "command_bits",
+            "rhs": "8'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "command_bits",
+            "rhs": "{ command_bits [ 6 : 0 ] , mosi_sync }",
+            "controls": [
+              "bit_count",
+              "cs_sync",
+              "presetn",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          }
+        ],
+        "cmd_error": [
+          {
+            "lhs": "cmd_error",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "cmd_error",
+            "rhs": "1'b0",
+            "controls": [
+              "cs_sync",
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "cmd_error",
+            "rhs": "| command_bits [ 5 : 3 ]",
+            "controls": [
+              "bit_count",
+              "cs_sync",
+              "presetn",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          }
+        ],
+        "apb_error": [
+          {
+            "lhs": "apb_error",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "apb_error",
+            "rhs": "pslverr",
+            "controls": [
+              "bus_state",
+              "pready",
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "apb_error",
+            "rhs": "1'b0",
+            "controls": [
+              "cs_sync",
+              "presetn"
+            ]
+          }
+        ],
+        "miso_bit": [
+          {
+            "lhs": "miso_bit",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "miso_bit",
+            "rhs": "1'b0",
+            "controls": [
+              "cs_sync",
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "miso_bit",
+            "rhs": "! cmd_error && ! pwrite && response [ response_index ]",
+            "controls": [
+              "bit_count",
+              "cs_sync",
+              "presetn",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          },
+          {
+            "lhs": "miso_bit",
+            "rhs": "cmd_error",
+            "controls": [
+              "bit_count",
+              "cs_sync",
+              "presetn",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          },
+          {
+            "lhs": "miso_bit",
+            "rhs": "apb_error",
+            "controls": [
+              "bit_count",
+              "cs_sync",
+              "presetn",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          },
+          {
+            "lhs": "miso_bit",
+            "rhs": "1'b0",
+            "controls": [
+              "bit_count",
+              "cs_sync",
+              "presetn",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          }
+        ],
+        "response": [
+          {
+            "lhs": "response",
+            "rhs": "32'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "response",
+            "rhs": "pwrite ? 32'd0 : prdata",
+            "controls": [
+              "bus_state",
+              "pready",
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "response",
+            "rhs": "32'd0",
+            "controls": [
+              "cs_sync",
+              "presetn"
+            ]
+          }
+        ],
+        "bus_state": [
+          {
+            "lhs": "bus_state",
+            "rhs": "APB_IDLE",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "bus_state",
+            "rhs": "APB_ACCESS",
+            "controls": [
+              "bus_state",
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "bus_state",
+            "rhs": "APB_IDLE",
+            "controls": [
+              "bus_state",
+              "pready",
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "bus_state",
+            "rhs": "APB_IDLE",
+            "controls": [
+              "bus_state",
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "bus_state",
+            "rhs": "APB_SETUP",
+            "controls": [
+              "bit_count",
+              "command_bits",
+              "cs_sync",
+              "presetn",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          },
+          {
+            "lhs": "bus_state",
+            "rhs": "APB_SETUP",
+            "controls": [
+              "bit_count",
+              "cmd_error",
+              "cs_sync",
+              "presetn",
+              "pwrite",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          }
+        ],
+        "pwrite": [
+          {
+            "lhs": "pwrite",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "pwrite",
+            "rhs": "command_bits [ 6 ]",
+            "controls": [
+              "bit_count",
+              "cs_sync",
+              "presetn",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          }
+        ],
+        "paddr": [
+          {
+            "lhs": "paddr",
+            "rhs": "12'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "paddr",
+            "rhs": "{ 6'd0 , command_bits [ 2 : 0 ] , mosi_sync , 2'b00 }",
+            "controls": [
+              "bit_count",
+              "cs_sync",
+              "presetn",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          }
+        ],
+        "pwdata": [
+          {
+            "lhs": "pwdata",
+            "rhs": "32'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "pwdata",
+            "rhs": "{ pwdata [ 3 0 : 0 ] , mosi_sync }",
+            "controls": [
+              "bit_count",
+              "cs_sync",
+              "presetn",
+              "pwrite",
+              "sclk_prev",
+              "sclk_sync"
+            ]
+          }
+        ]
+      },
+      "conservative_control_dependencies": true
+    },
+    "apb_regs": {
+      "state_bits": 47,
+      "state_widths": {
+        "ier": 3,
+        "rx_data": 8,
+        "rx_done": 1,
+        "reset_hold": 1,
+        "parity_err": 1,
+        "baud": 16,
+        "tx_data": 8,
+        "frame_err": 1,
+        "cfg": 7,
+        "overrun": 1
+      },
+      "group_owners": {
+        "access": "access",
+        "soft_reset": "access",
+        "start_cmd": "access",
+        "baud_next": "access",
+        "error": "access",
+        "write_ok": "access",
+        "read_rx": "access",
+        "write_baud": "access",
+        "write_cfg": "access",
+        "pready": "access",
+        "pslverr": "access",
+        "start_tx": "access",
+        "D:tx_data": "ctrl_next",
+        "D:cfg": "ctrl_next",
+        "D:baud": "ctrl_next",
+        "D:ier": "ctrl_next",
+        "D:reset_hold": "ctrl_next",
+        "tx_data": "ctrl_state",
+        "cfg": "ctrl_state",
+        "baud": "ctrl_state",
+        "ier": "ctrl_state",
+        "reset_hold": "ctrl_state",
+        "D:rx_data": "rx_next",
+        "D:rx_done": "rx_next",
+        "D:parity_err": "rx_next",
+        "D:frame_err": "rx_next",
+        "D:overrun": "rx_next",
+        "rx_data": "rx_state",
+        "rx_done": "rx_state",
+        "parity_err": "rx_state",
+        "frame_err": "rx_state",
+        "overrun": "rx_state",
+        "prdata": "read"
+      },
+      "group_input_dependencies": {
+        "access": [
+          "baud",
+          "paddr",
+          "penable",
+          "presetn",
+          "psel",
+          "pstrb",
+          "pwdata",
+          "pwrite",
+          "reset_hold",
+          "rx_busy",
+          "tx_done"
+        ],
+        "ctrl_next": [
+          "baud",
+          "baud_next",
+          "cfg",
+          "ier",
+          "paddr",
+          "pstrb",
+          "pwdata",
+          "soft_reset",
+          "tx_data",
+          "write_baud",
+          "write_cfg",
+          "write_ok"
+        ],
+        "ctrl_state": [
+          "D:baud",
+          "D:cfg",
+          "D:ier",
+          "D:reset_hold",
+          "D:tx_data"
+        ],
+        "rx_next": [
+          "frame_err",
+          "overrun",
+          "parity_err",
+          "read_rx",
+          "rx_complete",
+          "rx_data",
+          "rx_done",
+          "rx_frame_bad",
+          "rx_parity_bad",
+          "rx_shift",
+          "soft_reset"
+        ],
+        "rx_state": [
+          "D:frame_err",
+          "D:overrun",
+          "D:parity_err",
+          "D:rx_data",
+          "D:rx_done"
+        ],
+        "read": [
+          "access",
+          "baud",
+          "cfg",
+          "frame_err",
+          "ier",
+          "overrun",
+          "paddr",
+          "parity_err",
+          "pwrite",
+          "rx_busy",
+          "rx_data",
+          "rx_done",
+          "tx_data",
+          "tx_done"
+        ]
+      },
+      "assignment_evidence": {
+        "unused_pwdata": [
+          {
+            "lhs": "unused_pwdata",
+            "rhs": "&{1'b0, pwdata[31:16]}",
+            "controls": []
+          }
+        ],
+        "unused_pstrb": [
+          {
+            "lhs": "unused_pstrb",
+            "rhs": "&{1'b0, pstrb[3:2]}",
+            "controls": []
+          }
+        ],
+        "access": [
+          {
+            "lhs": "access",
+            "rhs": "presetn && !reset_hold && psel && penable",
+            "controls": []
+          }
+        ],
+        "start_cmd": [
+          {
+            "lhs": "start_cmd",
+            "rhs": "pstrb[0] && pwdata[0]",
+            "controls": []
+          }
+        ],
+        "baud_next": [
+          {
+            "lhs": "baud_next",
+            "rhs": "{pstrb[1] ? pwdata[15:8] : baud[15:8],\n                             pstrb[0] ? pwdata[7:0] : baud[7:0]}",
+            "controls": []
+          }
+        ],
+        "write_ok": [
+          {
+            "lhs": "write_ok",
+            "rhs": "access && pwrite && !error",
+            "controls": []
+          }
+        ],
+        "read_rx": [
+          {
+            "lhs": "read_rx",
+            "rhs": "access && !pwrite && paddr == RXDATA",
+            "controls": []
+          }
+        ],
+        "soft_reset": [
+          {
+            "lhs": "soft_reset ",
+            "rhs": "access && pwrite && paddr == CTRL && pstrb[1] && pwdata[8]",
+            "controls": []
+          }
+        ],
+        "write_baud": [
+          {
+            "lhs": "write_baud ",
+            "rhs": "write_ok && paddr == BAUD && (|pstrb[1:0])",
+            "controls": []
+          }
+        ],
+        "write_cfg": [
+          {
+            "lhs": "write_cfg ",
+            "rhs": "write_ok && paddr == CFG && pstrb[0]",
+            "controls": []
+          }
+        ],
+        "pready": [
+          {
+            "lhs": "pready ",
+            "rhs": "1'b1",
+            "controls": []
+          }
+        ],
+        "pslverr": [
+          {
+            "lhs": "pslverr ",
+            "rhs": "access && error",
+            "controls": []
+          }
+        ],
+        "start_tx": [
+          {
+            "lhs": "start_tx ",
+            "rhs": "write_ok && paddr == CTRL && start_cmd",
+            "controls": []
+          }
+        ],
+        "error": [
+          {
+            "lhs": "error",
+            "rhs": "1'b0",
+            "controls": []
+          },
+          {
+            "lhs": "error",
+            "rhs": "pwrite && pstrb [ 0 ] && ! tx_done",
+            "controls": [
+              "paddr"
+            ]
+          },
+          {
+            "lhs": "error",
+            "rhs": "pwrite",
+            "controls": [
+              "paddr"
+            ]
+          },
+          {
+            "lhs": "error",
+            "rhs": "pwrite && ! soft_reset && start_cmd && ! tx_done",
+            "controls": [
+              "paddr"
+            ]
+          },
+          {
+            "lhs": "error",
+            "rhs": "pwrite && pstrb [ 0 ] && ( ! tx_done || rx_busy )",
+            "controls": [
+              "paddr"
+            ]
+          },
+          {
+            "lhs": "error",
+            "rhs": "pwrite && ( | pstrb [ 1 : 0 ] ) && ( ! tx_done || rx_busy || baud_next [ 1 1 : 0 ] == 12'd0 )",
+            "controls": [
+              "paddr"
+            ]
+          },
+          {
+            "lhs": "error",
+            "rhs": "1'b0",
+            "controls": [
+              "paddr"
+            ]
+          },
+          {
+            "lhs": "error",
+            "rhs": "1'b1",
+            "controls": [
+              "paddr"
+            ]
+          }
+        ],
+        "prdata": [
+          {
+            "lhs": "prdata",
+            "rhs": "32'd0",
+            "controls": []
+          },
+          {
+            "lhs": "prdata",
+            "rhs": "{ 24'd0 , tx_data }",
+            "controls": [
+              "access",
+              "paddr",
+              "pwrite"
+            ]
+          },
+          {
+            "lhs": "prdata",
+            "rhs": "{ 24'd0 , rx_data }",
+            "controls": [
+              "access",
+              "paddr",
+              "pwrite"
+            ]
+          },
+          {
+            "lhs": "prdata",
+            "rhs": "{ 25'd0 , cfg }",
+            "controls": [
+              "access",
+              "paddr",
+              "pwrite"
+            ]
+          },
+          {
+            "lhs": "prdata",
+            "rhs": "{ 24'd0 , overrun , frame_err , cfg [ 6 : 5 ] , rx_busy , parity_err , rx_done , tx_done }",
+            "controls": [
+              "access",
+              "paddr",
+              "pwrite"
+            ]
+          },
+          {
+            "lhs": "prdata",
+            "rhs": "{ 16'd0 , baud }",
+            "controls": [
+              "access",
+              "paddr",
+              "pwrite"
+            ]
+          },
+          {
+            "lhs": "prdata",
+            "rhs": "{ 29'd0 , ier }",
+            "controls": [
+              "access",
+              "paddr",
+              "pwrite"
+            ]
+          },
+          {
+            "lhs": "prdata",
+            "rhs": "32'd0",
+            "controls": [
+              "access",
+              "paddr",
+              "pwrite"
+            ]
+          }
+        ],
+        "reset_hold": [
+          {
+            "lhs": "reset_hold",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "reset_hold",
+            "rhs": "soft_reset",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ],
+        "tx_data": [
+          {
+            "lhs": "tx_data",
+            "rhs": "8'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "tx_data",
+            "rhs": "8'd0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "tx_data",
+            "rhs": "pwdata [ 7 : 0 ]",
+            "controls": [
+              "paddr",
+              "presetn",
+              "pstrb",
+              "soft_reset",
+              "write_ok"
+            ]
+          }
+        ],
+        "rx_data": [
+          {
+            "lhs": "rx_data",
+            "rhs": "8'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_data",
+            "rhs": "8'd0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_data",
+            "rhs": "rx_shift",
+            "controls": [
+              "presetn",
+              "read_rx",
+              "rx_complete",
+              "rx_done",
+              "soft_reset"
+            ]
+          }
+        ],
+        "cfg": [
+          {
+            "lhs": "cfg",
+            "rhs": "7'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "cfg",
+            "rhs": "7'd0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "cfg",
+            "rhs": "pwdata [ 6 : 0 ]",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "write_cfg"
+            ]
+          }
+        ],
+        "baud": [
+          {
+            "lhs": "baud",
+            "rhs": "16'h900d",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "baud",
+            "rhs": "16'h900d",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "baud",
+            "rhs": "baud_next",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "write_baud"
+            ]
+          }
+        ],
+        "ier": [
+          {
+            "lhs": "ier",
+            "rhs": "3'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "ier",
+            "rhs": "3'd0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "ier",
+            "rhs": "pwdata [ 2 : 0 ]",
+            "controls": [
+              "paddr",
+              "presetn",
+              "pstrb",
+              "soft_reset",
+              "write_ok"
+            ]
+          }
+        ],
+        "rx_done": [
+          {
+            "lhs": "rx_done",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_done",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_done",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "read_rx",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_done",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn",
+              "read_rx",
+              "rx_complete",
+              "rx_done",
+              "soft_reset"
+            ]
+          }
+        ],
+        "parity_err": [
+          {
+            "lhs": "parity_err",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "parity_err",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "parity_err",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "read_rx",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "parity_err",
+            "rhs": "rx_parity_bad",
+            "controls": [
+              "presetn",
+              "read_rx",
+              "rx_complete",
+              "rx_done",
+              "soft_reset"
+            ]
+          }
+        ],
+        "frame_err": [
+          {
+            "lhs": "frame_err",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "frame_err",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "frame_err",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "read_rx",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "frame_err",
+            "rhs": "rx_frame_bad",
+            "controls": [
+              "presetn",
+              "read_rx",
+              "rx_complete",
+              "rx_done",
+              "soft_reset"
+            ]
+          }
+        ],
+        "overrun": [
+          {
+            "lhs": "overrun",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "overrun",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "overrun",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "read_rx",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "overrun",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn",
+              "read_rx",
+              "rx_complete",
+              "rx_done",
+              "soft_reset"
+            ]
+          }
+        ]
+      },
+      "conservative_control_dependencies": true
+    },
+    "baud_timing": {
+      "state_bits": 16,
+      "state_widths": {
+        "baud_acc": 4,
+        "baud_count": 12
+      },
+      "group_owners": {
+        "baud_sum": "sum",
+        "baud_limit": "limit",
+        "D:baud_count": "next",
+        "D:baud_acc": "next",
+        "baud_count": "state",
+        "baud_acc": "state",
+        "tick": "compare"
+      },
+      "group_input_dependencies": {
+        "sum": [
+          "baud",
+          "baud_acc"
+        ],
+        "limit": [
+          "baud",
+          "baud_sum"
+        ],
+        "next": [
+          "baud_acc",
+          "baud_count",
+          "baud_sum",
+          "soft_reset",
+          "tick",
+          "write_baud"
+        ],
+        "state": [
+          "D:baud_acc",
+          "D:baud_count"
+        ],
+        "compare": [
+          "baud_count",
+          "baud_limit"
+        ]
+      },
+      "assignment_evidence": {
+        "baud_sum": [
+          {
+            "lhs": "baud_sum",
+            "rhs": "{1'b0,baud_acc} + {1'b0,baud[15:12]}",
+            "controls": []
+          }
+        ],
+        "baud_limit": [
+          {
+            "lhs": "baud_limit",
+            "rhs": "baud_sum[4] ? baud[11:0] : baud[11:0]-12'd1",
+            "controls": []
+          }
+        ],
+        "tick": [
+          {
+            "lhs": "tick ",
+            "rhs": "baud_count == baud_limit",
+            "controls": []
+          }
+        ],
+        "baud_count": [
+          {
+            "lhs": "baud_count",
+            "rhs": "12'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "baud_count",
+            "rhs": "12'd0",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "write_baud"
+            ]
+          },
+          {
+            "lhs": "baud_count",
+            "rhs": "12'd0",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "write_baud"
+            ]
+          },
+          {
+            "lhs": "baud_count",
+            "rhs": "baud_count + 12'd1",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "write_baud"
+            ]
+          }
+        ],
+        "baud_acc": [
+          {
+            "lhs": "baud_acc",
+            "rhs": "4'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "baud_acc",
+            "rhs": "4'd0",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "write_baud"
+            ]
+          },
+          {
+            "lhs": "baud_acc",
+            "rhs": "baud_sum [ 3 : 0 ]",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "write_baud"
+            ]
+          }
+        ]
+      },
+      "conservative_control_dependencies": true
+    },
+    "uart_tx": {
+      "state_bits": 13,
+      "state_widths": {
+        "tx_second_stop": 1,
+        "tx_state": 3,
+        "tx": 1,
+        "tx_idx": 3,
+        "tx_phase": 4,
+        "tx_parity": 1
+      },
+      "group_owners": {
+        "last_bit": "format",
+        "D:tx_state": "next",
+        "D:tx_idx": "next",
+        "D:tx_phase": "next",
+        "D:tx_second_stop": "next",
+        "D:tx": "next",
+        "D:tx_parity": "next",
+        "tx_state": "state",
+        "tx_idx": "state",
+        "tx_phase": "state",
+        "tx_second_stop": "state",
+        "tx": "state",
+        "tx_parity": "state",
+        "tx_done": "done"
+      },
+      "group_input_dependencies": {
+        "format": [
+          "cfg"
+        ],
+        "next": [
+          "cfg",
+          "cts_sync",
+          "last_bit",
+          "soft_reset",
+          "start_tx",
+          "tick",
+          "tx",
+          "tx_data",
+          "tx_idx",
+          "tx_parity",
+          "tx_phase",
+          "tx_second_stop",
+          "tx_state"
+        ],
+        "state": [
+          "D:tx",
+          "D:tx_idx",
+          "D:tx_parity",
+          "D:tx_phase",
+          "D:tx_second_stop",
+          "D:tx_state"
+        ],
+        "done": [
+          "tx_state"
+        ]
+      },
+      "assignment_evidence": {
+        "unused_cfg": [
+          {
+            "lhs": "unused_cfg",
+            "rhs": "&{1'b0, cfg[6]}",
+            "controls": []
+          }
+        ],
+        "last_bit": [
+          {
+            "lhs": "last_bit",
+            "rhs": "3'd4 + {1'b0,cfg[1:0]}",
+            "controls": []
+          }
+        ],
+        "tx_done": [
+          {
+            "lhs": "tx_done ",
+            "rhs": "tx_state == IDLE",
+            "controls": []
+          }
+        ],
+        "tx": [
+          {
+            "lhs": "tx",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "tx",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "tx",
+            "rhs": "1'b0",
+            "controls": [
+              "cts_sync",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx",
+            "rhs": "tx_data [ 0 ]",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_phase",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx",
+            "rhs": "cfg [ 3 ] ? tx_parity : 1'b1",
+            "controls": [
+              "last_bit",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_idx",
+              "tx_phase",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx",
+            "rhs": "tx_data [ tx_idx + 3'd1 ]",
+            "controls": [
+              "last_bit",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_idx",
+              "tx_phase",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_phase",
+              "tx_state"
+            ]
+          }
+        ],
+        "tx_state": [
+          {
+            "lhs": "tx_state",
+            "rhs": "IDLE",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "tx_state",
+            "rhs": "IDLE",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "tx_state",
+            "rhs": "WAIT_CTS",
+            "controls": [
+              "cfg",
+              "presetn",
+              "soft_reset",
+              "start_tx",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_state",
+            "rhs": "START",
+            "controls": [
+              "cts_sync",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_state",
+            "rhs": "DATA",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_phase",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_state",
+            "rhs": "cfg [ 3 ] ? PARITY : STOP",
+            "controls": [
+              "last_bit",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_idx",
+              "tx_phase",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_state",
+            "rhs": "STOP",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_phase",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_state",
+            "rhs": "IDLE",
+            "controls": [
+              "cfg",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_phase",
+              "tx_second_stop",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_state",
+            "rhs": "IDLE",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_phase",
+              "tx_state"
+            ]
+          }
+        ],
+        "tx_phase": [
+          {
+            "lhs": "tx_phase",
+            "rhs": "4'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "tx_phase",
+            "rhs": "4'd0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "tx_phase",
+            "rhs": "4'd0",
+            "controls": [
+              "cts_sync",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_phase",
+            "rhs": "tx_phase + 4'd1",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_state"
+            ]
+          }
+        ],
+        "tx_idx": [
+          {
+            "lhs": "tx_idx",
+            "rhs": "3'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "tx_idx",
+            "rhs": "3'd0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "tx_idx",
+            "rhs": "3'd0",
+            "controls": [
+              "cts_sync",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_idx",
+            "rhs": "tx_idx + 3'd1",
+            "controls": [
+              "last_bit",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_idx",
+              "tx_phase",
+              "tx_state"
+            ]
+          }
+        ],
+        "tx_parity": [
+          {
+            "lhs": "tx_parity",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "tx_parity",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "tx_parity",
+            "rhs": "! cfg [ 4 ]",
+            "controls": [
+              "cts_sync",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_parity",
+            "rhs": "tx_parity ^ tx_data [ 0 ]",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_phase",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_parity",
+            "rhs": "tx_parity ^ tx_data [ tx_idx + 3'd1 ]",
+            "controls": [
+              "last_bit",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_idx",
+              "tx_phase",
+              "tx_state"
+            ]
+          }
+        ],
+        "tx_second_stop": [
+          {
+            "lhs": "tx_second_stop",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "tx_second_stop",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "tx_second_stop",
+            "rhs": "1'b0",
+            "controls": [
+              "cts_sync",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_state"
+            ]
+          },
+          {
+            "lhs": "tx_second_stop",
+            "rhs": "1'b1",
+            "controls": [
+              "cfg",
+              "presetn",
+              "soft_reset",
+              "tick",
+              "tx_phase",
+              "tx_second_stop",
+              "tx_state"
+            ]
+          }
+        ]
+      },
+      "conservative_control_dependencies": true
+    },
+    "uart_rx": {
+      "state_bits": 23,
+      "state_widths": {
+        "rx_stop_bad": 1,
+        "rx_parity_bad": 1,
+        "rx_state": 3,
+        "rx_prev": 1,
+        "rx_idx": 3,
+        "rx_phase": 4,
+        "rx_shift": 8,
+        "rx_parity": 1,
+        "rx_second_stop": 1
+      },
+      "group_owners": {
+        "last_bit": "format",
+        "D:rx_state": "next",
+        "D:rx_idx": "next",
+        "D:rx_phase": "next",
+        "D:rx_prev": "next",
+        "D:rx_second_stop": "next",
+        "D:rx_shift": "next",
+        "D:rx_parity": "next",
+        "D:rx_parity_bad": "next",
+        "D:rx_stop_bad": "next",
+        "rx_state": "state",
+        "rx_idx": "state",
+        "rx_phase": "state",
+        "rx_prev": "state",
+        "rx_second_stop": "state",
+        "rx_shift": "state",
+        "rx_parity": "state",
+        "rx_parity_bad": "state",
+        "rx_stop_bad": "state",
+        "rx_sample": "sample",
+        "rx_busy": "status",
+        "rx_complete": "status",
+        "rx_frame_bad": "status"
+      },
+      "group_input_dependencies": {
+        "format": [
+          "cfg"
+        ],
+        "next": [
+          "cfg",
+          "last_bit",
+          "rx_complete",
+          "rx_idx",
+          "rx_parity",
+          "rx_parity_bad",
+          "rx_phase",
+          "rx_prev",
+          "rx_sample",
+          "rx_second_stop",
+          "rx_shift",
+          "rx_state",
+          "rx_stop_bad",
+          "rx_sync",
+          "soft_reset",
+          "tick",
+          "write_baud",
+          "write_cfg"
+        ],
+        "state": [
+          "D:rx_idx",
+          "D:rx_parity",
+          "D:rx_parity_bad",
+          "D:rx_phase",
+          "D:rx_prev",
+          "D:rx_second_stop",
+          "D:rx_shift",
+          "D:rx_state",
+          "D:rx_stop_bad"
+        ],
+        "sample": [
+          "rx_phase",
+          "tick"
+        ],
+        "status": [
+          "cfg",
+          "rx_sample",
+          "rx_second_stop",
+          "rx_state",
+          "rx_stop_bad",
+          "rx_sync"
+        ]
+      },
+      "assignment_evidence": {
+        "unused_cfg": [
+          {
+            "lhs": "unused_cfg",
+            "rhs": "&{1'b0, cfg[5]}",
+            "controls": []
+          }
+        ],
+        "last_bit": [
+          {
+            "lhs": "last_bit",
+            "rhs": "3'd4 + {1'b0,cfg[1:0]}",
+            "controls": []
+          }
+        ],
+        "rx_sample": [
+          {
+            "lhs": "rx_sample",
+            "rhs": "tick && rx_phase == 4'd7",
+            "controls": []
+          }
+        ],
+        "rx_busy": [
+          {
+            "lhs": "rx_busy ",
+            "rhs": "rx_state != IDLE && rx_state != START",
+            "controls": []
+          }
+        ],
+        "rx_complete": [
+          {
+            "lhs": "rx_complete ",
+            "rhs": "rx_sample && rx_state == STOP && (!cfg[2] || rx_second_stop)",
+            "controls": []
+          }
+        ],
+        "rx_frame_bad": [
+          {
+            "lhs": "rx_frame_bad ",
+            "rhs": "rx_stop_bad || !rx_sync",
+            "controls": []
+          }
+        ],
+        "rx_prev": [
+          {
+            "lhs": "rx_prev",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_prev",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_prev",
+            "rhs": "rx_sync",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_prev",
+            "rhs": "rx_sync",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          }
+        ],
+        "rx_state": [
+          {
+            "lhs": "rx_state",
+            "rhs": "IDLE",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_state",
+            "rhs": "IDLE",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_state",
+            "rhs": "IDLE",
+            "controls": [
+              "presetn",
+              "soft_reset",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_state",
+            "rhs": "START",
+            "controls": [
+              "cfg",
+              "presetn",
+              "rx_prev",
+              "rx_state",
+              "rx_sync",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_state",
+            "rhs": "rx_sync ? IDLE : DATA",
+            "controls": [
+              "presetn",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_state",
+            "rhs": "cfg [ 3 ] ? PARITY : STOP",
+            "controls": [
+              "last_bit",
+              "presetn",
+              "rx_idx",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_state",
+            "rhs": "STOP",
+            "controls": [
+              "presetn",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_state",
+            "rhs": "IDLE",
+            "controls": [
+              "presetn",
+              "rx_complete",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_state",
+            "rhs": "IDLE",
+            "controls": [
+              "presetn",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          }
+        ],
+        "rx_phase": [
+          {
+            "lhs": "rx_phase",
+            "rhs": "4'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_phase",
+            "rhs": "4'd0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_phase",
+            "rhs": "4'd0",
+            "controls": [
+              "cfg",
+              "presetn",
+              "rx_prev",
+              "rx_state",
+              "rx_sync",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_phase",
+            "rhs": "rx_phase + 4'd1",
+            "controls": [
+              "presetn",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          }
+        ],
+        "rx_idx": [
+          {
+            "lhs": "rx_idx",
+            "rhs": "3'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_idx",
+            "rhs": "3'd0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_idx",
+            "rhs": "3'd0",
+            "controls": [
+              "cfg",
+              "presetn",
+              "rx_prev",
+              "rx_state",
+              "rx_sync",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_idx",
+            "rhs": "rx_idx + 3'd1",
+            "controls": [
+              "last_bit",
+              "presetn",
+              "rx_idx",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          }
+        ],
+        "rx_shift": [
+          {
+            "lhs": "rx_shift",
+            "rhs": "8'd0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_shift",
+            "rhs": "8'd0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_shift",
+            "rhs": "8'd0",
+            "controls": [
+              "cfg",
+              "presetn",
+              "rx_prev",
+              "rx_state",
+              "rx_sync",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_shift [ rx_idx ]",
+            "rhs": "rx_sync",
+            "controls": [
+              "presetn",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          }
+        ],
+        "rx_parity": [
+          {
+            "lhs": "rx_parity",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_parity",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_parity",
+            "rhs": "! cfg [ 4 ]",
+            "controls": [
+              "cfg",
+              "presetn",
+              "rx_prev",
+              "rx_state",
+              "rx_sync",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_parity",
+            "rhs": "rx_parity ^ rx_sync",
+            "controls": [
+              "presetn",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          }
+        ],
+        "rx_parity_bad": [
+          {
+            "lhs": "rx_parity_bad",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_parity_bad",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_parity_bad",
+            "rhs": "1'b0",
+            "controls": [
+              "cfg",
+              "presetn",
+              "rx_prev",
+              "rx_state",
+              "rx_sync",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_parity_bad",
+            "rhs": "rx_sync != rx_parity",
+            "controls": [
+              "presetn",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          }
+        ],
+        "rx_stop_bad": [
+          {
+            "lhs": "rx_stop_bad",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_stop_bad",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_stop_bad",
+            "rhs": "1'b0",
+            "controls": [
+              "cfg",
+              "presetn",
+              "rx_prev",
+              "rx_state",
+              "rx_sync",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_stop_bad",
+            "rhs": "rx_stop_bad || ! rx_sync",
+            "controls": [
+              "presetn",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          }
+        ],
+        "rx_second_stop": [
+          {
+            "lhs": "rx_second_stop",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "rx_second_stop",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "rx_second_stop",
+            "rhs": "1'b0",
+            "controls": [
+              "cfg",
+              "presetn",
+              "rx_prev",
+              "rx_state",
+              "rx_sync",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          },
+          {
+            "lhs": "rx_second_stop",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn",
+              "rx_complete",
+              "rx_sample",
+              "rx_state",
+              "soft_reset",
+              "tick",
+              "write_baud",
+              "write_cfg"
+            ]
+          }
+        ]
+      },
+      "conservative_control_dependencies": true
+    },
+    "irq_ctrl": {
+      "state_bits": 1,
+      "state_widths": {
+        "irq": 1
+      },
+      "group_owners": {
+        "D:irq": "next",
+        "irq": "state"
+      },
+      "group_input_dependencies": {
+        "next": [
+          "frame_err",
+          "ier",
+          "overrun",
+          "parity_err",
+          "rx_done",
+          "soft_reset",
+          "tx_done"
+        ],
+        "state": [
+          "D:irq"
+        ]
+      },
+      "assignment_evidence": {
+        "irq": [
+          {
+            "lhs": "irq",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "irq",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          },
+          {
+            "lhs": "irq",
+            "rhs": "( ier [ 0 ] && tx_done ) || ( ier [ 1 ] && rx_done ) || ( ier [ 2 ] && ( parity_err || frame_err || overrun ) )",
+            "controls": [
+              "presetn",
+              "soft_reset"
+            ]
+          }
+        ]
+      },
+      "conservative_control_dependencies": true
+    },
+    "rts_ctrl": {
+      "state_bits": 1,
+      "state_widths": {
+        "reset_pending": 1
+      },
+      "group_owners": {
+        "reset_pending": "state",
+        "rts_n": "output"
+      },
+      "group_input_dependencies": {
+        "state": [],
+        "output": [
+          "presetn",
+          "reset_hold",
+          "reset_pending",
+          "rx_dis",
+          "rx_done"
+        ]
+      },
+      "assignment_evidence": {
+        "rts_n": [
+          {
+            "lhs": "rts_n ",
+            "rhs": "!presetn || reset_pending || reset_hold || rx_dis || rx_done",
+            "controls": []
+          }
+        ],
+        "reset_pending": [
+          {
+            "lhs": "reset_pending",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "reset_pending",
+            "rhs": "1'b0",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ]
+      },
+      "conservative_control_dependencies": true
+    },
+    "sync_2ff": {
+      "state_bits": 2,
+      "state_widths": {
+        "meta": 1,
+        "dout": 1
+      },
+      "group_owners": {
+        "meta": "meta",
+        "dout": "dout"
+      },
+      "group_input_dependencies": {
+        "meta": [
+          "din"
+        ],
+        "dout": [
+          "meta"
+        ]
+      },
+      "assignment_evidence": {
+        "meta": [
+          {
+            "lhs": "meta",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "meta",
+            "rhs": "din",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ],
+        "dout": [
+          {
+            "lhs": "dout",
+            "rhs": "1'b1",
+            "controls": [
+              "presetn"
+            ]
+          },
+          {
+            "lhs": "dout",
+            "rhs": "meta",
+            "controls": [
+              "presetn"
+            ]
+          }
+        ]
+      },
+      "conservative_control_dependencies": true
+    }
+  },
+  "scope": "Diagram/source review; no new functional simulation or conformance proof.",
+  "source_integrity": "11/11 RTL SHA256 unchanged",
+  "generator_sha256": {
+    "review_architecture.py": "7aaadbdcf4d142fba61ef6458da37d714e628ec1bbbf9d358578b8446ccf4018",
+    "rtl_dependencies.py": "f1ed6f5471bf6baff9d160797b4ce5f0403b8d1163e3530af9ba20e642f6124f",
+    "build_hardware.py": "aff55543f87310aa50a0a980fadccfaa55386049f9038a381e2269342eb2ca79",
+    "build_diagrams.py": "079387ecf071876c7b07cb6f7e73ca2a6abd263df998842925418c64f8adae90"
+  },
+  "spec_literal_interface": {
+    "module": "apb_uart",
+    "ports": 16,
+    "all_match": true
+  },
+  "clock_domain_checks": {
+    "apb_regs": {
+      "clock": "pclk",
+      "async_active_low_reset": "presetn"
+    },
+    "baud_timing": {
+      "clock": "pclk",
+      "async_active_low_reset": "presetn"
+    },
+    "irq_ctrl": {
+      "clock": "pclk",
+      "async_active_low_reset": "presetn"
+    },
+    "rts_ctrl": {
+      "clock": "pclk",
+      "async_active_low_reset": "presetn"
+    },
+    "spi2apb": {
+      "clock": "pclk",
+      "async_active_low_reset": "presetn"
+    },
+    "sync_2ff": {
+      "clock": "pclk",
+      "async_active_low_reset": "presetn"
+    },
+    "uart_rx": {
+      "clock": "pclk",
+      "async_active_low_reset": "presetn"
+    },
+    "uart_tx": {
+      "clock": "pclk",
+      "async_active_low_reset": "presetn"
+    }
+  },
+  "individual_editable_pages": 11,
+  "deliverable": "APB_UART_ARCHITECTURE_REVIEWED.drawio",
+  "task_state": "DONE",
+  "owner": "Codex",
+  "allowed_changes": "Project diagrams and diagram generator/audit scripts only; RTL unchanged.",
+  "native_ui_review": {
+    "application": "VS Code Draw.io Integration",
+    "date": "2026-12-11",
+    "file": "modules/07_uart_tx.drawio",
+    "observed": "Reviewed TX page opens in native editable diagram editor; orthogonal D/Q layout and width labels rendered. Full montage and TX/RX/APB detail PNGs also inspected."
+  },
+  "totals": {
+    "pages": 11,
+    "rtl_port_occurrences": 137,
+    "nets": 258,
+    "connected_edge_segments": 447,
+    "floating_edges": 0,
+    "foreign_box_transits": 0,
+    "distinct_net_stroke_overlaps": 0
+  }
+}

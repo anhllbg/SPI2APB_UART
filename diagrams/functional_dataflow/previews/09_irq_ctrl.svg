@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1510" height="980" viewBox="0 0 1510 980"><rect width="100%" height="100%" fill="white"/>
+<rect x="698.0" y="36.5" width="114.0" height="37" fill="white"/>
+<text x="704.0" y="67.5" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#111111">irq_ctrl</text>
+<rect x="596.015625" y="91.0" width="317.96875" height="24" fill="white"/>
+<text x="602.015625" y="109.0" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#111111">KIẾN TRÚC CHỨC NĂNG / DATAFLOW</text>
+<rect x="480" y="220" width="370" height="380" fill="white" stroke="#111111" stroke-width="1.6"/>
+<rect x="534.0" y="395.5" width="262.0" height="29" fill="white"/>
+<text x="540.0" y="418.5" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#111111">MẶT NẠ / ĐĂNG KÝ IRQ</text>
+<rect x="390.0" y="234.0" width="76.0" height="22" fill="white"/>
+<text x="400.0" y="250.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">frame_err</text>
+<rect x="438.0" y="286.0" width="28.0" height="22" fill="white"/>
+<text x="448.0" y="302.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">ier</text>
+<rect x="404.0" y="338.0" width="62.0" height="22" fill="white"/>
+<text x="414.0" y="354.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">overrun</text>
+<rect x="392.0" y="390.0" width="74.0" height="22" fill="white"/>
+<text x="402.0" y="406.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">parity_err</text>
+<rect x="401.0" y="442.0" width="65.0" height="22" fill="white"/>
+<text x="411.0" y="458.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">rx_done</text>
+<rect x="402.0" y="494.0" width="64.0" height="22" fill="white"/>
+<text x="412.0" y="510.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">tx_done</text>
+<rect x="864" y="234.0" width="28.0" height="22" fill="white"/>
+<text x="866" y="250.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">irq</text>
+<polyline points="572.5,644 572.5,600" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="572.5,600 567.5,610 577.5,610" fill="#111111"/>
+<rect x="543.0" y="656.0" width="59.0" height="22" fill="white"/>
+<text x="549.0" y="672.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">pclk / 1</text>
+<polyline points="665.0,644 665.0,600" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="665.0,600 660.0,610 670.0,610" fill="#111111"/>
+<rect x="624.5" y="656.0" width="81.0" height="22" fill="white"/>
+<text x="630.5" y="672.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">presetn / 1</text>
+<polyline points="757.5,644 757.5,600" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="757.5,600 752.5,610 762.5,610" fill="#111111"/>
+<rect x="709.0" y="656.0" width="97.0" height="22" fill="white"/>
+<text x="715.0" y="672.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">soft_reset / 1</text>
+<polyline points="300,262 480,262" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="480,262 470,257 470,267" fill="#111111"/>
+<path d="M331.0,267.0L341.0,257.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="326.0" y="272.0" width="20.0" height="22" fill="white"/>
+<text x="332.0" y="288.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">1</text>
+<path d="M300,256V268" stroke="#111111"/>
+<polyline points="300,314 480,314" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="480,314 470,309 470,319" fill="#111111"/>
+<path d="M331.0,319.0L341.0,309.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="326.0" y="324.0" width="20.0" height="22" fill="white"/>
+<text x="332.0" y="340.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">3</text>
+<path d="M300,308V320" stroke="#111111"/>
+<polyline points="300,366 480,366" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="480,366 470,361 470,371" fill="#111111"/>
+<path d="M331.0,371.0L341.0,361.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="326.0" y="376.0" width="20.0" height="22" fill="white"/>
+<text x="332.0" y="392.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">1</text>
+<path d="M300,360V372" stroke="#111111"/>
+<polyline points="300,418 480,418" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="480,418 470,413 470,423" fill="#111111"/>
+<path d="M331.0,423.0L341.0,413.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="326.0" y="428.0" width="20.0" height="22" fill="white"/>
+<text x="332.0" y="444.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">1</text>
+<path d="M300,412V424" stroke="#111111"/>
+<polyline points="300,470 480,470" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="480,470 470,465 470,475" fill="#111111"/>
+<path d="M331.0,475.0L341.0,465.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="326.0" y="480.0" width="20.0" height="22" fill="white"/>
+<text x="332.0" y="496.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">1</text>
+<path d="M300,464V476" stroke="#111111"/>
+<polyline points="300,522 480,522" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="480,522 470,517 470,527" fill="#111111"/>
+<path d="M331.0,527.0L341.0,517.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="326.0" y="532.0" width="20.0" height="22" fill="white"/>
+<text x="332.0" y="548.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">1</text>
+<path d="M300,516V528" stroke="#111111"/>
+<polyline points="850,262 1030,262" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="1030,262 1020,257 1020,267" fill="#111111"/>
+<path d="M989.0,267.0L999.0,257.0" stroke="#111111" stroke-width="1.5"/>
+<rect x="984.0" y="272.0" width="20.0" height="22" fill="white"/>
+<text x="990.0" y="288.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">1</text>
+<path d="M1030,256V268" stroke="#111111"/>
+<rect x="478" y="859.0" width="565.0" height="22" fill="white"/>
+<text x="480" y="875.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">IN: pclk, presetn, soft_reset, ier[2:0], tx_done, rx_done, parity_err, frame_err, overrun</text>
+<rect x="478" y="891.0" width="67.984375" height="22" fill="white"/>
+<text x="480" y="907.0" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#111111">OUT: irq</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2448" height="864" viewBox="0 0 2448 864" role="img" aria-labelledby="title desc"><title id="title">sync_2ff</title><desc id="desc">Functional architecture derived from RTL, connected orthogonal wires with bus-width ticks.</desc><rect width="100%" height="100%" fill="white"/>
+<rect x="384" y="96" width="1680" height="672" fill="none" stroke="#000000" stroke-width="2"/>
+<text x="1224" y="132" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#000">sync_2ff</text>
+<rect x="636" y="180" width="456" height="288" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="9 7"/>
+<text x="648" y="207" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#000">ĐỒNG BỘ TẦNG 1</text>
+<rect x="1356" y="180" width="456" height="288" fill="none" stroke="#16803D" stroke-width="1.5" stroke-dasharray="9 7"/>
+<text x="1368" y="207" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#000">ĐỒNG BỘ TẦNG 2</text>
+<polyline points="384,588 804,588 804,480" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polyline points="804,480 804,432" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="804,432 800,440 808,440" fill="black"/>
+<polyline points="804,480 1524,480 1524,432" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1524,432 1520,440 1528,440" fill="black"/>
+<polyline points="384,648 924,648 924,504" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polyline points="924,504 1644,504 1644,432" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1644,432 1640,440 1648,440" fill="black"/>
+<polyline points="924,504 924,432" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="924,432 920,440 928,440" fill="black"/>
+<polyline points="384,240 636,240 636,324 672,324" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="672,324 664,320 664,328" fill="black"/>
+<polyline points="1776,324 2028,324 2028,240 2064,240" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="2064,240 2056,236 2056,244" fill="black"/>
+<polyline points="1056,324 1392,324" fill="none" stroke="#000000" stroke-width="1.3"/>
+<polygon points="1392,324 1384,320 1384,328" fill="black"/>
+<circle cx="924" cy="480" r="5" fill="white"/><path d="M924,474V486" stroke="black" fill="none"/><path d="M918,480A6,6 0 0 1 930,480" stroke="black" fill="none"/>
+<circle cx="804" cy="480" r="3" fill="black"/>
+<circle cx="924" cy="504" r="3" fill="black"/>
+<rect x="672" y="240" width="384" height="192" fill="white" stroke="#000000" stroke-width="1.5"/>
+<text x="864" y="267" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">Lấy mẫu đầu vào</text>
+<polyline points="672,300 1056,300" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="684" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">din</text>
+<circle cx="672" cy="324" r="2" fill="black"/>
+<text x="1044" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">meta</text>
+<circle cx="1056" cy="324" r="2" fill="black"/>
+<text x="804" y="422" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">pclk</text>
+<circle cx="804" cy="432" r="2" fill="black"/>
+<text x="924" y="422" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">presetn</text>
+<circle cx="924" cy="432" r="2" fill="black"/>
+<rect x="1392" y="240" width="384" height="192" fill="white" stroke="#000000" stroke-width="1.5"/>
+<text x="1584" y="267" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#000">Ổn định đầu ra</text>
+<polyline points="1392,300 1776,300" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="1404" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000">meta</text>
+<circle cx="1392" cy="324" r="2" fill="black"/>
+<text x="1764" y="329" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end" fill="#000">dout</text>
+<circle cx="1776" cy="324" r="2" fill="black"/>
+<text x="1524" y="422" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">pclk</text>
+<circle cx="1524" cy="432" r="2" fill="black"/>
+<text x="1644" y="422" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">presetn</text>
+<circle cx="1644" cy="432" r="2" fill="black"/>
+<polyline points="589,593 599,583" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="578" y="560" width="32" height="20" fill="white"/>
+<text x="594" y="575" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="799,461 809,451" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="812" y="446" width="32" height="20" fill="white"/>
+<text x="828" y="461" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1159,485 1169,475" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1148" y="452" width="32" height="20" fill="white"/>
+<text x="1164" y="467" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="649,653 659,643" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="638" y="620" width="32" height="20" fill="white"/>
+<text x="654" y="635" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1639,473 1649,463" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1652" y="458" width="32" height="20" fill="white"/>
+<text x="1668" y="473" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="919,458.600 929,448.600" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="932" y="443.600" width="32" height="20" fill="white"/>
+<text x="948" y="458.600" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="505,245 515,235" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="494" y="212" width="32" height="20" fill="white"/>
+<text x="510" y="227" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1897,329 1907,319" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1886" y="296" width="32" height="20" fill="white"/>
+<text x="1902" y="311" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="1219,329 1229,319" fill="none" stroke="#000000" stroke-width="1.3"/>
+<rect x="1208" y="296" width="32" height="20" fill="white"/>
+<text x="1224" y="311" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<polyline points="96,588 384,588" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,593 338.600,583" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="576" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="576" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">pclk</text>
+<polygon points="384,588 376,584 376,592" fill="black"/>
+<polyline points="96,648 384,648" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,653 338.600,643" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="636" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="636" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">presetn</text>
+<polygon points="384,648 376,644 376,652" fill="black"/>
+<polyline points="96,240 384,240" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="328.600,245 338.600,235" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="333.600" y="228" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="196.800" y="228" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">din</text>
+<polygon points="384,240 376,236 376,244" fill="black"/>
+<polyline points="2064,240 2352,240" fill="none" stroke="#000000" stroke-width="1.4"/>
+<polyline points="2109.400,245 2119.400,235" fill="none" stroke="#000000" stroke-width="1.3"/>
+<text x="2114.400" y="228" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#000">1</text>
+<text x="2251.200" y="228" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#000">dout</text>
+<polygon points="2352,240 2344,236 2344,244" fill="black"/>
+</svg>
