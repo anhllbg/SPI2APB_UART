@@ -1,95 +1,187 @@
 {
-  "task": "UART-APB diagrams: overall architecture, functional architecture and FSMD in each existing module page",
-  "prepared_date": "2026-12-11",
-  "owner": "Codex prompt preparation",
-  "state": "BLOCKED",
-  "prompt_state": "READY",
-  "worker_dispatches_in_this_task": 0,
-  "required_orca_workers": 2,
-  "blocker": {
-    "command": "orca skills get orchestration",
-    "error": "The term 'orca' is not recognized as a name of a cmdlet, function, script file, or executable program.",
-    "orca_environment_variables_present": false
-  },
-  "target_drawio": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "target_sha256": "22c0063a3e8512e2238da3a9b387c29b2303d041831d6e5490aaecab259c8206",
-  "target_pages": [
-    {
-      "id": "functional_tt_um_hust_apb_uart",
-      "name": "01 tt_um_hust_apb_uart"
-    },
-    {
-      "id": "functional_apb_uart",
-      "name": "02 apb_uart"
-    },
-    {
-      "id": "functional_apb_uart_core",
-      "name": "03 apb_uart_core"
-    },
-    {
-      "id": "functional_spi2apb",
-      "name": "04 spi2apb"
-    },
-    {
-      "id": "functional_apb_regs",
-      "name": "05 apb_regs"
-    },
-    {
-      "id": "functional_baud_timing",
-      "name": "06 baud_timing"
-    },
-    {
-      "id": "functional_uart_tx",
-      "name": "07 uart_tx"
-    },
-    {
-      "id": "functional_uart_rx",
-      "name": "08 uart_rx"
-    },
-    {
-      "id": "functional_irq_ctrl",
-      "name": "09 irq_ctrl"
-    },
-    {
-      "id": "functional_rts_ctrl",
-      "name": "10 rts_ctrl"
-    },
-    {
-      "id": "functional_sync_2ff",
-      "name": "11 sync_2ff"
-    }
-  ],
-  "prior_verification_hash_matches_current_file": true,
-  "rtl_sha256": {
-    "apb_regs.v": "6a7ff940607cfaba352970e0ba6fe2ccd401047a34b70fe56640807a5229c407",
-    "apb_uart.v": "02a0c63a6d23618ac313d6bd7656dd4ddf010605557c48fd6d13dadf1e2f0eb7",
-    "apb_uart_core.v": "3191f18343981ca91dfb1726f636bd2adaacf081562734f44873a11c1b51d1fd",
-    "baud_timing.v": "ed9ca7082f1156c5aaf119087f8f5299c36e37f3d6c689d34ee63ae84f822bda",
-    "irq_ctrl.v": "34170c23c3b95724e809cb6ee070b61417d7a1ebe3f52c13930da08ec4c0f651",
-    "rts_ctrl.v": "86432cfa525d045bcaee79e7404e77963c485a616bf1beb2cd4f5b7f84c2c9f6",
-    "spi2apb.v": "78696e5295c9858d8a0635c2a2388a6455fb8855f7a9ff4b4fc779186263e41b",
-    "sync_2ff.v": "d72e5d78b19c91f00edc7f22f3689664efee14dc89f3e846c3d1aa7b221e774f",
-    "tt_um_hust_apb_uart.v": "5f9ab71cc2ac5411af0e69968c105eb19778bf0b1e6adf9298d46ba34c5ac741",
-    "uart_rx.v": "0f8883e751e923f9c346cbb27fe24a58e8ea1239ff23f00e9c03c9d8dda1cd94",
-    "uart_tx.v": "85a204527b8921f06bc30c6dcae882b7e876bd5417f35ea3b8c15ec9227e458f"
-  },
-  "rtl_matches_prior_review": true,
-  "prompt": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\PROMPT_ORCA_2_AGENTS_DRAWIO.md",
-  "prompt_sha256": "43e39bb84d7037f379242a36a7b732c66bf30a93eae58bf401b262b60280c388",
-  "allowed_changes": [
-    "Existing canonical drawio; preserve filename and existing page IDs",
-    "Current previews, modules, README and VERIFICATION when needed for synchronization"
-  ],
-  "prohibited_changes": [
-    "RTL and specifications",
-    "Unrelated TKS/Viterbi projects",
-    "Concurrent writes to the single mxfile",
-    "Replacing Orca workers with another agent system"
-  ],
-  "write_ownership_order": [
-    "Agent A: architecture/dataflow",
-    "Agent B: FSMD and independent review",
-    "Agent A: read-only cross-review; explicit writer handoff for any corrections"
-  ],
-  "next_action": "Load this prompt in an Orca session with a working version-matched CLI; validate actual worker/model availability and user unsaved diagram content before dispatch."
+    "task":  "UART-APB diagrams: overall architecture, functional architecture and FSMD in each existing module page",
+    "prepared_date":  "2026-12-11",
+    "owner":  "Temporary Codex coordination; integration writer B relinquished; A still stopped pending merge push",
+    "state":  "IN_PROGRESS",
+    "prompt_state":  "READY",
+    "worker_dispatches_in_this_task":  3,
+    "required_orca_workers":  2,
+    "target_drawio":  "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\APB_UART_FUNCTIONAL_DATAFLOW.drawio",
+    "target_sha256":  "22c0063a3e8512e2238da3a9b387c29b2303d041831d6e5490aaecab259c8206",
+    "target_pages":  [
+                         {
+                             "id":  "functional_tt_um_hust_apb_uart",
+                             "name":  "01 tt_um_hust_apb_uart"
+                         },
+                         {
+                             "id":  "functional_apb_uart",
+                             "name":  "02 apb_uart"
+                         },
+                         {
+                             "id":  "functional_apb_uart_core",
+                             "name":  "03 apb_uart_core"
+                         },
+                         {
+                             "id":  "functional_spi2apb",
+                             "name":  "04 spi2apb"
+                         },
+                         {
+                             "id":  "functional_apb_regs",
+                             "name":  "05 apb_regs"
+                         },
+                         {
+                             "id":  "functional_baud_timing",
+                             "name":  "06 baud_timing"
+                         },
+                         {
+                             "id":  "functional_uart_tx",
+                             "name":  "07 uart_tx"
+                         },
+                         {
+                             "id":  "functional_uart_rx",
+                             "name":  "08 uart_rx"
+                         },
+                         {
+                             "id":  "functional_irq_ctrl",
+                             "name":  "09 irq_ctrl"
+                         },
+                         {
+                             "id":  "functional_rts_ctrl",
+                             "name":  "10 rts_ctrl"
+                         },
+                         {
+                             "id":  "functional_sync_2ff",
+                             "name":  "11 sync_2ff"
+                         }
+                     ],
+    "prior_verification_hash_matches_current_file":  true,
+    "rtl_sha256":  {
+                       "apb_regs.v":  "6a7ff940607cfaba352970e0ba6fe2ccd401047a34b70fe56640807a5229c407",
+                       "apb_uart.v":  "02a0c63a6d23618ac313d6bd7656dd4ddf010605557c48fd6d13dadf1e2f0eb7",
+                       "apb_uart_core.v":  "3191f18343981ca91dfb1726f636bd2adaacf081562734f44873a11c1b51d1fd",
+                       "baud_timing.v":  "ed9ca7082f1156c5aaf119087f8f5299c36e37f3d6c689d34ee63ae84f822bda",
+                       "irq_ctrl.v":  "34170c23c3b95724e809cb6ee070b61417d7a1ebe3f52c13930da08ec4c0f651",
+                       "rts_ctrl.v":  "86432cfa525d045bcaee79e7404e77963c485a616bf1beb2cd4f5b7f84c2c9f6",
+                       "spi2apb.v":  "78696e5295c9858d8a0635c2a2388a6455fb8855f7a9ff4b4fc779186263e41b",
+                       "sync_2ff.v":  "d72e5d78b19c91f00edc7f22f3689664efee14dc89f3e846c3d1aa7b221e774f",
+                       "tt_um_hust_apb_uart.v":  "5f9ab71cc2ac5411af0e69968c105eb19778bf0b1e6adf9298d46ba34c5ac741",
+                       "uart_rx.v":  "0f8883e751e923f9c346cbb27fe24a58e8ea1239ff23f00e9c03c9d8dda1cd94",
+                       "uart_tx.v":  "85a204527b8921f06bc30c6dcae882b7e876bd5417f35ea3b8c15ec9227e458f"
+                   },
+    "rtl_matches_prior_review":  true,
+    "prompt":  "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\PROMPT_ORCA_2_AGENTS_DRAWIO.md",
+    "prompt_sha256":  "43e39bb84d7037f379242a36a7b732c66bf30a93eae58bf401b262b60280c388",
+    "allowed_changes":  [
+                            "Existing canonical drawio; preserve filename and existing page IDs",
+                            "Current previews, modules, README and VERIFICATION when needed for synchronization"
+                        ],
+    "prohibited_changes":  [
+                               "RTL and specifications",
+                               "Unrelated TKS/Viterbi projects",
+                               "Concurrent writes to the single mxfile",
+                               "Replacing Orca workers with another agent system"
+                           ],
+    "write_ownership_order":  [
+                                  "Agent A: architecture/dataflow",
+                                  "Agent B: FSMD and independent review",
+                                  "Agent A: read-only cross-review; explicit writer handoff for any corrections"
+                              ],
+    "next_action":  "Coordinator verifies staged diff/integrity, creates two-parent merge commit and pushes private origin. Resume existing A diagram worker only after successful push; B FSMD remains pending A hash handoff.",
+    "repository":  {
+                       "branch":  "main",
+                       "path":  "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART",
+                       "base_revision":  "c14f8136f11e3e313ecbe8df27ccc1f8ee91119b",
+                       "visibility":  "private",
+                       "remote":  "https://github.com/anhllbg/SPI2APB_UART.git"
+                   },
+    "run_id":  "run_2b8b8bd6b185",
+    "workers":  [
+                    {
+                        "tool":  "Orca/Antigravity",
+                        "drawio_permission":  "no writes pending Git integration",
+                        "state":  "CHECKPOINT_A_PAUSED; explicitly stopped all workspace writes",
+                        "requested_model":  "gemini-4-neon-high",
+                        "receipt_effort":  "high",
+                        "receipt_model":  "gemini-4-neon",
+                        "role":  "A Architecture/Dataflow",
+                        "task_id":  "task_7b3d81be2054",
+                        "dispatch_id":  "ctx_cf2705631f5f"
+                    },
+                    {
+                        "tool":  "Orca/Antigravity",
+                        "drawio_permission":  "no drawio writes",
+                        "state":  "Git integration READY_FOR_REVIEW; relinquished all writes",
+                        "requested_model":  "gemini-4-neon-high",
+                        "receipt_effort":  "high",
+                        "receipt_model":  "gemini-4-neon",
+                        "role":  "B FSMD/Independent Review",
+                        "task_id":  "task_2c55ca2a8736",
+                        "dispatch_id":  "ctx_907a42ca24e4",
+                        "phase1_report_sha256":  "9bf5c5808b80c60179c0a5fe7d7c94a9fd8c2b52a94671c15e39b7870bbcacc3",
+                        "followup_dispatch_id":  "ctx_d1463e1934e5"
+                    }
+                ],
+    "tool_evidence":  {
+                          "agy_models_exit":  0,
+                          "git_version":  "2.56.0.windows.1",
+                          "orca_version":  "1.4.295",
+                          "worker_start_exit_a":  0,
+                          "github_cli_version":  "2.106.0",
+                          "source_hashes_unchanged_before_dispatch":  12,
+                          "worker_start_exit_b":  0
+                      },
+    "publication_authorization":  "User explicitly requested completing diagram edits/checks and then committing/pushing final version to existing GitHub remote; coordinator performs final Git operations after review.",
+    "unique_worker_sessions":  2,
+    "git_integration":  {
+                            "source_files_unchanged":  true,
+                            "rtl_normalized_equal":  "11/11",
+                            "a_checkpoint_receipt":  "msg_dcc0a9b60c15",
+                            "state":  "READY_FOR_COMMIT",
+                            "method":  "non-squash merge --allow-unrelated-histories",
+                            "imported_remote":  "https://github.com/anhllbg/apb-uart-tinytapeout.git",
+                            "imported_commit_count":  67,
+                            "b_followup_dispatch":  "ctx_d1463e1934e5",
+                            "canonical_repository":  "https://github.com/anhllbg/SPI2APB_UART",
+                            "diagram_unchanged":  true,
+                            "public_remote_writes":  "none",
+                            "conflicts":  [
+                                              ".gitignore",
+                                              "README.md"
+                                          ],
+                            "visibility":  "private",
+                            "imported_tip":  "5c5f0f54daf9dbe28ed9cf5e3a26c7c07ac744e8",
+                            "checks":  {
+                                           "rtl_normalized_equal":  "11/11",
+                                           "source_lists":  "info.yaml/test/Makefile/flow hash manifest: same 11 src files",
+                                           "workflows":  "test auto on push; docs/gds/fpga manual only; PyYAML6.0.2 parsed",
+                                           "rtl_simulation":  {
+                                                                  "passed":  3,
+                                                                  "environment":  "WSL2 Ubuntu-24.04; Python3.12.12; Icarus12.0; cocotb2.1.0",
+                                                                  "exit_status":  0,
+                                                                  "failed":  0,
+                                                                  "skipped":  0,
+                                                                  "seed":  1796984489,
+                                                                  "commands":  [
+                                                                                   "cd test \u0026\u0026 make -B",
+                                                                                   "python -m cocotb_tools.check_results results.xml"
+                                                                               ]
+                                                              },
+                                           "report":  "git-integration-b-report.md in Orca scratch",
+                                           "source_and_diagram_bytes":  "unchanged",
+                                           "host_tests":  {
+                                                              "passed":  7,
+                                                              "command":  "python -m unittest discover -s flow/tests -v",
+                                                              "exit_status":  0,
+                                                              "python":  "3.14.7"
+                                                          },
+                                           "not_run":  [
+                                                           "formal",
+                                                           "synthesis",
+                                                           "gate-level simulation",
+                                                           "physical flow",
+                                                           "STA"
+                                                       ]
+                                       },
+                            "review":  "Coordinator reviewed six edited files and fresh cocotb XML; matches authorized private integration scope; two-parent merge to retain 67 upstream commits; source/flow/test logic unchanged."
+                        }
 }

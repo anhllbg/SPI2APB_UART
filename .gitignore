@@ -10,14 +10,28 @@
 # Generated simulation output and local caches
 *.vcd
 *.fst
+*.fst.hier
 *.vvp
 *.log
 __pycache__/
 *.py[cod]
 
-# OS and temporary files
+# Tiny Tapeout flow, build, and test artifacts
+runs
+tt_submission
+src/user_config.json
+src/config_merged.json
+test/sim_build
+test/__pycache__/
+test/results.xml
+test/gate_level_netlist.v
+flow/__pycache__/
+flow/tests/__pycache__/
+
+# OS, IDE, and temporary files
 .DS_Store
 Thumbs.db
+.idea
 *.tmp
 *.bak
 *~
