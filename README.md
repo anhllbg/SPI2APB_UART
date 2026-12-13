@@ -26,7 +26,11 @@ Nhánh `main` của repository này hợp nhất không mất lịch sử từ h
 - [Ảnh xem trước](diagrams/functional_dataflow/previews/) và [hướng dẫn sơ đồ](diagrams/functional_dataflow/README.md).
 - [Đối chiếu specs và RTL](diagrams/architecture_viterbi/DOI_CHIEU_SPECS_VA_RTL.md).
 
-`tt_um_hust_apb_uart` tích hợp `spi2apb` và `apb_uart_core`. Các bản trong `diagrams/architecture_viterbi/` và `diagrams/RTL_FUNCTIONAL_ARCHITECTURE.drawio` là tài liệu tham khảo lịch sử; file trong `diagrams/functional_dataflow/` ở trên là sơ đồ chính. Các file `VERIFICATION.json` phản ánh kết quả của lần rà soát trước, không phải bằng chứng kiểm chứng mới sau hợp nhất. Đợt hoàn thiện 33 vùng (3 vùng *Kiến trúc tổng thể / Kiến trúc chức năng / FSMD* trên mỗi trang trong 11 trang) vẫn **đang chờ hoàn tất** sau bước hợp nhất Git này.
+`tt_um_hust_apb_uart` tích hợp `spi2apb` và `apb_uart_core`. Các bản trong `diagrams/architecture_viterbi/` và `diagrams/RTL_FUNCTIONAL_ARCHITECTURE.drawio` là tài liệu tham khảo lịch sử; file trong `diagrams/functional_dataflow/` ở trên là sơ đồ chính.
+
+Đã hoàn thiện **11 trang / 33 vùng** (*Kiến trúc tổng thể / Kiến trúc chức năng / FSMD*), giữ nguyên ID trang và 11 file RTL. Hai worker Orca Antigravity Gemini 4 Neon (High) đã review chéo; kết quả cuối **REVIEW_PASS ngày 13/12/2026**. [Hồ sơ kiểm tra sơ đồ](diagrams/functional_dataflow/VERIFICATION.json) ghi hash, kiểm tra XML/net/alias/geometry, mở/chỉnh sửa trên Draw.io thực tế và kiểm tra ảnh từng vùng. Các `VERIFICATION.json` ở thư mục lịch sử giữ nguyên kết quả cũ.
+
+Kiểm tra sơ đồ không thay thế mô phỏng, formal, synthesis hoặc STA. Chưa có toàn văn Specs 1.2; các điểm E3 `pstrb[0]`, RTS `reset_pending`, MISO theo `cs_sync` và RX lấy mẫu đơn vẫn được ghi rõ theo RTL hiện hành.
 
 ## Cấu hình GitHub Actions cho repository private
 

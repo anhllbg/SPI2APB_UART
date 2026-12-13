@@ -1,0 +1,3 @@
+# Preserve reviewed draw.io bytes and SHA256 across Git checkouts.
+/diagrams/functional_dataflow/*.drawio -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/diagrams/functional_dataflow/modules/*.drawio -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
