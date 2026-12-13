@@ -1,24 +1,34 @@
 {
   "status": "DONE",
-  "phase": "All 11 pages / 33 regions completed and real-Draw.io visual/editability checks accepted. A-B cross-review passed on 2026-12-13 after D-1/D-2/D-3 alias/shared-rail corrections. No RTL changes.",
+  "phase": "All11 presentation pages/25 regions edited in place, synchronized, visually checked and accepted after Codex closure of worker review findings under explicit user authorization.",
   "canonical_drawio": "diagrams/functional_dataflow/APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "canonical_sha256": "731a9bbda2b9b1a194893600f2e2ba1b3f53c0e230e86a08b097944df944ef8b",
-  "previous_handoff_sha256": "92b6084e2afe6e05354663772c758e8cfb9138e009216edc1ee2a60da265a4fa",
-  "phase2_initial_handoff_sha256": "b1785007419680355db61817b893906faaeba3fb9525d6e0a681f9a13600ddb4",
-  "preview_all_sha256": "30748171b5e2297e2819201158b03c3603cde4d6b11746d8a628c4607d5e0ddd",
-  "git_base_revision": "21dcefbe1aced0c2573efb7a9a2d38f9598aed27",
+  "canonical_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+  "previous_handoff_a6_sha256": "695ed1ca581f2bb21a7ebe7a7c144a9a473d509235628eeca1df380132685dfe",
+  "preview_all_sha256": "0cdde2fafbcece2a64ac555e05c0b538ae59d3e998c4e32d6c7b4e725fc2a24f",
+  "git_base_revision": "8013d9ae6900fc6b08d77aa7feefee34826606ba",
   "agents_used": {
     "agent_a": {
       "tool": "Orca/Antigravity",
       "model": "Gemini 4 Neon (High)",
+      "requested_id": "gemini-4-neon-high",
       "effort": "high",
-      "role": "Architecture/Dataflow writer; independent read-only FSMD and final targeted re-review completed: REVIEW_PASS"
+      "role": "Redrew6 pages; independently reviewed B snapshotd926a378 with REVIEW_CHANGES_REQUIRED;0 review writes",
+      "final_dispatch": "ctx_40b0f2f8a555",
+      "resource_state": "released"
     },
     "agent_b": {
       "tool": "Orca/Antigravity",
       "model": "Gemini 4 Neon (High)",
+      "requested_id": "gemini-4-neon-high",
       "effort": "high",
-      "role": "FSMD writer; independent architecture review and targeted alias/rail corrections completed; all writes relinquished"
+      "role": "Redrew5 pages, reviewed A6, partially corrected review findings before quota",
+      "final_dispatch": "ctx_79e834d0ea25",
+      "resource_state": "stopped by confirmed Orca receipt; no worker_done for interrupted attempt"
+    },
+    "completion_executor": {
+      "tool": "Codex",
+      "role": "Explicitly authorized by user to finish remaining edits and checks after Antigravity quota. Not an additional Orca worker.",
+      "model_effort": "Current Codex session; exact variant/effort not independently exposed by Orca receipt."
     }
   },
   "source_sha256": {
@@ -38,59 +48,106 @@
   "specification": {
     "path": "C:\\Engineering\\TKS_EDABK\\Bao_cao\\Huong_dan\\HD-APB-UART-tuong-tac.html",
     "sha256": "c39ba342c7776988cb239b03de69a5430c60976f04dd8b4d3ed4960cd583e52f",
-    "revision": "1.1 / 01-11-2026 (full text of Spec 1.2 not in workspace; diagrams strictly follow active rtl/*.v)"
+    "revision": "1.1 / 01-11-2026 (full text of Spec 1.2 unavailable; diagrams strictly follow active rtl/*.v)"
   },
   "known_spec_rtl_gaps_preserved": [
-    "E3 (TXDATA): Spec 1.1 HTML table omits pstrb condition and JS checks any nonzero pstrb; active rtl/apb_regs.v:43 checks pwrite && pstrb[0] && !tx_done (SI-04). Kept per RTL.",
+    "E3 (TXDATA): active rtl/apb_regs.v:43 checks pwrite && pstrb[0] && !tx_done (SI-04). Kept per RTL.",
     "RTS post-reset recovery: active rtl/rts_ctrl.v:7-13 includes reset_pending FF (async SET=1 on !presetn, cleared on first posedge pclk per SI-09). Kept per RTL.",
-    "SPI MISO gating: Spec 1.1 §9 states MISO=0 when spi_cs_n=1; active rtl/spi2apb.v:23 gates with 2-FF synchronized cs_sync (!cs_sync && miso_bit). Kept per RTL.",
-    "RX sampling: active rtl/uart_rx.v:17 uses single sample at rx_phase==4'd7 (no 3-sample majority vote). Kept per RTL.",
-    "Full text of Specification 1.2 is unavailable; diagrams document active RTL faithfully without claiming full spec 1.2 signoff."
+    "SPI MISO gating: active rtl/spi2apb.v:23 gates spi_miso with synchronized !cs_sync && miso_bit (2-FF pclk sync) rather than raw spi_cs_n. Kept per RTL.",
+    "RX sampling: active rtl/uart_rx.v:17 uses single-point sample at rx_phase==4'd7 (no 3-sample majority vote). Kept per RTL.",
+    "Full text of Specification 1.2 is unavailable; diagrams document active RTL faithfully without claiming full Spec 1.2 compliance."
   ],
-  "independent_architecture_corrections_by_b": [
-    "Fix A-1 (04_spi2apb functional): added missing cs_sync/sclk_sync/sclk_prev inputs to wdata, apb_fsm, miso_mux and pre-edge command_bits[6:3] to apb_fsm (spi2apb.v:71-96).",
-    "Fix A-2 (05_apb_regs functional): added missing paddr/pwrite/pstrb/access input stubs to err_chk, cfg_regs, and read_mux matching apb_regs.v:40-100 and bottom shared rails.",
-    "Fix A-3 (07_uart_tx functional): added tx_state(3) to bit_mux (START tx_data[0] vs DATA tx_data[tx_idx+1]) and replaced tx_out_sel(2) with tx_out_ctrl(3) + combinational D-mux clarification on reg_out (uart_tx.v:37-65).",
-    "Fix A-4 (08_uart_rx functional): added Q->D feedback bundles ctrl_q(11b) and data_q(11b) to fsm_comb so next-state/data equations are closed (uart_rx.v:45-82).",
-    "Fix A-5 (02_apb_uart & 11_sync_2ff overview): disambiguated external boundary output rtlNet tags on pass-through boxes for strict single-driver checks."
-  ],
-  "targeted_alias_rail_fixes_after_a_review": [
-    "Fix D-1 (04_spi2apb functional): added 4b output alias cmd_6_3 (rtlNet=command_bits[6:3], netRole=alias_src) on cmd_cnt matching apb_fsm sink; added wdata.cs_sync tap to bottom cs_sync rail (all 5 sinks); added separate bottom sclk_sync (1b) and sclk_prev (1b) shared rails from sync to all 4 sinks (cmd_cnt, wdata, apb_fsm, miso_mux); shifted note/Region 3 FSMD/footer/pageHeight +192px cleanly; set netRole=alias_dst on all 10 *_bpatch_wire_* edges.",
-    "Fix D-2 (08_uart_rx functional): added 11b output aliases ctrl_q (rtlNet=rx_ctrl_q, netRole=alias_src) on reg_ctrl and data_q (rtlNet=rx_data_q, netRole=alias_src) on reg_data matching fsm_comb feedback sinks while preserving reg_ctrl 12 FF (rx_prev routed separately) and field projections; shifted rails/note/Region 3 FSMD/footer/pageHeight +48px cleanly; set netRole=alias_dst on both *_bpatch_wire_* edges.",
-    "Fix D-3 (07_uart_tx functional & 05_apb_regs metadata): added bit_mux.tx_state tap to bottom tx_state (3b) shared rail (all 3 sinks: fsm_comb, bit_mux, done_cmp); set netRole=alias_dst on functional_uart_tx__functional__bit_mux_bpatch_wire_tx_state and on all 8 05_apb_regs *_bpatch_wire_* edges (metadata-only, zero visual delta)."
-  ],
-  "verifier_gap_closure": {
-    "checker": "scratch/verify_phase2.py (generic scoped alias endpoint & shared-rail sink inventory audit across overview & functional regions)",
-    "before_fix_canonical_sha256": "92b6084e2afe6e05354663772c758e8cfb9138e009216edc1ee2a60da265a4fa",
-    "before_fix_overall": "FAIL",
-    "before_fix_total_issues": 28,
-    "before_fix_breakdown": {
-      "04 spi2apb": 14,
-      "05 apb_regs": 8,
-      "07 uart_tx": 2,
-      "08 uart_rx": 4
-    },
-    "after_fix_canonical_sha256": "731a9bbda2b9b1a194893600f2e2ba1b3f53c0e230e86a08b097944df944ef8b",
-    "after_fix_overall": "PASS",
-    "after_fix_total_issues": 0,
-    "fsmd_normalized_subtree_invariance": "11/11 pages identical (relative to frame_fsmd origin)"
+  "independent_a6_review_by_b": {
+    "pages_passed_clean": [
+      "01_tt_um_hust_apb_uart",
+      "02_apb_uart",
+      "06_baud_timing",
+      "11_sync_2ff"
+    ],
+    "targeted_microfixes_applied": [
+      "A6-F1 (03_apb_uart_core R2): shifted tx_done vertical return junction/waypoints (1554->1574) and placed cts_sync wire label cleanly below cts_sync wire so vertical tx_done clears tx_done, cts_sync, and dout.",
+      "A6-F2 (05_apb_regs R2): corrected Config & TX Regs pwdata input slice from pwdata[15:0](16b) to pwdata[7:0](8b) and rail sink to 'Config Regs [7:0]' per rtl/apb_regs.v:97-100.",
+      "A6-F4a (05_apb_regs R1): adjusted reset_hold label y=725, h=17 so its white mask clears both overrun and reset_hold wires.",
+      "A6-F4b (05_apb_regs R2): shifted baud_next[11:0] slash/label to x=999 clearing both Error Check right border and pwdata[7:0]."
+    ],
+    "observation_logged": "05_apb_regs R2 routes 10 internal-to-module-output signals (write_cfg, write_baud, tx_data, cfg, baud, ier, rx_done, parity_err, frame_err, overrun) cleanly to internal sinks while their external peer connections are shown in R1 System Context."
   },
-  "style": "White blocks/ovals, black stroke/text/wires; colored dashed frames only for 3 regions (1. KIẾN TRÚC TỔNG THỂ #2563EB, 2. KIẾN TRÚC CHỨC NĂNG #0D9488, 3. FSMD #D97706). State ovals used strictly for real coded FSMs (spi2apb APB FSM 3 states, uart_tx 6 states, uart_rx 5 states); all 8 non-FSM pages explicitly labeled 'Không có FSM riêng' with register/combinational/hierarchy update paths.",
-  "alias_scope": "Scoped strictly by (pageScope, regionScope) across overview, functional, and fsmd regions, with complete alias_src/alias_dst/shared-rail sink audit.",
+  "style": "Style-Gate Addendum presentation form: 100% English short names/hardware symbols inside figures; white blocks/shapes, black stroke/text/wires (#111111), Arial >=14px; colored dashed frames only for regions (1. System Context #2563EB, 2. Architecture #0D9488, 3. State Diagram #D97706) and DATAPATH/CONTROL FSM subzones. 8 non-FSM pages use 2 regions (no forced 3rd table region); 3 true-FSM pages (spi2apb, uart_tx, uart_rx) use 3 regions with state-name-only ovals (3, 6, 5 states = 14 total).",
   "real_drawio_acceptance": {
-    "engine": "Official bundled Draw.io (diagrams.net) webapp from VS Code extension hediet.vscode-drawio-1.24.0 running in Orca embedded Chromium browser",
+    "engine": "Official Draw.io from hediet.vscode-drawio-1.24.0 in Orca Chromium",
     "canonical_loaded_cleanly": true,
     "all_11_tabs_switched_and_exported": true,
-    "editable_dom_verified": true,
-    "light_mode_monochrome_enforced": true,
-    "visual_inspection_scope": "All 33/33 regions previously inspected in Phase 2; post-fix real Draw.io exports re-rendered for all 11 pages and re-inspected at readable region scale + 1:1 pixel zoom tiles for 04_spi2apb (functional, shifted fsmd, cmd_cnt/apb_fsm, rails, footer), 07_uart_tx (functional, tx_state rail), 08_uart_rx (functional, shifted fsmd, reg_ctrl/reg_data outputs, footer), and 05_apb_regs (functional — confirmed zero visual delta)."
+    "visual_regions_inspected": 25,
+    "final_editability_probe": {
+      "captured": true,
+      "restoredModelEqual": true,
+      "labelMovedCssPixels": 19.200000000000045,
+      "graphScale": 0.96,
+      "editability": [
+        {
+          "name": "01 tt_um_hust_apb_uart",
+          "enabled": true,
+          "cells": 324
+        },
+        {
+          "name": "02 apb_uart",
+          "enabled": true,
+          "cells": 262
+        },
+        {
+          "name": "03 apb_uart_core",
+          "enabled": true,
+          "cells": 637
+        },
+        {
+          "name": "04 spi2apb",
+          "enabled": true,
+          "cells": 640
+        },
+        {
+          "name": "05 apb_regs",
+          "enabled": true,
+          "cells": 711
+        },
+        {
+          "name": "06 baud_timing",
+          "enabled": true,
+          "cells": 228
+        },
+        {
+          "name": "07 uart_tx",
+          "enabled": true,
+          "cells": 556
+        },
+        {
+          "name": "08 uart_rx",
+          "enabled": true,
+          "cells": 729
+        },
+        {
+          "name": "09 irq_ctrl",
+          "enabled": true,
+          "cells": 215
+        },
+        {
+          "name": "10 rts_ctrl",
+          "enabled": true,
+          "cells": 121
+        },
+        {
+          "name": "11 sync_2ff",
+          "enabled": true,
+          "cells": 96
+        }
+      ]
+    }
   },
-  "verification_scope_note": "Diagram verification covers XML validity, 11 original page IDs, 11 unchanged RTL hashes, RTL port/width/single-driver consistency, scoped alias source/sink and shared-rail sink completeness, orthogonal routing/collision geometry across all 33 regions, 11/11 FSMD normalized subtree invariance, real Draw.io rendering/editability, and readable visual inspection. This is NOT functional simulation, formal equivalence, synthesis, or STA.",
+  "verification_scope_note": "Diagram verification covers XML validity, 11 original page IDs, 25 useful regions (8x2 + 3x3), 11 unchanged RTL hashes, 100% RTL port coverage, presentation style/font/palette rules, orthogonal routing/collision geometry, real Draw.io load/editability/SVG/PNG exports, and readable visual crop inspection. This is NOT functional RTL simulation, formal verification, synthesis, or STA.",
   "page_ids_match": true,
-  "automated_geometry_overall": "PASS",
+  "automated_overall": "PASS",
   "totals": {
     "pages": 11,
-    "regions": 33,
+    "regions": 25,
     "coded_fsm_pages": 3,
     "non_fsm_pages": 8,
     "total_state_ovals": 14,
@@ -100,452 +157,515 @@
     {
       "page_id": "functional_tt_um_hust_apb_uart",
       "page_name": "01 tt_um_hust_apb_uart",
-      "pageWidth": 4300,
-      "pageHeight": 4168,
-      "fsmd_state_ovals": 0,
-      "fsmd_boxes": 6,
-      "fsmd_edges": 4,
-      "total_edges": 81,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_tt_um_hust_apb_uart__frame_overview",
-        "functional": "functional_tt_um_hust_apb_uart__frame_functional",
-        "fsmd": "functional_tt_um_hust_apb_uart__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional"
+      ],
+      "region_count": 2,
+      "state_ovals": 0,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 4140.0,
-          "height": 1260.0
+          "x": 40.0,
+          "y": 96.0,
+          "width": 1760.0,
+          "height": 360.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 1444.0,
-          "width": 4140.0,
-          "height": 1700.0
-        },
-        "fsmd": {
-          "x": 80.0,
-          "y": 3200.0,
-          "width": 4140.0,
-          "height": 860.0
+          "x": 40.0,
+          "y": 496.0,
+          "width": 1760.0,
+          "height": 880.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     },
     {
       "page_id": "functional_apb_uart",
       "page_name": "02 apb_uart",
-      "pageWidth": 2460,
-      "pageHeight": 3148,
-      "fsmd_state_ovals": 0,
-      "fsmd_boxes": 5,
-      "fsmd_edges": 2,
-      "total_edges": 46,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_apb_uart__frame_overview",
-        "functional": "functional_apb_uart__frame_functional",
-        "fsmd": "functional_apb_uart__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional"
+      ],
+      "region_count": 2,
+      "state_ovals": 0,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 2300.0,
-          "height": 940.0
+          "x": 40.0,
+          "y": 96.0,
+          "width": 1520.0,
+          "height": 480.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 1124.0,
-          "width": 2300.0,
-          "height": 1180.0
-        },
-        "fsmd": {
-          "x": 80.0,
-          "y": 2360.0,
-          "width": 2300.0,
-          "height": 680.0
+          "x": 40.0,
+          "y": 616.0,
+          "width": 1520.0,
+          "height": 580.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     },
     {
       "page_id": "functional_apb_uart_core",
       "page_name": "03 apb_uart_core",
-      "pageWidth": 3560,
-      "pageHeight": 5548,
-      "fsmd_state_ovals": 0,
-      "fsmd_boxes": 9,
-      "fsmd_edges": 8,
-      "total_edges": 267,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_apb_uart_core__frame_overview",
-        "functional": "functional_apb_uart_core__frame_functional",
-        "fsmd": "functional_apb_uart_core__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional"
+      ],
+      "region_count": 2,
+      "state_ovals": 0,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 3400.0,
-          "height": 1800.0
+          "x": 40.0,
+          "y": 96.0,
+          "width": 2120.0,
+          "height": 480.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 1984.0,
-          "width": 3400.0,
-          "height": 2320.0
-        },
-        "fsmd": {
-          "x": 80.0,
-          "y": 4360.0,
-          "width": 3400.0,
-          "height": 1080.0
+          "x": 40.0,
+          "y": 616.0,
+          "width": 2120.0,
+          "height": 1304.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     },
     {
       "page_id": "functional_spi2apb",
       "page_name": "04 spi2apb",
-      "pageWidth": 3840,
-      "pageHeight": 5260,
-      "fsmd_state_ovals": 3,
-      "fsmd_boxes": 5,
-      "fsmd_edges": 8,
-      "total_edges": 193,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_spi2apb__frame_overview",
-        "functional": "functional_spi2apb__frame_functional",
-        "fsmd": "functional_spi2apb__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional",
+        "fsmd"
+      ],
+      "region_count": 3,
+      "state_ovals": 3,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 3680.0,
-          "height": 1080.0
+          "x": 40.0,
+          "y": 76.0,
+          "width": 2280.0,
+          "height": 424.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 1264.0,
-          "width": 3680.0,
-          "height": 2412.0
+          "x": 40.0,
+          "y": 544.0,
+          "width": 2280.0,
+          "height": 1176.0
         },
         "fsmd": {
-          "x": 80.0,
-          "y": 3732.0,
-          "width": 3680.0,
-          "height": 1420.0
+          "x": 40.0,
+          "y": 1764.0,
+          "width": 2280.0,
+          "height": 676.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     },
     {
       "page_id": "functional_apb_regs",
       "page_name": "05 apb_regs",
-      "pageWidth": 4380,
-      "pageHeight": 6528,
-      "fsmd_state_ovals": 0,
-      "fsmd_boxes": 5,
-      "fsmd_edges": 3,
-      "total_edges": 233,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_apb_regs__frame_overview",
-        "functional": "functional_apb_regs__frame_functional",
-        "fsmd": "functional_apb_regs__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional"
+      ],
+      "region_count": 2,
+      "state_ovals": 0,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 4220.0,
-          "height": 1660.0
+          "x": 40.0,
+          "y": 96.0,
+          "width": 2080.0,
+          "height": 730.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 1844.0,
-          "width": 4220.0,
-          "height": 3260.0
-        },
-        "fsmd": {
-          "x": 80.0,
-          "y": 5160.0,
-          "width": 4220.0,
+          "x": 40.0,
+          "y": 864.0,
+          "width": 2080.0,
           "height": 1260.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     },
     {
       "page_id": "functional_baud_timing",
       "page_name": "06 baud_timing",
-      "pageWidth": 3940,
-      "pageHeight": 3788,
-      "fsmd_state_ovals": 0,
-      "fsmd_boxes": 6,
-      "fsmd_edges": 5,
-      "total_edges": 94,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_baud_timing__frame_overview",
-        "functional": "functional_baud_timing__frame_functional",
-        "fsmd": "functional_baud_timing__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional"
+      ],
+      "region_count": 2,
+      "state_ovals": 0,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 3780.0,
-          "height": 1080.0
+          "x": 40.0,
+          "y": 96.0,
+          "width": 1600.0,
+          "height": 296.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 1264.0,
-          "width": 3780.0,
-          "height": 1440.0
-        },
-        "fsmd": {
-          "x": 80.0,
-          "y": 2760.0,
-          "width": 3780.0,
-          "height": 920.0
+          "x": 40.0,
+          "y": 424.0,
+          "width": 1600.0,
+          "height": 896.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     },
     {
       "page_id": "functional_uart_tx",
       "page_name": "07 uart_tx",
-      "pageWidth": 4020,
-      "pageHeight": 5068,
-      "fsmd_state_ovals": 6,
-      "fsmd_boxes": 3,
-      "fsmd_edges": 14,
-      "total_edges": 135,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_uart_tx__frame_overview",
-        "functional": "functional_uart_tx__frame_functional",
-        "fsmd": "functional_uart_tx__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional",
+        "fsmd"
+      ],
+      "region_count": 3,
+      "state_ovals": 6,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 3860.0,
-          "height": 1180.0
+          "x": 40.0,
+          "y": 76.0,
+          "width": 2120.0,
+          "height": 380.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 1364.0,
-          "width": 3860.0,
-          "height": 2040.0
+          "x": 40.0,
+          "y": 500.0,
+          "width": 2120.0,
+          "height": 1170.0
         },
         "fsmd": {
-          "x": 80.0,
-          "y": 3460.0,
-          "width": 3860.0,
-          "height": 1500.0
+          "x": 40.0,
+          "y": 1712.0,
+          "width": 2120.0,
+          "height": 656.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     },
     {
       "page_id": "functional_uart_rx",
       "page_name": "08 uart_rx",
-      "pageWidth": 4100,
-      "pageHeight": 5476,
-      "fsmd_state_ovals": 5,
-      "fsmd_boxes": 3,
-      "fsmd_edges": 14,
-      "total_edges": 185,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_uart_rx__frame_overview",
-        "functional": "functional_uart_rx__frame_functional",
-        "fsmd": "functional_uart_rx__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional",
+        "fsmd"
+      ],
+      "region_count": 3,
+      "state_ovals": 5,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 3940.0,
-          "height": 1440.0
+          "x": 40.0,
+          "y": 76.0,
+          "width": 2240.0,
+          "height": 400.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 1624.0,
-          "width": 3940.0,
-          "height": 2148.0
+          "x": 40.0,
+          "y": 520.0,
+          "width": 2240.0,
+          "height": 1196.0
         },
         "fsmd": {
-          "x": 80.0,
-          "y": 3828.0,
-          "width": 3940.0,
-          "height": 1540.0
+          "x": 40.0,
+          "y": 1756.0,
+          "width": 2240.0,
+          "height": 666.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     },
     {
       "page_id": "functional_irq_ctrl",
       "page_name": "09 irq_ctrl",
-      "pageWidth": 3000,
-      "pageHeight": 2728,
-      "fsmd_state_ovals": 0,
-      "fsmd_boxes": 5,
-      "fsmd_edges": 2,
-      "total_edges": 38,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_irq_ctrl__frame_overview",
-        "functional": "functional_irq_ctrl__frame_functional",
-        "fsmd": "functional_irq_ctrl__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional"
+      ],
+      "region_count": 2,
+      "state_ovals": 0,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 2840.0,
-          "height": 940.0
+          "x": 40.0,
+          "y": 76.0,
+          "width": 1660.0,
+          "height": 380.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 1124.0,
-          "width": 2840.0,
-          "height": 740.0
-        },
-        "fsmd": {
-          "x": 80.0,
-          "y": 1920.0,
-          "width": 2840.0,
-          "height": 700.0
+          "x": 40.0,
+          "y": 500.0,
+          "width": 1660.0,
+          "height": 600.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     },
     {
       "page_id": "functional_rts_ctrl",
       "page_name": "10 rts_ctrl",
-      "pageWidth": 2480,
-      "pageHeight": 2848,
-      "fsmd_state_ovals": 0,
-      "fsmd_boxes": 4,
-      "fsmd_edges": 1,
-      "total_edges": 35,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_rts_ctrl__frame_overview",
-        "functional": "functional_rts_ctrl__frame_functional",
-        "fsmd": "functional_rts_ctrl__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional"
+      ],
+      "region_count": 2,
+      "state_ovals": 0,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 2320.0,
-          "height": 820.0
+          "x": 40.0,
+          "y": 76.0,
+          "width": 1340.0,
+          "height": 320.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 1004.0,
-          "width": 2320.0,
-          "height": 980.0
-        },
-        "fsmd": {
-          "x": 80.0,
-          "y": 2040.0,
-          "width": 2320.0,
-          "height": 700.0
+          "x": 40.0,
+          "y": 440.0,
+          "width": 1340.0,
+          "height": 500.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     },
     {
       "page_id": "functional_sync_2ff",
       "page_name": "11 sync_2ff",
-      "pageWidth": 2260,
-      "pageHeight": 2408,
-      "fsmd_state_ovals": 0,
-      "fsmd_boxes": 5,
-      "fsmd_edges": 2,
-      "total_edges": 31,
-      "status": "PASS",
-      "issues": [],
-      "region_frame_ids": {
-        "overview": "functional_sync_2ff__frame_overview",
-        "functional": "functional_sync_2ff__frame_functional",
-        "fsmd": "functional_sync_2ff__frame_fsmd"
-      },
+      "regions": [
+        "overview",
+        "functional"
+      ],
+      "region_count": 2,
+      "state_ovals": 0,
       "region_bounds": {
         "overview": {
-          "x": 80.0,
-          "y": 128.0,
-          "width": 2100.0,
-          "height": 680.0
+          "x": 40.0,
+          "y": 96.0,
+          "width": 1280.0,
+          "height": 280.0
         },
         "functional": {
-          "x": 80.0,
-          "y": 864.0,
-          "width": 2100.0,
-          "height": 680.0
-        },
-        "fsmd": {
-          "x": 80.0,
-          "y": 1600.0,
-          "width": 2100.0,
-          "height": 700.0
+          "x": 40.0,
+          "y": 412.0,
+          "width": 1280.0,
+          "height": 456.0
         }
-      }
+      },
+      "status": "PASS",
+      "issues": []
     }
   ],
-  "final_independent_review": {
-    "verdict": "REVIEW_PASS",
-    "date": "2026-12-13",
-    "reviewed_canonical_sha256": "731a9bbda2b9b1a194893600f2e2ba1b3f53c0e230e86a08b097944df944ef8b",
-    "reviewer": "Agent A, same Orca/Antigravity Gemini 4 Neon (High), effort high",
-    "dispatch_id": "ctx_aaf10f5b8edf",
-    "report_sha256": "5ace5987660f57439d8da48bc24374a410a42c7236c2789d92161f79228c7af3",
-    "workspace_writes_by_reviewer": 0,
-    "all_fsmd_semantics_pass": 11,
-    "normalized_fsmd_subtrees_invariant": 11,
-    "module_copies_matching": 11,
-    "original_page_ids_preserved": 11,
-    "region_frames": 33,
-    "rtl_hashes_unchanged": 11,
-    "targeted_defects_resolved": [
-      "D-1 SPI slice source and cs/sclk rails",
-      "D-2 RX symmetric Q feedback source aliases",
-      "D-3 TX rail completeness and alias_dst metadata"
-    ],
-    "updated_real_drawio_region_crops_inspected": 6,
-    "one_to_one_pixel_zoom_crops_inspected": 8,
-    "command": "python C:\\Users\\tuana\\AppData\\Roaming\\orca\\chat-scratch\\367ddca49e1149ea265d6841b2cc1518\\independent_rereview_a.py",
-    "tools": [
-      "Python 3.14.7",
-      "Pillow 12.3.0",
-      "Git 2.56.0.windows.1"
-    ],
-    "exit_status": 0,
-    "unresolved_issues": 0
+  "derived_control_definitions": {
+    "04_spi2apb": {
+      "sclk_rise": "sclk_sync && !sclk_prev (1b combinational edge detect in pclk domain)",
+      "sclk_fall": "!sclk_sync && sclk_prev (1b combinational edge detect in pclk domain)",
+      "cnt_en": "!cs_sync && sclk_rise (1b; internal saturating 6b counter increments only if bit_count<56; cmd_en and wr_win include this enable)",
+      "cmd_en": "!cs_sync && sclk_rise && (bit_count < 6'd8) (1b; shifts command_bits[7:0], decodes pwrite/paddr/cmd_error on bit_count==7 using pre-edge command_bits[6:0])",
+      "wr_win": "!cs_sync && sclk_rise && (bit_count >= 6'd16) && (bit_count < 6'd48) (1b; old bit_count before edge)",
+      "pw_en": "wr_win && pwrite (1b; shifts pwdata[31:0])",
+      "bc_7_47": "{bit_count == 6'd47, bit_count == 6'd7} (2b presentation bundle of milestone comparators)",
+      "miso_sel": "2b presentation select: 00 when16<=bit_count<48 selects resp_read_bit; 01 whenbit_count==54 selects cmd_error; 10 whenbit_count==55 selects apb_error; 11 otherwise selects0",
+      "rd_valid": "!command_bits[6] && !(|command_bits[5:3]) (1b combinational at bit_count==7)",
+      "rd_launch": "!cs_sync && sclk_rise && (bit_count == 6'd7) && rd_valid (1b)",
+      "wr_launch": "!cs_sync && sclk_rise && (bit_count == 6'd47) && pwrite && !cmd_error (1b)",
+      "apb_launch": "rd_launch || wr_launch (1b; post-case override forces bus_state <= APB_SETUP from any state)",
+      "apb_done": "(bus_state == APB_ACCESS) && pready (1b; loads apb_error <= pslverr and response <= pwrite ? 32'd0 : prdata unless cs_sync==1)",
+      "resp_read_bit": "!cmd_error && !pwrite && response[response_index] (1b; response_index[4:0] = 5'd31 - bit_count[4:0] + 5'd16)",
+      "err_clr": "cs_sync (1b; clears ONLY cmd_error inside Command Shift & Decode — does NOT clear command_bits, pwrite, or paddr)",
+      "miso_en": "sclk_fall (1b; cs_sync synchronous CLR has priority; sclk_rise and sclk_fall are mutually exclusive combinational expressions)",
+      "response_index": "(5'd31 - bit_count[4:0] + 5'd16) modulo32 (5b combinational index, no FF)",
+      "response": "!presetn ->0; else cs_sync ->0; else apb_done -> pwrite ? 32'd0 : prdata; else hold (32b). apb_error follows same priority with pslverr data.",
+      "evaluation_rule": "Expressions use pre-edge RTL values. !presetn asynchronous reset/preset has highest priority; synchronous soft_reset overrides ordinary enables where present. No combinational block adds storage or latency."
+    },
+    "07_uart_tx": {
+      "idx_en": "(tx_state == DATA) && tick && (tx_phase == 4'd15) && (tx_idx != last_bit) (1b)",
+      "idx_clr": "(tx_state == WAIT_CTS) && !cts_sync && tick (1b; also cleared by !presetn or soft_reset)",
+      "phase_en": "(tx_state != IDLE) && (tx_state != WAIT_CTS) && tick && !phase_15 (1b; includes unused encodings6,7 until their gated default recovery)",
+      "phase_clr": "((tx_state == WAIT_CTS) && !cts_sync && tick) || ((tx_state != IDLE) && (tx_state != WAIT_CTS) && tick && phase_15) (1b; modulo16 wrap, includes encodings6,7)",
+      "bit_sel_src": "(tx_state == DATA) (1b; 0 selects 3'd0 for START->DATA tx_data[0], 1 selects tx_idx + 3'd1 for DATA next bit)",
+      "tx_bit_next": "tx_data[bit_sel_src ? (tx_idx + 3'd1) : 3'd0] (1b combinational 8:1 MUX output)",
+      "is_last": "(tx_idx == last_bit) where last_bit[2:0] = 3'd4 + {1'b0, cfg[1:0]} (1b)",
+      "par_sel": "(tx_state == WAIT_CTS) (1b; 1 loads !cfg[4] on WAIT_CTS->START, 0 loads tx_parity ^ tx_bit_next)",
+      "par_en": "((tx_state == WAIT_CTS) && !cts_sync && tick) || ((tx_state == START) && tick && phase_15) || ((tx_state == DATA) && tick && phase_15 && !is_last) (1b)",
+      "phase_15": "(tx_phase == 4'd15) (1b)",
+      "tx_sel": "3b: 000=0 when WAIT_CTS && !cts_sync && tick; 001=tx_bit_next when tick && phase_15 && (START || (DATA && !is_last)); 010=tx_parity when DATA && tick && phase_15 && is_last && cfg[3]; 011=1 when tick && phase_15 && ((DATA && is_last && !cfg[3]) || PARITY); 100=tx hold otherwise. Async presetn and synchronous soft_reset SET override this selection.",
+      "par_seed": "!cfg[4] (1b combinational source expression, not a register or literal constant)",
+      "tx_second_stop": "1b storage inside TX Control FSM; reset/soft_reset ->0; WAIT_CTS && !cts_sync && tick ->0; STOP && tick && phase_15 && cfg[2] && !tx_second_stop ->1; hold otherwise",
+      "evaluation_rule": "Expressions use pre-edge RTL values. !presetn asynchronous reset/preset has highest priority; synchronous soft_reset overrides ordinary enables where present. No combinational block adds storage or latency."
+    },
+    "08_uart_rx": {
+      "start_fall": "rx_prev && !rx_sync && !cfg[6] (1b combinational start-bit detect)",
+      "prev_en": "write_cfg || write_baud || tick (1b; Prev FF has async presetn->1 (S) and sync soft_reset->1 (SET))",
+      "phase_en": "!abrt && (rx_state != IDLE) && tick (1b; 4b counter wraps mod-16, cleared on frame_clr)",
+      "frame_clr": "!abrt && (rx_state == IDLE) && tick && start_fall (1b; clears rx_phase, rx_idx, rx_shift, rx_parity_bad, rx_stop_bad on START entry)",
+      "rx_sample": "tick && (rx_phase == 4'd7) (1b single-point mid-bit sample)",
+      "idx_en": "!abrt && (rx_state == DATA) && rx_sample && !is_last (1b)",
+      "is_last": "(rx_idx == last_bit) where last_bit[2:0] = 3'd4 + {1'b0, cfg[1:0]} (1b)",
+      "par_sel": "(rx_state == IDLE) (1b; 1 loads !cfg[4] on frame_clr, 0 loads rx_parity ^ rx_sync)",
+      "par_en": "frame_clr || data_cap (1b)",
+      "data_cap": "!abrt && (rx_state == DATA) && rx_sample (1b; indexed write rx_shift[rx_idx] <= rx_sync)",
+      "par_chk": "!abrt && (rx_state == PARITY) && rx_sample (1b; latches rx_parity_bad <= (rx_sync != rx_parity))",
+      "stop_chk": "!abrt && (rx_state == STOP) && rx_sample (1b; accumulates rx_stop_bad <= rx_stop_bad || !rx_sync)",
+      "abrt": "write_cfg || write_baud (1b; synchronous abort has priority over tick and clears only rx_state to IDLE while rx_prev captures rx_sync)",
+      "par_seed": "!cfg[4] (1b combinational source expression, not a register or literal constant)",
+      "rx_second_stop": "1b storage inside RX Control FSM; reset/soft_reset/frame_clr ->0; !abrt && STOP && rx_sample && !rx_complete ->1; hold otherwise",
+      "evaluation_rule": "Expressions use pre-edge RTL values. !presetn asynchronous reset/preset has highest priority; synchronous soft_reset overrides ordinary enables where present. No combinational block adds storage or latency."
+    },
+    "09_irq_ctrl": {
+      "err_any": "parity_err || frame_err || overrun (1b combinational 3-input OR)",
+      "irq_comb": "(ier[0] && tx_done) || (ier[1] && rx_done) || (ier[2] && err_any) (1b combinational; gated to 1'b0 on soft_reset before 1-cycle IRQ FF)",
+      "evaluation_rule": "Expressions use pre-edge RTL values. !presetn asynchronous reset/preset has highest priority; synchronous soft_reset overrides ordinary enables where present. No combinational block adds storage or latency."
+    }
   },
-  "coordinator_final_integrity_check": {
-    "date": "2026-12-13",
-    "canonical_sha256": "731a9bbda2b9b1a194893600f2e2ba1b3f53c0e230e86a08b097944df944ef8b",
-    "page_ids": 11,
-    "region_frames": 33,
-    "module_copies": 11,
-    "preview_png_svg_pairs": 11,
-    "rtl_hashes_unchanged": 11,
-    "source_build_test_workflow_diff": "none",
-    "changed_paths_scope": "README.md, scoped .gitattributes, and diagrams/functional_dataflow only",
-    "git_storage": "Scoped .gitattributes -text rules preserve reviewed .drawio bytes/SHA256; no RTL or historical-diagram attributes changed",
-    "verification_scope": "Artifact/source integrity and status docs only; no new simulation/formal/synthesis/STA run for diagram-only delta"
+  "artifacts_sha256": {
+    "diagrams/functional_dataflow/previews/01_tt_um_hust_apb_uart.svg": "6cb9263451d90f8f6cdece4a1e16b6d7c5753b0617fb7fb03152c353c3378d8d",
+    "diagrams/functional_dataflow/previews/01_tt_um_hust_apb_uart.png": "2193504f8671a7c61e5cd383e187dd0fe4fd4f14a3af43fa19c241b69818ddd6",
+    "diagrams/functional_dataflow/modules/01_tt_um_hust_apb_uart.drawio": "cc6e1e342824827dd77648c5708e8157abf97ac75fc5d16953fb2bfcf50e46f5",
+    "diagrams/functional_dataflow/previews/02_apb_uart.svg": "629d569f8693444f6d40798bfec04e3ba00b068ecd8957bdd7c512f5651a09e2",
+    "diagrams/functional_dataflow/previews/02_apb_uart.png": "37cf130b616d4566022e4e58c451f27e5eabafea0eb4eb2cffc1a9e17c2f5a01",
+    "diagrams/functional_dataflow/modules/02_apb_uart.drawio": "42565c5e5a25166fdd42d27484445241f596997e4a319a8de08129c54b551e30",
+    "diagrams/functional_dataflow/previews/03_apb_uart_core.svg": "c1e6747b4a4d15d59994f9c27e334b69580346c1c95a841fe24fa0a0864a91ba",
+    "diagrams/functional_dataflow/previews/03_apb_uart_core.png": "d3bd0ea917f0af8ed482c2c46f058fcbaed8dae0e18ffa523656c79092630a63",
+    "diagrams/functional_dataflow/modules/03_apb_uart_core.drawio": "8128e440c0a0a00a9ff6c75068de87e8117bd774b38220bdb5011123c8fc8aa5",
+    "diagrams/functional_dataflow/previews/04_spi2apb.svg": "96d6320dfc9f85e1f3e94f4fcb58b681454ff393e6f911b766967d3b1c6563d1",
+    "diagrams/functional_dataflow/previews/04_spi2apb.png": "b085930b55b9b7383dcd172599cd6090fdb1f303dc7438cdf440f8cfc602ac5f",
+    "diagrams/functional_dataflow/modules/04_spi2apb.drawio": "8d9179392c220b40354763fb2497fb15b406c54c148cd73f34df7bdba0aaf586",
+    "diagrams/functional_dataflow/previews/05_apb_regs.svg": "0843c048b8b7e6e3f5094f7cf644de743d08e60628471f0ab8aac3c495181783",
+    "diagrams/functional_dataflow/previews/05_apb_regs.png": "c98d1c103c4c07d8d31f9ae93787d457f7d8496e6229379dacc98ede613179aa",
+    "diagrams/functional_dataflow/modules/05_apb_regs.drawio": "b6a39f95a8858ef7327bce10fe396cc759de63bae4c7d3a09c8537f3f0c90a00",
+    "diagrams/functional_dataflow/previews/06_baud_timing.svg": "5aa4f2e9eb877e8d6ed0984228a66a2065d8c0506247590fa6cfa99cab3e4f8f",
+    "diagrams/functional_dataflow/previews/06_baud_timing.png": "661f636aad4bbd0fb5c18a9d8300a1dcaa99d6d2c447af3de47ceac53ac162f1",
+    "diagrams/functional_dataflow/modules/06_baud_timing.drawio": "1a11d9c93e2824129fbc91b2ec52a56d75c4e696c7dc7ff9919abe59621a9cd7",
+    "diagrams/functional_dataflow/previews/07_uart_tx.svg": "3380828dd0654b5a1d611ef54fc41f38e947042eaab139d229967314fde8aa93",
+    "diagrams/functional_dataflow/previews/07_uart_tx.png": "65a28dfd796f0b0f395c15024e2b5f43b1c5aad3babe09870b9fdb636b194c33",
+    "diagrams/functional_dataflow/modules/07_uart_tx.drawio": "8f7ad0f4b0f47a4aed4ae5629f27bd992edac25cc930ce1f7f8ea96af5f2ee6a",
+    "diagrams/functional_dataflow/previews/08_uart_rx.svg": "a6964c1bc2e91f8825039849609656c8cf9abcadcb2185f49e582ad4e63e457a",
+    "diagrams/functional_dataflow/previews/08_uart_rx.png": "205d2d6b0f0cdc4fec21167776aa68e8ea116d40728c52a230741cca9332e222",
+    "diagrams/functional_dataflow/modules/08_uart_rx.drawio": "e6fee1b2f11e769d300e8a1765367c507afd13a303beb7c1fda0b4ce94084ce0",
+    "diagrams/functional_dataflow/previews/09_irq_ctrl.svg": "873b97c3ff29a800032839866b53e38affd2476a56bb8284d5b0333f0eaf9c40",
+    "diagrams/functional_dataflow/previews/09_irq_ctrl.png": "00ac312f09aae29f4ebd2df664a5f2715dc6ea4dd8e47b99090ac6da1fa91004",
+    "diagrams/functional_dataflow/modules/09_irq_ctrl.drawio": "0cac5006fbafcb6c2f7449094526e07cf08f3631ab62dc7e450aea1675da8deb",
+    "diagrams/functional_dataflow/previews/10_rts_ctrl.svg": "0ca51005a1f265ac80be74ea125fe66b4fb364ffd3da762898a6b28e48b17f2e",
+    "diagrams/functional_dataflow/previews/10_rts_ctrl.png": "a17fb5c595458528ce7ff008c2bb7448d519628545ed56163abdb73afd607b8d",
+    "diagrams/functional_dataflow/modules/10_rts_ctrl.drawio": "c7d080a8847f737e1d76862092970d242b2ba9e3f589efb49bdb4d467ea03c28",
+    "diagrams/functional_dataflow/previews/11_sync_2ff.svg": "5f4f2c0c9aea2e2e4fcd1ea7df96d52c658ac9dee9a3a253c2c867d116c7a1b3",
+    "diagrams/functional_dataflow/previews/11_sync_2ff.png": "9bc6d3cde2657d18ab0b75360831373a8ab2e222ae631c87c5010ca7b84a2b4d",
+    "diagrams/functional_dataflow/modules/11_sync_2ff.drawio": "e62cd8ed3abdde871ec34d47a800e6d509f063e7a85214aff4d2039465e40079"
+  },
+  "review_history": [
+    {
+      "reviewer": "Agent B",
+      "snapshot": "695ed1ca581f2bb21a7ebe7a7c144a9a473d509235628eeca1df380132685dfe",
+      "scope": "Independent review of A6; surgical corrections03/05 applied"
+    },
+    {
+      "reviewer": "Agent A",
+      "snapshot": "d926a3782e315f71f272262efe899cd0da05d21bceb08fb3547c4103643907d6",
+      "verdict": "REVIEW_CHANGES_REQUIRED",
+      "report_sha256": "dee6cdd5c76c82f4b6eeb31a9e048cdd2f321fb59cb64ef6f95e5f241117fe99"
+    },
+    {
+      "reviewer": "Codex",
+      "snapshot": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+      "verdict": "CODEX_CLOSURE_PASS",
+      "scope": "Closed all A findings plus independent net/geometry/priority findings. No later Antigravity re-review claimed."
+    }
+  ],
+  "codex_completion": {
+    "user_authorization": "Cho Codex hoàn tất phần sửa và kiểm tra còn lại",
+    "input_sha256": "e30646a9383668c6aae54441434e5b2f17374c69b59cfe9df777337ab9dff057",
+    "output_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+    "unique_orca_workers": 2,
+    "additional_workers_launched": 0,
+    "closed_review_items": [
+      "R-04-1..4",
+      "R-07-1..3",
+      "R-08-1..4",
+      "R-03-1",
+      "R-09-1"
+    ],
+    "additional_corrections": [
+      "RX par_sel/par_en different-net segment overlap removed",
+      "APB BAUD12/16-bit slice branches at actual junction, no overlaid different-width segments",
+      "TX phase enables cover unused encodings6,7 until gated default recovery",
+      "SPI default launch override explicitly returns unused code3 to APB_SETUP; response capture actions honor cs_sync clear priority",
+      "Signal/width/slash decorations anchored to actual endpoint blocks; default terminal names reconciled with exact nets/widths; bus slices explicitly typed",
+      "SPI label masks clear block borders; RX CLR/D/EN glyphs clear wires; Config & TX Regs SR resets BAUD to0x900d, not0",
+      "Every functional net and literal source has a slash/width mark; shared nets marked at primary segment or source rail"
+    ],
+    "tools": {
+      "Python": "3.14.7",
+      "Pillow": "12.3.0",
+      "Draw.io": "hediet.vscode-drawio-1.24.0 official bundled webapp",
+      "Orca": "1.4.295",
+      "Git": "2.56.0.windows.1"
+    },
+    "actual_commands": [
+      {
+        "command": "python codex_control_check.py",
+        "exit_status": 0,
+        "report": "codex_control_check.json in Orca scratch"
+      },
+      {
+        "command": "python verify_all_11pages_25regions.py --out=codex_pre_sync.json",
+        "exit_status": 0,
+        "scope": "pre-sync geometry/circuit/source checks"
+      },
+      {
+        "command": "python codex_audit_extra.py",
+        "exit_status": 0,
+        "scope": "terminal identities, slice fields, glyph-wire candidates, different-net collinear overlap"
+      },
+      {
+        "command": "orca eval --page b418858b-0bae-4e99-a867-049798f6dd41 --expression <codex_export_all.js> --json",
+        "exit_status": 0,
+        "scope": "Real Draw.io11-page SVG/PNG export"
+      },
+      {
+        "command": "python verify_all_11pages_25regions.py --check-sync --check-exports --check-docs --out=codex_final_verification.json",
+        "exit_status": 0
+      },
+      {
+        "command": "orca eval --page b418858b-0bae-4e99-a867-049798f6dd41 --expression <codex_editability_probe.js> --json",
+        "exit_status": 0,
+        "scope": "All11 actual graph.isEnabled()==true;20-unit reversible block move moved anchored signal label19.2CSSpixels at0.96scale; model XML restored exactly"
+      }
+    ],
+    "visual_review": {
+      "regions_inspected": 25,
+      "pages": 11,
+      "source": "Actual Draw.io exported PNGs, individual readable region crops; not montage-only",
+      "closeups": [
+        "03 TX/CTS feedback",
+        "04 sync/command/control crossings",
+        "04 response/index/MISO gates",
+        "05 BAUD branch/pwdata8b/reset defaults",
+        "08 index/CLR",
+        "08 parity/data/error feedback"
+      ],
+      "known_remaining_layout_defects": 0
+    },
+    "verification_scope": "Diagram/source correspondence, structure, geometry, net identity, rendered visual inspection and UI editing only. No new RTL simulation, formal, synthesis, physical design or STA run.",
+    "final_check_summary": {
+      "geometry_and_circuit_issues": 0,
+      "terminal_net_mismatches": 0,
+      "glyph_wire_candidates": 0,
+      "different_net_collinear_overlaps": 0,
+      "module_sync": "11/11",
+      "page_ids": "11/11",
+      "rtl_hashes": "11/11",
+      "svg_png_pairs": "11/11",
+      "visual_regions": 25,
+      "state_ovals": 14,
+      "tx_phase_control_cases": 512,
+      "tx_phase_control_mismatches": 0
+    }
   }
 }

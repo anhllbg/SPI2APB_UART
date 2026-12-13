@@ -1,13 +1,13 @@
 {
-  "task": "UART-APB diagrams: overall architecture, functional architecture and FSMD in each existing module page",
+  "task": "APB-UART presentation redraw: English hardware blocks, Datapath/Control FSM separation, direct canonical editing, final verification and authorized private Git update",
   "prepared_date": "2026-12-11",
-  "owner": "No active diagram writer; both original worker sessions completed and released; coordinator final Git publication",
+  "owner": "Codex final closure accepted; both Antigravity writers inactive; no remaining diagram edits",
   "state": "DONE",
   "prompt_state": "READY",
-  "worker_dispatches_in_this_task": 7,
+  "worker_dispatches_in_this_task": 13,
   "required_orca_workers": 2,
   "target_drawio": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "target_sha256": "731a9bbda2b9b1a194893600f2e2ba1b3f53c0e230e86a08b097944df944ef8b",
+  "target_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
   "target_pages": [
     {
       "id": "functional_tt_um_hust_apb_uart",
@@ -54,7 +54,7 @@
       "name": "11 sync_2ff"
     }
   ],
-  "prior_verification_hash_matches_current_file": true,
+  "prior_verification_hash_matches_current_file": false,
   "rtl_sha256": {
     "apb_regs.v": "6a7ff940607cfaba352970e0ba6fe2ccd401047a34b70fe56640807a5229c407",
     "apb_uart.v": "02a0c63a6d23618ac313d6bd7656dd4ddf010605557c48fd6d13dadf1e2f0eb7",
@@ -82,11 +82,13 @@
     "Replacing Orca workers with another agent system"
   ],
   "write_ownership_order": [
-    "Agent A: architecture/dataflow",
-    "Agent B: FSMD and independent review",
-    "Agent A: read-only cross-review; explicit writer handoff for any corrections"
+    "Agent A:6 module pages",
+    "Agent B:5 module pages and independent A6 review",
+    "Agent A:read-only final review of d926a378, changes required",
+    "Agent B:partial closure before quota, confirmed stopped via Orca",
+    "Codex:user-authorized takeover, final corrections, source/render verification and private Git publication"
   ],
-  "next_action": "No remaining diagram corrections. Future RTL/specification changes require rechecking affected diagrams; authorized private Git publication is reported with its resulting commit in the completion reply.",
+  "next_action": "Parent records the accepted artifact in Git and pushes only to authorized private origin/main; no further worker tasks. Git itself records the publication commit.",
   "repository": {
     "branch": "main",
     "path": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART",
@@ -98,20 +100,20 @@
   "workers": [
     {
       "tool": "Orca/Antigravity",
-      "drawio_permission": "no writes",
-      "state": "DONE; final REVIEW_PASS; resource released",
+      "drawio_permission": "sole writer on assigned6pages only",
+      "state": "Style architecture accepted with required table/note cleanup; A6 completion IN_PROGRESS",
       "requested_model": "gemini-4-neon-high",
       "receipt_effort": "high",
       "receipt_model": "gemini-4-neon",
       "role": "A Architecture/Dataflow",
       "task_id": "task_7b3d81be2054",
       "dispatch_id": "ctx_cf2705631f5f",
-      "followup_dispatch_id": "ctx_aaf10f5b8edf"
+      "followup_dispatch_id": "ctx_822219135c5f"
     },
     {
       "tool": "Orca/Antigravity",
-      "drawio_permission": "no writes",
-      "state": "DONE; corrections accepted by A; resource released",
+      "drawio_permission": "read only until parent transfers writer lock",
+      "state": "PLAN_READY; zero workspace writes; resource released until writer transfer",
       "requested_model": "gemini-4-neon-high",
       "receipt_effort": "high",
       "receipt_model": "gemini-4-neon",
@@ -119,7 +121,7 @@
       "task_id": "task_2c55ca2a8736",
       "dispatch_id": "ctx_907a42ca24e4",
       "phase1_report_sha256": "9bf5c5808b80c60179c0a5fe7d7c94a9fd8c2b52a94671c15e39b7870bbcacc3",
-      "followup_dispatch_id": "ctx_0174fb42fb31"
+      "followup_dispatch_id": "ctx_ac115d294535"
     }
   ],
   "tool_evidence": {
@@ -227,33 +229,13 @@
     "regions_complete": 33
   },
   "final_cross_review": {
-    "verdict": "REVIEW_PASS",
-    "date": "2026-12-13",
-    "reviewed_canonical_sha256": "731a9bbda2b9b1a194893600f2e2ba1b3f53c0e230e86a08b097944df944ef8b",
-    "reviewer": "Agent A, same Orca/Antigravity Gemini 4 Neon (High), effort high",
-    "dispatch_id": "ctx_aaf10f5b8edf",
-    "report_sha256": "5ace5987660f57439d8da48bc24374a410a42c7236c2789d92161f79228c7af3",
-    "workspace_writes_by_reviewer": 0,
-    "all_fsmd_semantics_pass": 11,
-    "normalized_fsmd_subtrees_invariant": 11,
-    "module_copies_matching": 11,
-    "original_page_ids_preserved": 11,
-    "region_frames": 33,
+    "verdict": "CODEX_CLOSURE_PASS",
+    "reviewed_canonical_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+    "reviewer": "Codex after explicit user takeover authorization",
+    "prior_A_review": "REVIEW_CHANGES_REQUIRED on d926a378; every item closed; no later Antigravity re-review claimed",
+    "pages": 11,
+    "regions": 25,
     "rtl_hashes_unchanged": 11,
-    "targeted_defects_resolved": [
-      "D-1 SPI slice source and cs/sclk rails",
-      "D-2 RX symmetric Q feedback source aliases",
-      "D-3 TX rail completeness and alias_dst metadata"
-    ],
-    "updated_real_drawio_region_crops_inspected": 6,
-    "one_to_one_pixel_zoom_crops_inspected": 8,
-    "command": "python C:\\Users\\tuana\\AppData\\Roaming\\orca\\chat-scratch\\367ddca49e1149ea265d6841b2cc1518\\independent_rereview_a.py",
-    "tools": [
-      "Python 3.14.7",
-      "Pillow 12.3.0",
-      "Git 2.56.0.windows.1"
-    ],
-    "exit_status": 0,
     "unresolved_issues": 0
   },
   "restart_recovery": {
@@ -289,6 +271,268 @@
     "b_dispatch": "ctx_0174fb42fb31"
   },
   "completion": {
+    "date": "2026-12-13",
+    "canonical_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+    "pages": 11,
+    "regions": 25,
+    "unique_worker_sessions": 2,
+    "workers": "Orca/Antigravity Gemini4NeonHigh,effort high, both drew assigned pages",
+    "final_executor": "Codex, authorized after Antigravity quota",
+    "review": "CODEX_CLOSURE_PASS",
+    "remaining_diagram_defects": 0,
+    "known_spec_limits": [
+      "E3 (TXDATA): active rtl/apb_regs.v:43 checks pwrite && pstrb[0] && !tx_done (SI-04). Kept per RTL.",
+      "RTS post-reset recovery: active rtl/rts_ctrl.v:7-13 includes reset_pending FF (async SET=1 on !presetn, cleared on first posedge pclk per SI-09). Kept per RTL.",
+      "SPI MISO gating: active rtl/spi2apb.v:23 gates spi_miso with synchronized !cs_sync && miso_bit (2-FF pclk sync) rather than raw spi_cs_n. Kept per RTL.",
+      "RX sampling: active rtl/uart_rx.v:17 uses single-point sample at rx_phase==4'd7 (no 3-sample majority vote). Kept per RTL.",
+      "Full text of Specification 1.2 is unavailable; diagrams document active RTL faithfully without claiming full Spec 1.2 compliance."
+    ],
+    "publication_authorized_target": "private origin/main"
+  },
+  "previous_completed_artifact": {
+    "date": "2026-12-13",
+    "sha256": "731a9bbda2b9b1a194893600f2e2ba1b3f53c0e230e86a08b097944df944ef8b",
+    "commit": "8013d9ae6900fc6b08d77aa7feefee34826606ba",
+    "review": "REVIEW_PASS"
+  },
+  "presentation_redraw": {
+    "worker_b_pages": [
+      "spi2apb",
+      "uart_tx",
+      "uart_rx",
+      "irq_ctrl",
+      "rts_ctrl"
+    ],
+    "input_sha256": "731a9bbda2b9b1a194893600f2e2ba1b3f53c0e230e86a08b097944df944ef8b",
+    "worker_a_pages": [
+      "tt_um_hust_apb_uart",
+      "apb_uart",
+      "apb_uart_core",
+      "apb_regs",
+      "baud_timing",
+      "sync_2ff"
+    ],
+    "brief": "redraw-shared.md in Orca scratch",
+    "state": "DONE",
+    "b_dispatch": "ctx_4284754b58db",
+    "unique_workers": 2,
+    "a_initial_sample_pages": [
+      "baud_timing",
+      "sync_2ff"
+    ],
+    "source_reference": "Ly_thuyet Full_slide_TKS_2026 slides102/103/193/200/202/209/217/222; actual RTL variant retained",
+    "write_policy": "A samples, A remainder, then B5pages; exact hash and stopped-writing handoffs; B initially read-only; independent cross-review before final publication",
+    "requirements": [
+      "English block/state/region names; no prose/commentary inside figures",
+      "Clear Datapath and Control FSM separation inside coded-FSM architectures",
+      "Lecture-style hardware primitives and functional abstraction; no LUT-level explosion",
+      "Centered aligned blocks and readable Arial/Calibri fonts",
+      "Clear orthogonal terminal wiring; bit slashes/widths; no text/wire overlap",
+      "Direct edit existing canonical path; preserve11pageIDs; no new drawio files"
+    ],
+    "latest_global_agreements": "AGENTS v1.2",
+    "date": "2026-12-13",
+    "base_revision": "8013d9ae6900fc6b08d77aa7feefee34826606ba",
+    "a_dispatch": "ctx_f611644a133b",
+    "b_plan": {
+      "state": "PLAN_READY",
+      "dispatch": "ctx_ac115d294535",
+      "primitives": "fsmd_primitives.py in Orca scratch",
+      "workspace_writes": 0,
+      "report": "redraw-b-plan.md in Orca scratch",
+      "candidate_drawio_files": 0,
+      "resource_released": true,
+      "sha256": "e99fb2e16fb3e95f69300f2165fd6ab70f7a3d252467867f175a9d65187fca12"
+    },
+    "parent_b_plan_feedback": [
+      "For large SPI architecture group frame decoding/milestone comparators into functional blocks instead of scattering all registers/comparators; retain explicit Datapath/Control FSM boundary.",
+      "TX default recovery guard must preserve tick && tx_phase==15, not unconditional illegal-state recovery; RX default remains gated by rx_sample.",
+      "State labels contain names only; guards/actions are concise transition labels; detailed derived-control definitions stay in README."
+    ],
+    "style_gate": {
+      "required_cleanup": [
+        "Remove in-figure Register Update/Timing tables and explanatory notes; facts in README/VERIFICATION",
+        "Short English names/operator symbols only in blocks; widths on wires; reset semantics via actual pin symbols",
+        "Do not force redundant third region for non-FSM modules"
+      ],
+      "report": "redraw-a-report.md in Orca scratch",
+      "sample_dispatch": "ctx_f611644a133b",
+      "true_fsm_layout": "System Context + Architecture containing Datapath/Control FSM + State Diagram",
+      "a_remainder_dispatch": "ctx_822219135c5f",
+      "non_fsm_layout": "System Context + Architecture",
+      "verdict": "ARCHITECTURE_FORM_ACCEPTED_WITH_REQUIRED_CLEANUP",
+      "preserved_original_page_ids": 11,
+      "parent_hash_match": true,
+      "expected_useful_outer_regions": 25,
+      "sample_pages": [
+        "baud_timing",
+        "sync_2ff"
+      ],
+      "sample_sha256": "37f1c511ce583e8fb977ee0ad193945c7c5cd91afb4cc633ded0e71e7b867fa3",
+      "real_previews_inspected": 2
+    },
+    "a6_handoff": {
+      "state": "HANDOFF_A6_TO_B5",
+      "dispatch": "ctx_822219135c5f",
+      "sha256": "695ed1ca581f2bb21a7ebe7a7c144a9a473d509235628eeca1df380132685dfe",
+      "parent_hash_match": true,
+      "report_sha256": "904aacc694936ed49aad3230d4e0b6e5d22509b386c72a426003ec2a1452ace3",
+      "stopped_all_writes": true,
+      "resource_release_exit": 0,
+      "pages": 6,
+      "regions": 12,
+      "parent_crops_inspected": [
+        "03_core_r2_right",
+        "05_regs_r2_left",
+        "11_sync_full"
+      ]
+    },
+    "b5_handoff": {
+      "state": "READY_FOR_REVIEW",
+      "dispatch": "ctx_4284754b58db",
+      "task": "task_5190cf7ea51d",
+      "delivery": "reopened_same_session",
+      "input_sha256": "695ed1ca581f2bb21a7ebe7a7c144a9a473d509235628eeca1df380132685dfe",
+      "brief": "redraw-b-execute.md in Orca scratch",
+      "new_worker_sessions": 0,
+      "output_sha256": "d926a3782e315f71f272262efe899cd0da05d21bceb08fb3547c4103643907d6",
+      "parent_hash_match": true,
+      "stopped_all_writes": true,
+      "resource_release_exit": 0,
+      "report": "redraw-b-report.md in Orca scratch"
+    },
+    "final_review": {
+      "state": "REVIEW_FINDINGS_CLOSED_BY_CODEX",
+      "dispatch": "ctx_40b0f2f8a555",
+      "task": "task_9a44cdf1eedb",
+      "input_sha256": "d926a3782e315f71f272262efe899cd0da05d21bceb08fb3547c4103643907d6",
+      "mode": "strictly read-only",
+      "parent_observations": "redraw-parent-review-observations.md in Orca scratch",
+      "parent_observations_message": "msg_abbe77e65ceb",
+      "parent_crops_inspected": [
+        "07_architecture",
+        "08_state_diagram",
+        "04_architecture",
+        "09_architecture",
+        "10_architecture"
+      ],
+      "unresolved_review_questions": [
+        "SPI cs_sync inverter absent",
+        "grouped command CLR subset semantics",
+        "exact enable/control wiring and widths",
+        "wait/hold state paths"
+      ],
+      "report": "redraw-a-final-review.md in Orca scratch",
+      "report_sha256": "dee6cdd5c76c82f4b6eeb31a9e048cdd2f321fb59cb64ef6f95e5f241117fe99",
+      "resource_release_exit": 0,
+      "workspace_writes": 0
+    },
+    "review_fixes": {
+      "state": "DONE_BY_CODEX",
+      "dispatch": "ctx_79e834d0ea25",
+      "task": "task_5fcc1b09dec5",
+      "input_sha256": "d926a3782e315f71f272262efe899cd0da05d21bceb08fb3547c4103643907d6",
+      "brief": "redraw-b-review-fixes-task.md in Orca scratch",
+      "owner": "Same Agent B sole writer",
+      "defects": [
+        "R-04-1..4",
+        "R-07-1..3",
+        "R-08-1..4",
+        "R-03-1",
+        "R-09-1"
+      ],
+      "new_worker_sessions": 0,
+      "interrupted_sha256": "e30646a9383668c6aae54441434e5b2f17374c69b59cfe9df777337ab9dff057",
+      "quota": {
+        "message": "Individual quota reached. Resets in2h30m37s.",
+        "observed_last_output_local": "2026-12-13T19:25:38+07:00",
+        "estimated_reset_local": "2026-12-13T21:56:15+07:00",
+        "stop_reason": "finished",
+        "dispatch_still_open": true,
+        "observed_liveness": "live",
+        "observed_activity": "idle",
+        "no_retry_or_substitution": true,
+        "user_choice_pending": true
+      },
+      "interruption_audit": {
+        "command": "python parent_quota_checkpoint.py in Orca scratch",
+        "exit_status": 0,
+        "xml_valid": true,
+        "original_page_ids_match": 11,
+        "rtl_hashes_unchanged": 11,
+        "module_copies_currently_matching": 5,
+        "module_copies_needing_sync": [
+          "03",
+          "04",
+          "07",
+          "08",
+          "09",
+          "10"
+        ],
+        "last_worker_generic_check_exit": 0,
+        "last_worker_check_did_not_check_sync": true,
+        "final_export_visual_review_pending": true,
+        "closure_report_missing": true,
+        "report": "parent_quota_checkpoint.json in Orca scratch",
+        "canonical_not_accepted": true
+      },
+      "output_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+      "executor_override": {
+        "authorization": "Cho Codex hoàn tất phần sửa và kiểm tra còn lại",
+        "B_dispatch_stopped": "ctx_79e834d0ea25",
+        "Orca_stop_receipt_request": "a1b33c0d-81ce-4e8b-9a33-0d0bf9c43e78",
+        "state": "stopped",
+        "processAction": "closed_agent_terminal",
+        "new_workers": 0
+      }
+    },
+    "codex_final_acceptance": {
+      "geometry_and_circuit_issues": 0,
+      "terminal_net_mismatches": 0,
+      "glyph_wire_candidates": 0,
+      "different_net_collinear_overlaps": 0,
+      "module_sync": "11/11",
+      "page_ids": "11/11",
+      "rtl_hashes": "11/11",
+      "svg_png_pairs": "11/11",
+      "visual_regions": 25,
+      "state_ovals": 14,
+      "tx_phase_control_cases": 512,
+      "tx_phase_control_mismatches": 0,
+      "canonical_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37"
+    }
+  },
+  "historical_final_cross_review_8013d9a": {
+    "verdict": "REVIEW_PASS",
+    "date": "2026-12-13",
+    "reviewed_canonical_sha256": "731a9bbda2b9b1a194893600f2e2ba1b3f53c0e230e86a08b097944df944ef8b",
+    "reviewer": "Agent A, same Orca/Antigravity Gemini 4 Neon (High), effort high",
+    "dispatch_id": "ctx_aaf10f5b8edf",
+    "report_sha256": "5ace5987660f57439d8da48bc24374a410a42c7236c2789d92161f79228c7af3",
+    "workspace_writes_by_reviewer": 0,
+    "all_fsmd_semantics_pass": 11,
+    "normalized_fsmd_subtrees_invariant": 11,
+    "module_copies_matching": 11,
+    "original_page_ids_preserved": 11,
+    "region_frames": 33,
+    "rtl_hashes_unchanged": 11,
+    "targeted_defects_resolved": [
+      "D-1 SPI slice source and cs/sclk rails",
+      "D-2 RX symmetric Q feedback source aliases",
+      "D-3 TX rail completeness and alias_dst metadata"
+    ],
+    "updated_real_drawio_region_crops_inspected": 6,
+    "one_to_one_pixel_zoom_crops_inspected": 8,
+    "command": "python C:\\Users\\tuana\\AppData\\Roaming\\orca\\chat-scratch\\367ddca49e1149ea265d6841b2cc1518\\independent_rereview_a.py",
+    "tools": [
+      "Python 3.14.7",
+      "Pillow 12.3.0",
+      "Git 2.56.0.windows.1"
+    ],
+    "exit_status": 0,
+    "unresolved_issues": 0
+  },
+  "prior_completion_8013d9a": {
     "date": "2026-12-13",
     "canonical_sha256": "731a9bbda2b9b1a194893600f2e2ba1b3f53c0e230e86a08b097944df944ef8b",
     "pages": 11,

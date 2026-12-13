@@ -1,562 +1,327 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net" type="device">
   <diagram id="functional_sync_2ff" name="11 sync_2ff">
-    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2260" pageHeight="2408" math="0" shadow="0" lineJumpsEnabled="1">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="910" math="0" shadow="0" lineJumpsEnabled="1">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="functional_sync_2ff__page_title" value="sync_2ff" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=30;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" role="page_title">
-          <mxGeometry x="1064.0" y="32.0" width="148.0" height="41.0" as="geometry" />
+        <mxCell id="functional_sync_2ff__page_title" value="sync_2ff" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=26;fontStyle=1;align=center;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" role="page_title">
+          <mxGeometry as="geometry" x="622.5" y="18" width="127.0" height="36.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__page_sub" value="KIẾN TRÚC TỔNG THỂ  ·  KIẾN TRÚC CHỨC NĂNG  ·  FSMD — ĐIỀU KHIỂN VÀ DATAPATH" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" role="page_subtitle">
-          <mxGeometry x="780.5" y="76.0" width="715.0" height="23.0" as="geometry" />
+        <mxCell id="functional_sync_2ff__frame_overview" value="" style="rounded=0;fillColor=none;strokeColor=#2563EB;strokeWidth=2;dashed=1;dashPattern=10 6;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="region_frame">
+          <mxGeometry as="geometry" x="40" y="96" width="1280" height="280" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__frame_overview" value="" style="rounded=0;fillColor=none;strokeColor=#2563EB;strokeWidth=2.2;dashed=1;dashPattern=10 6;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="region_frame">
-          <mxGeometry as="geometry" x="80.0" y="128.0" width="2100.0" height="680.0" />
+        <mxCell id="functional_sync_2ff__title_overview" value="1. System Context" style="text;html=0;strokeColor=#2563EB;strokeWidth=1.5;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="region_title">
+          <mxGeometry as="geometry" x="58" y="78" width="190.0" height="34" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__title_overview" value="1. KIẾN TRÚC TỔNG THỂ (ĐỒNG BỘ NGÕ VÀO KHÔNG ĐỒNG BỘ — 2 FF)" style="text;html=0;strokeColor=#2563EB;strokeWidth=1.4;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="region_title">
-          <mxGeometry as="geometry" x="104.0" y="142.0" width="747.0" height="38" />
+        <mxCell id="functional_sync_2ff__overview_subz_1" value="" style="rounded=1;arcSize=6;fillColor=none;strokeColor=#64748B;strokeWidth=1.4;dashed=1;dashPattern=6 5;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="subframe">
+          <mxGeometry as="geometry" x="84" y="144" width="250" height="200" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__async_in" value="MIỀN KHÔNG ĐỒNG BỘ&#10;tín hiệu ngoài (rx / cts_n)&#10;KHÔNG dùng din làm clock" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.8;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" blockKey="async_in" role="block">
-          <mxGeometry as="geometry" x="334.0" y="220.0" width="300" height="160" />
+        <mxCell id="functional_sync_2ff__overview_subzt_2" value="Async Domain" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="subframe_title">
+          <mxGeometry as="geometry" x="98" y="132" width="120.0" height="22" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__async_in:in:din" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__async_in" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="din" bitWidth="1" role="terminal">
-          <mxGeometry as="geometry" x="0.0" y="0.5" width="4" height="4" relative="1">
-            <mxPoint x="-2" y="-2" as="offset" />
-          </mxGeometry>
+        <mxCell id="functional_sync_2ff__overview_subz_3" value="" style="rounded=1;arcSize=6;fillColor=none;strokeColor=#64748B;strokeWidth=1.4;dashed=1;dashPattern=6 5;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="subframe">
+          <mxGeometry as="geometry" x="450" y="144" width="826" height="200" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__async_in:in:din_lbl" value="din" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=right;verticalAlign=bottom;" parent="functional_sync_2ff__overview__async_in" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
-          <mxGeometry as="geometry" x="-37.0" y="55.0" width="27.0" height="20.0" />
+        <mxCell id="functional_sync_2ff__overview_subzt_4" value="pclk Domain" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="subframe_title">
+          <mxGeometry as="geometry" x="464" y="132" width="105.0" height="22" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__async_in:out:din" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__async_in" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="din" bitWidth="1" role="terminal">
+        <mxCell id="functional_sync_2ff__overview__async_in" value="rx / cts_n" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=2.0;fontFamily=Arial;fontColor=#111111;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;dashed=1;dashPattern=6 4;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" blockKey="async_in" role="block">
+          <mxGeometry as="geometry" x="118" y="178" width="182" height="92" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__overview__sync_2ff" value="sync_2ff" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=2.0;fontFamily=Arial;fontColor=#111111;fontSize=22;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" blockKey="sync_2ff" role="block">
+          <mxGeometry as="geometry" x="520" y="168" width="220" height="112" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__overview__sync_out" value="uart_rx / uart_tx" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=2.0;fontFamily=Arial;fontColor=#111111;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;dashed=1;dashPattern=6 4;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" blockKey="sync_out" role="block">
+          <mxGeometry as="geometry" x="970" y="178" width="240" height="92" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__overview__async_in:p:din" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__async_in" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="din" bitWidth="1" role="terminal">
           <mxGeometry as="geometry" x="1.0" y="0.5" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__async_in:out:din_lbl" value="din" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=bottom;" parent="functional_sync_2ff__overview__async_in" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
-          <mxGeometry as="geometry" x="310" y="55.0" width="27.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain" value="CHUỖI ĐỒNG BỘ 2 TẦNG FF&#10;meta → dout (2 FF, cùng pclk, reset = 1'b1)&#10;trễ 2 chu kỳ pclk" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.8;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" blockKey="sync_chain" role="block">
-          <mxGeometry as="geometry" x="914.0" y="220.0" width="420" height="160" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:in:din" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_chain" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="din" bitWidth="1" role="terminal">
+        <mxCell id="functional_sync_2ff__overview__sync_2ff:p:din" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="din" bitWidth="1" role="terminal">
           <mxGeometry as="geometry" x="0.0" y="0.5" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:in:din_lbl" value="din" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=right;verticalAlign=bottom;" parent="functional_sync_2ff__overview__sync_chain" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
-          <mxGeometry as="geometry" x="-37.0" y="55.0" width="27.0" height="20.0" />
+        <mxCell id="functional_sync_2ff__overview__sync_2ff:p:din_lbl" value="din" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=right;verticalAlign=bottom;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
+          <mxGeometry as="geometry" x="-42.0" y="27.0" width="32.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:out:dout" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_chain" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="dout" bitWidth="1" role="terminal">
+        <mxCell id="functional_sync_2ff__overview__sync_2ff:p:dout" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="dout" bitWidth="1" role="terminal">
           <mxGeometry as="geometry" x="1.0" y="0.5" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:out:dout_lbl" value="dout" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=bottom;" parent="functional_sync_2ff__overview__sync_chain" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
-          <mxGeometry as="geometry" x="430" y="55.0" width="36.0" height="20.0" />
+        <mxCell id="functional_sync_2ff__overview__sync_2ff:p:dout_lbl" value="dout" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=left;verticalAlign=bottom;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
+          <mxGeometry as="geometry" x="230" y="27.0" width="42.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:bot:pclk_clk_tri" value="" style="shape=triangle;direction=north;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__overview__sync_chain" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="clk_symbol">
-          <mxGeometry as="geometry" x="132.0" y="147" width="16" height="13" />
+        <mxCell id="functional_sync_2ff__overview__sync_2ff:p:pclk_clktri" value="" style="shape=triangle;direction=north;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="clk_symbol">
+          <mxGeometry as="geometry" x="53.6" y="99" width="16" height="13" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:bot:pclk" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_chain" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" role="terminal">
-          <mxGeometry as="geometry" x="0.333333" y="1.0" width="4" height="4" relative="1">
+        <mxCell id="functional_sync_2ff__overview__sync_2ff:p:pclk" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" role="terminal">
+          <mxGeometry as="geometry" x="0.28" y="1.0" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:bot:pclk_anc" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" role="alias_anchor">
-          <mxGeometry as="geometry" x="1053.0" y="415.0" width="2" height="2" />
+        <mxCell id="functional_sync_2ff__overview__sync_2ff:p:pclk_lbl" value="pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=left;verticalAlign=top;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
+          <mxGeometry as="geometry" x="71.6" y="118.0" width="39.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:bot:pclk_wire" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview__sync_chain:bot:pclk_anc" target="functional_sync_2ff__overview__sync_chain:bot:pclk" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" netRole="rail_tap">
-          <mxGeometry as="geometry" relative="1" />
+        <mxCell id="functional_sync_2ff__overview__sync_2ff:p:presetn_rstbub" value="" style="shape=ellipse;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="rst_symbol">
+          <mxGeometry as="geometry" x="153.4" y="112" width="10" height="10" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:bot:pclk_lbl" value="pclk / 1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="functional_sync_2ff__overview__sync_chain" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
-          <mxGeometry as="geometry" x="114.5" y="200.0" width="51.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:bot:presetn_rst_bub" value="" style="shape=ellipse;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__overview__sync_chain" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="rst_symbol">
-          <mxGeometry as="geometry" x="275.0" y="160" width="10" height="10" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:bot:presetn" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_chain" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" role="terminal">
-          <mxGeometry as="geometry" x="0.666667" y="1.0" width="4" height="4" relative="1">
+        <mxCell id="functional_sync_2ff__overview__sync_2ff:p:presetn" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" role="terminal">
+          <mxGeometry as="geometry" x="0.72" y="1.0" width="4" height="4" relative="1">
             <mxPoint x="-2" y="8" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:bot:presetn_anc" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" role="alias_anchor">
-          <mxGeometry as="geometry" x="1193.0" y="425.0" width="2" height="2" />
+        <mxCell id="functional_sync_2ff__overview__sync_2ff:p:presetn_lbl" value="presetn" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=left;verticalAlign=top;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
+          <mxGeometry as="geometry" x="168.4" y="128.0" width="63.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:bot:presetn_wire" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview__sync_chain:bot:presetn_anc" target="functional_sync_2ff__overview__sync_chain:bot:presetn" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" netRole="rail_tap">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_chain:bot:presetn_lbl" value="presetn / 1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="functional_sync_2ff__overview__sync_chain" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
-          <mxGeometry as="geometry" x="245.0" y="210.0" width="70.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_out" value="MIỀN ĐỒNG BỘ pclk&#10;tín hiệu ổn định cho UART" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.8;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" blockKey="sync_out" role="block">
-          <mxGeometry as="geometry" x="1614.0" y="220.0" width="300" height="160" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_out:in:dout" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_out" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="dout" bitWidth="1" role="terminal">
+        <mxCell id="functional_sync_2ff__overview__sync_out:p:dout" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_out" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="dout" bitWidth="1" role="terminal">
           <mxGeometry as="geometry" x="0.0" y="0.5" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_out:in:dout_lbl" value="dout" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=right;verticalAlign=bottom;" parent="functional_sync_2ff__overview__sync_out" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
-          <mxGeometry as="geometry" x="-46.0" y="55.0" width="36.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_out:out:dout" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__overview__sync_out" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="dout_pad" bitWidth="1" role="terminal">
-          <mxGeometry as="geometry" x="1.0" y="0.5" width="4" height="4" relative="1">
-            <mxPoint x="-2" y="-2" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview__sync_out:out:dout_lbl" value="dout" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=bottom;" parent="functional_sync_2ff__overview__sync_out" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_label">
-          <mxGeometry as="geometry" x="310" y="55.0" width="36.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_dir_din_1" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview__async_in:out:din" target="functional_sync_2ff__overview__sync_chain:in:din" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="din" bitWidth="1" netRole="direct">
+        <mxCell id="functional_sync_2ff__overview_w_din_5" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview__async_in:p:din" target="functional_sync_2ff__overview__sync_2ff:p:din" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="din" bitWidth="1" netRole="direct">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_dir_din_1_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__overview_dir_din_1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_tick">
-          <mxGeometry as="geometry" x="0.0" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
-          </mxGeometry>
+        <mxCell id="functional_sync_2ff__overview_w_din_5_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__overview__async_in" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_tick" anchorBlock="functional_sync_2ff__overview__async_in">
+          <mxGeometry as="geometry" x="276.0" y="40.0" width="12" height="12" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_dir_din_1_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__overview_dir_din_1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_width">
-          <mxGeometry as="geometry" x="0.0" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
-          </mxGeometry>
+        <mxCell id="functional_sync_2ff__overview_w_din_5_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="functional_sync_2ff__overview__async_in" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_width" anchorBlock="functional_sync_2ff__overview__async_in">
+          <mxGeometry as="geometry" x="270.0" y="53.0" width="24.0" height="18" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_dir_dout_2" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview__sync_chain:out:dout" target="functional_sync_2ff__overview__sync_out:in:dout" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="dout" bitWidth="1" netRole="direct">
+        <mxCell id="functional_sync_2ff__overview_w_din_5_lbl" value="din" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;" parent="functional_sync_2ff__overview__async_in" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="wire_label" anchorBlock="functional_sync_2ff__overview__async_in">
+          <mxGeometry as="geometry" x="266.0" y="16.5" width="32.0" height="23.0" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__overview_w_dout_6" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview__sync_2ff:p:dout" target="functional_sync_2ff__overview__sync_out:p:dout" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="dout" bitWidth="1" netRole="direct">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_dir_dout_2_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__overview_dir_dout_2" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_tick">
-          <mxGeometry as="geometry" x="0.0" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
-          </mxGeometry>
+        <mxCell id="functional_sync_2ff__overview_w_dout_6_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__overview__sync_out" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_tick" anchorBlock="functional_sync_2ff__overview__sync_out">
+          <mxGeometry as="geometry" x="-111.0" y="40.0" width="12" height="12" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_dir_dout_2_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__overview_dir_dout_2" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_width">
-          <mxGeometry as="geometry" x="0.0" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
-          </mxGeometry>
+        <mxCell id="functional_sync_2ff__overview_w_dout_6_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="functional_sync_2ff__overview__sync_out" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_width" anchorBlock="functional_sync_2ff__overview__sync_out">
+          <mxGeometry as="geometry" x="-117.0" y="53.0" width="24.0" height="18" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_ain_din_3" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="din" bitWidth="1" role="port_in_anchor">
-          <mxGeometry as="geometry" x="203.0" y="299.0" width="2" height="2" />
+        <mxCell id="functional_sync_2ff__overview_w_dout_6_lbl" value="dout" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;" parent="functional_sync_2ff__overview__sync_out" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="wire_label" anchorBlock="functional_sync_2ff__overview__sync_out">
+          <mxGeometry as="geometry" x="-126.0" y="16.5" width="42.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_pbar_4" value="" style="shape=line;direction=south;strokeColor=#111111;strokeWidth=2.2;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_bar">
-          <mxGeometry as="geometry" x="204.0" y="293.0" width="1" height="14" />
+        <mxCell id="functional_sync_2ff__overview_pt_7" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" role="anchor">
+          <mxGeometry as="geometry" x="580.6" y="335" width="2" height="2" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_stin_din_5" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview_ain_din_3" target="functional_sync_2ff__overview__async_in:in:din" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="din" bitWidth="1" netRole="port_in">
+        <mxCell id="functional_sync_2ff__overview_pt_8" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" role="anchor">
+          <mxGeometry as="geometry" x="677.4" y="335" width="2" height="2" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__overview_w_pclk_9" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview_pt_7" target="functional_sync_2ff__overview__sync_2ff:p:pclk" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" netRole="port_in">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_stin_din_5_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__overview_stin_din_5" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_tick">
-          <mxGeometry as="geometry" x="-0.62" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
-          </mxGeometry>
+        <mxCell id="functional_sync_2ff__overview_w_pclk_9_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_tick" anchorBlock="functional_sync_2ff__overview__sync_2ff">
+          <mxGeometry as="geometry" x="55.6" y="138.0" width="12" height="12" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_stin_din_5_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__overview_stin_din_5" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_width">
-          <mxGeometry as="geometry" x="-0.62" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
-          </mxGeometry>
+        <mxCell id="functional_sync_2ff__overview_w_pclk_9_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_width" anchorBlock="functional_sync_2ff__overview__sync_2ff">
+          <mxGeometry as="geometry" x="29.6" y="134.0" width="24.0" height="18" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_aout_dout_6" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="dout" bitWidth="1" role="port_out_anchor">
-          <mxGeometry as="geometry" x="2043.0" y="299.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_pbar_7" value="" style="shape=line;direction=south;strokeColor=#111111;strokeWidth=2.2;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="port_bar">
-          <mxGeometry as="geometry" x="2044.0" y="293.0" width="1" height="14" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_stout_dout_8" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview__sync_out:out:dout" target="functional_sync_2ff__overview_aout_dout_6" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="dout" bitWidth="1" netRole="port_out">
+        <mxCell id="functional_sync_2ff__overview_w_presetn_10" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview_pt_8" target="functional_sync_2ff__overview__sync_2ff:p:presetn" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" netRole="port_in">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_stout_dout_8_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__overview_stout_dout_8" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_tick">
-          <mxGeometry as="geometry" x="0.62" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
-          </mxGeometry>
+        <mxCell id="functional_sync_2ff__overview_w_presetn_10_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_tick" anchorBlock="functional_sync_2ff__overview__sync_2ff">
+          <mxGeometry as="geometry" x="152.4" y="138.0" width="12" height="12" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_stout_dout_8_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__overview_stout_dout_8" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_width">
-          <mxGeometry as="geometry" x="0.62" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
-          </mxGeometry>
+        <mxCell id="functional_sync_2ff__overview_w_presetn_10_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="functional_sync_2ff__overview__sync_2ff" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_width" anchorBlock="functional_sync_2ff__overview__sync_2ff">
+          <mxGeometry as="geometry" x="126.4" y="134.0" width="24.0" height="18" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rail_hdr_9" value="TÍN HIỆU DÙNG CHUNG (NGUỒN → CÁC ĐÍCH TRONG VÙNG)" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="rail_header">
-          <mxGeometry as="geometry" x="128.0" y="516.0" width="520" height="22" />
+        <mxCell id="functional_sync_2ff__frame_functional" value="" style="rounded=0;fillColor=none;strokeColor=#0D9488;strokeWidth=2;dashed=1;dashPattern=10 6;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="region_frame">
+          <mxGeometry as="geometry" x="40" y="412" width="1280" height="456" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rsrc_lbl_10" value="pclk  ←  IN.pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=1;align=left;verticalAlign=bottom;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" role="rail_source">
-          <mxGeometry as="geometry" x="128.0" y="554.0" width="122.0" height="20.0" />
+        <mxCell id="functional_sync_2ff__title_functional" value="2. Architecture" style="text;html=0;strokeColor=#0D9488;strokeWidth=1.5;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="region_title">
+          <mxGeometry as="geometry" x="58" y="394" width="160.0" height="34" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rsrc_pclk_11" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1">
-          <mxGeometry as="geometry" x="127.0" y="581.0" width="2" height="2" />
+        <mxCell id="functional_sync_2ff__functional__meta_ff" value="Meta FF" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=2.0;fontFamily=Arial;fontColor=#111111;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" blockKey="meta_ff" role="block">
+          <mxGeometry as="geometry" x="320" y="492" width="220" height="128" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rend_pclk_12" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1">
-          <mxGeometry as="geometry" x="2131.0" y="581.0" width="2" height="2" />
+        <mxCell id="functional_sync_2ff__functional__dout_ff" value="Output FF" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=2.0;fontFamily=Arial;fontColor=#111111;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" blockKey="dout_ff" role="block">
+          <mxGeometry as="geometry" x="780" y="492" width="220" height="128" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rdot_pclk_0_13" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" role="junction_dot">
-          <mxGeometry as="geometry" x="1231.5" y="578.5" width="7" height="7" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rseg_pclk_0_15" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__overview_rsrc_pclk_11" target="functional_sync_2ff__overview_rdot_pclk_0_13" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" netRole="rail">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rseg_pclk_0_15_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__overview_rseg_pclk_0_15" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_tick">
-          <mxGeometry as="geometry" x="-0.35" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rseg_pclk_0_15_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__overview_rseg_pclk_0_15" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_width">
-          <mxGeometry as="geometry" x="-0.35" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rtap_pclk_0_14" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1">
-          <mxGeometry as="geometry" x="1234.0" y="554.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rbr_pclk_0_16" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview_rdot_pclk_0_13" target="functional_sync_2ff__overview_rtap_pclk_0_14" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" netRole="rail_branch">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rsnk_pclk_0_17" value="sync_chain.pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" role="rail_sink">
-          <mxGeometry as="geometry" x="1184.0" y="592.0" width="102.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rtail_pclk_18" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__overview_rdot_pclk_0_13" target="functional_sync_2ff__overview_rend_pclk_12" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="pclk" bitWidth="1" netRole="rail">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rsrc_lbl_19" value="presetn  ←  IN.presetn" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=1;align=left;verticalAlign=bottom;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" role="rail_source">
-          <mxGeometry as="geometry" x="128.0" y="650.0" width="168.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rsrc_presetn_20" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1">
-          <mxGeometry as="geometry" x="127.0" y="677.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rend_presetn_21" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1">
-          <mxGeometry as="geometry" x="2131.0" y="677.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rdot_presetn_0_22" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" role="junction_dot">
-          <mxGeometry as="geometry" x="1231.5" y="674.5" width="7" height="7" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rseg_presetn_0_24" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__overview_rsrc_presetn_20" target="functional_sync_2ff__overview_rdot_presetn_0_22" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" netRole="rail">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rseg_presetn_0_24_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__overview_rseg_presetn_0_24" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_tick">
-          <mxGeometry as="geometry" x="-0.35" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rseg_presetn_0_24_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__overview_rseg_presetn_0_24" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" role="bus_width">
-          <mxGeometry as="geometry" x="-0.35" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rtap_presetn_0_23" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1">
-          <mxGeometry as="geometry" x="1234.0" y="650.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rbr_presetn_0_25" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__overview_rdot_presetn_0_22" target="functional_sync_2ff__overview_rtap_presetn_0_23" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" netRole="rail_branch">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rsnk_presetn_0_26" value="sync_chain.presetn" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" role="rail_sink">
-          <mxGeometry as="geometry" x="1174.5" y="688.0" width="121.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__overview_rtail_presetn_27" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__overview_rdot_presetn_0_22" target="functional_sync_2ff__overview_rend_presetn_21" pageScope="functional_sync_2ff" regionScope="overview" rtlNet="presetn" bitWidth="1" netRole="rail">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__frame_functional" value="" style="rounded=0;fillColor=none;strokeColor=#0D9488;strokeWidth=2.2;dashed=1;dashPattern=10 6;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="region_frame">
-          <mxGeometry as="geometry" x="80.0" y="864.0" width="2100.0" height="680.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__title_functional" value="2. KIẾN TRÚC CHỨC NĂNG (2 TẦNG DFF NỐI TIẾP — RESET = 1)" style="text;html=0;strokeColor=#0D9488;strokeWidth=1.4;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="region_title">
-          <mxGeometry as="geometry" x="104.0" y="878.0" width="656.0" height="38" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1" value="FF TẦNG 1 — meta&#10;1 DFF · async SET = 1'b1 (!presetn)" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.8;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" blockKey="ff1" role="block">
-          <mxGeometry as="geometry" x="334.0" y="956.0" width="360" height="160" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:in:D" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__ff1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="din" bitWidth="1" role="terminal">
+        <mxCell id="functional_sync_2ff__functional__meta_ff:p:D" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="din" bitWidth="1" role="terminal">
           <mxGeometry as="geometry" x="0.0" y="0.5" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:in:D_lbl" value="D&#10;din" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=right;verticalAlign=bottom;" parent="functional_sync_2ff__functional__ff1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="-37.0" y="37.0" width="27.0" height="38.0" />
+        <mxCell id="functional_sync_2ff__functional__meta_ff:p:D_lbl" value="D" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=right;verticalAlign=bottom;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="-32.0" y="35.0" width="22.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:out:Q" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__ff1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="meta" bitWidth="1" role="terminal">
+        <mxCell id="functional_sync_2ff__functional__meta_ff:p:Q" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="meta" bitWidth="1" role="terminal">
           <mxGeometry as="geometry" x="1.0" y="0.5" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:out:Q_lbl" value="Q&#10;meta" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=bottom;" parent="functional_sync_2ff__functional__ff1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="370" y="37.0" width="40.0" height="38.0" />
+        <mxCell id="functional_sync_2ff__functional__meta_ff:p:Q_lbl" value="Q" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=left;verticalAlign=bottom;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="230" y="35.0" width="22.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:bot:pclk_clk_tri" value="" style="shape=triangle;direction=north;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__functional__ff1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="clk_symbol">
-          <mxGeometry as="geometry" x="112.0" y="147" width="16" height="13" />
+        <mxCell id="functional_sync_2ff__functional__meta_ff:p:CLK_clktri" value="" style="shape=triangle;direction=north;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="clk_symbol">
+          <mxGeometry as="geometry" x="58.0" y="115" width="16" height="13" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:bot:pclk" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__ff1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="terminal">
-          <mxGeometry as="geometry" x="0.333333" y="1.0" width="4" height="4" relative="1">
+        <mxCell id="functional_sync_2ff__functional__meta_ff:p:CLK" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="terminal">
+          <mxGeometry as="geometry" x="0.3" y="1.0" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:bot:pclk_anc" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="alias_anchor">
-          <mxGeometry as="geometry" x="453.0" y="1151.0" width="2" height="2" />
+        <mxCell id="functional_sync_2ff__functional__meta_ff:p:S_rstbub" value="" style="shape=ellipse;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="rst_symbol">
+          <mxGeometry as="geometry" x="149.0" y="128" width="10" height="10" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:bot:pclk_wire" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional__ff1:bot:pclk_anc" target="functional_sync_2ff__functional__ff1:bot:pclk" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail_tap">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:bot:pclk_lbl" value="pclk / 1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="functional_sync_2ff__functional__ff1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="94.5" y="200.0" width="51.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:bot:presetn_rst_bub" value="" style="shape=ellipse;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__functional__ff1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="rst_symbol">
-          <mxGeometry as="geometry" x="235.0" y="160" width="10" height="10" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:bot:presetn" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__ff1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="terminal">
-          <mxGeometry as="geometry" x="0.666667" y="1.0" width="4" height="4" relative="1">
+        <mxCell id="functional_sync_2ff__functional__meta_ff:p:S" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="terminal">
+          <mxGeometry as="geometry" x="0.7" y="1.0" width="4" height="4" relative="1">
             <mxPoint x="-2" y="8" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:bot:presetn_anc" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="alias_anchor">
-          <mxGeometry as="geometry" x="573.0" y="1161.0" width="2" height="2" />
+        <mxCell id="functional_sync_2ff__functional__meta_ff:p:S_lbl" value="S" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=left;verticalAlign=top;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="164.0" y="144.0" width="21.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:bot:presetn_wire" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional__ff1:bot:presetn_anc" target="functional_sync_2ff__functional__ff1:bot:presetn" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail_tap">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff1:bot:presetn_lbl" value="presetn / 1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="functional_sync_2ff__functional__ff1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="205.0" y="210.0" width="70.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2" value="FF TẦNG 2 — dout&#10;1 DFF · async SET = 1'b1 (!presetn)" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.8;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;container=1;collapsible=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" blockKey="ff2" role="block">
-          <mxGeometry as="geometry" x="1014.0" y="956.0" width="360" height="160" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:in:D" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__ff2" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="meta" bitWidth="1" role="terminal">
+        <mxCell id="functional_sync_2ff__functional__dout_ff:p:D" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="meta" bitWidth="1" role="terminal">
           <mxGeometry as="geometry" x="0.0" y="0.5" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:in:D_lbl" value="D&#10;meta" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=right;verticalAlign=bottom;" parent="functional_sync_2ff__functional__ff2" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="-50.0" y="37.0" width="40.0" height="38.0" />
+        <mxCell id="functional_sync_2ff__functional__dout_ff:p:D_lbl" value="D" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=right;verticalAlign=bottom;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="-32.0" y="35.0" width="22.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:out:Q" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__ff2" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="dout" bitWidth="1" role="terminal">
+        <mxCell id="functional_sync_2ff__functional__dout_ff:p:Q" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="dout" bitWidth="1" role="terminal">
           <mxGeometry as="geometry" x="1.0" y="0.5" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:out:Q_lbl" value="Q&#10;dout" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=bottom;" parent="functional_sync_2ff__functional__ff2" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="370" y="37.0" width="36.0" height="38.0" />
+        <mxCell id="functional_sync_2ff__functional__dout_ff:p:Q_lbl" value="Q" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=left;verticalAlign=bottom;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="230" y="35.0" width="22.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:bot:pclk_clk_tri" value="" style="shape=triangle;direction=north;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__functional__ff2" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="clk_symbol">
-          <mxGeometry as="geometry" x="112.0" y="147" width="16" height="13" />
+        <mxCell id="functional_sync_2ff__functional__dout_ff:p:CLK_clktri" value="" style="shape=triangle;direction=north;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="clk_symbol">
+          <mxGeometry as="geometry" x="58.0" y="115" width="16" height="13" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:bot:pclk" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__ff2" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="terminal">
-          <mxGeometry as="geometry" x="0.333333" y="1.0" width="4" height="4" relative="1">
+        <mxCell id="functional_sync_2ff__functional__dout_ff:p:CLK" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="terminal">
+          <mxGeometry as="geometry" x="0.3" y="1.0" width="4" height="4" relative="1">
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:bot:pclk_anc" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="alias_anchor">
-          <mxGeometry as="geometry" x="1133.0" y="1151.0" width="2" height="2" />
+        <mxCell id="functional_sync_2ff__functional__dout_ff:p:S_rstbub" value="" style="shape=ellipse;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="rst_symbol">
+          <mxGeometry as="geometry" x="149.0" y="128" width="10" height="10" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:bot:pclk_wire" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional__ff2:bot:pclk_anc" target="functional_sync_2ff__functional__ff2:bot:pclk" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail_tap">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:bot:pclk_lbl" value="pclk / 1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="functional_sync_2ff__functional__ff2" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="94.5" y="200.0" width="51.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:bot:presetn_rst_bub" value="" style="shape=ellipse;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__functional__ff2" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="rst_symbol">
-          <mxGeometry as="geometry" x="235.0" y="160" width="10" height="10" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:bot:presetn" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__ff2" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="terminal">
-          <mxGeometry as="geometry" x="0.666667" y="1.0" width="4" height="4" relative="1">
+        <mxCell id="functional_sync_2ff__functional__dout_ff:p:S" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="terminal">
+          <mxGeometry as="geometry" x="0.7" y="1.0" width="4" height="4" relative="1">
             <mxPoint x="-2" y="8" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:bot:presetn_anc" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="alias_anchor">
-          <mxGeometry as="geometry" x="1253.0" y="1161.0" width="2" height="2" />
+        <mxCell id="functional_sync_2ff__functional__dout_ff:p:S_lbl" value="S" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=left;verticalAlign=top;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="164.0" y="144.0" width="21.0" height="23.0" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:bot:presetn_wire" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional__ff2:bot:presetn_anc" target="functional_sync_2ff__functional__ff2:bot:presetn" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail_tap">
+        <mxCell id="functional_sync_2ff__functional_pt_11" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="din" bitWidth="1" role="anchor">
+          <mxGeometry as="geometry" x="129" y="555.0" width="2" height="2" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_pbar_12" value="" style="shape=line;direction=south;strokeColor=#111111;strokeWidth=2.4;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_bar">
+          <mxGeometry as="geometry" x="130" y="548.0" width="1" height="16" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_pt_13" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="dout" bitWidth="1" role="anchor">
+          <mxGeometry as="geometry" x="1209" y="555.0" width="2" height="2" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_pbar_14" value="" style="shape=line;direction=south;strokeColor=#111111;strokeWidth=2.4;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_bar">
+          <mxGeometry as="geometry" x="1210" y="548.0" width="1" height="16" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_din_15" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional_pt_11" target="functional_sync_2ff__functional__meta_ff:p:D" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="din" bitWidth="1" netRole="port_in">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional__ff2:bot:presetn_lbl" value="presetn / 1" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="functional_sync_2ff__functional__ff2" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="205.0" y="210.0" width="70.0" height="19.0" />
+        <mxCell id="functional_sync_2ff__functional_w_din_15_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_tick" anchorBlock="functional_sync_2ff__functional__meta_ff">
+          <mxGeometry as="geometry" x="-111.0" y="58.0" width="12" height="12" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional_dir_meta_28" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional__ff1:out:Q" target="functional_sync_2ff__functional__ff2:in:D" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="meta" bitWidth="1" netRole="direct">
+        <mxCell id="functional_sync_2ff__functional_w_din_15_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_width" anchorBlock="functional_sync_2ff__functional__meta_ff">
+          <mxGeometry as="geometry" x="-117.0" y="71.0" width="24.0" height="18" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_din_15_lbl" value="din" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="wire_label" anchorBlock="functional_sync_2ff__functional__meta_ff">
+          <mxGeometry as="geometry" x="-121.0" y="34.5" width="32.0" height="23.0" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_meta_16" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional__meta_ff:p:Q" target="functional_sync_2ff__functional__dout_ff:p:D" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="meta" bitWidth="1" netRole="direct">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional_dir_meta_28_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__functional_dir_meta_28" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_tick">
-          <mxGeometry as="geometry" x="0.0" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
+        <mxCell id="functional_sync_2ff__functional_w_meta_16_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_tick" anchorBlock="functional_sync_2ff__functional__meta_ff">
+          <mxGeometry as="geometry" x="334.0" y="58.0" width="12" height="12" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_meta_16_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_width" anchorBlock="functional_sync_2ff__functional__meta_ff">
+          <mxGeometry as="geometry" x="328.0" y="71.0" width="24.0" height="18" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_meta_16_lbl" value="meta" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;" parent="functional_sync_2ff__functional__meta_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="wire_label" anchorBlock="functional_sync_2ff__functional__meta_ff">
+          <mxGeometry as="geometry" x="317.5" y="34.5" width="45.0" height="23.0" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_dout_17" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional__dout_ff:p:Q" target="functional_sync_2ff__functional_pt_13" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="dout" bitWidth="1" netRole="port_out">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_dout_17_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_tick" anchorBlock="functional_sync_2ff__functional__dout_ff">
+          <mxGeometry as="geometry" x="329.0" y="58.0" width="12" height="12" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_dout_17_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_width" anchorBlock="functional_sync_2ff__functional__dout_ff">
+          <mxGeometry as="geometry" x="323.0" y="71.0" width="24.0" height="18" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_dout_17_lbl" value="dout" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;" parent="functional_sync_2ff__functional__dout_ff" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="wire_label" anchorBlock="functional_sync_2ff__functional__dout_ff">
+          <mxGeometry as="geometry" x="314.0" y="34.5" width="42.0" height="23.0" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_pt_18" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="anchor">
+          <mxGeometry as="geometry" x="129" y="719.0" width="2" height="2" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_pbar_19" value="" style="shape=line;direction=south;strokeColor=#111111;strokeWidth=2.4;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_bar">
+          <mxGeometry as="geometry" x="130" y="712.0" width="1" height="16" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_pt_20" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="junction_dot">
+          <mxGeometry as="geometry" x="382.5" y="716.5" width="7" height="7" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_pclk_21" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__functional_pt_18" target="functional_sync_2ff__functional_pt_20" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="port_in">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_pclk_21_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_tick">
+          <mxGeometry as="geometry" x="209" y="714.0" width="12" height="12" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_pclk_21_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_width">
+          <mxGeometry as="geometry" x="203.0" y="727.0" width="24.0" height="18" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_pclk_21_lbl" value="pclk" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="wire_label">
+          <mxGeometry as="geometry" x="195.5" y="690.5" width="39.0" height="23.0" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_pclk_22" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional_pt_20" target="functional_sync_2ff__functional__meta_ff:p:CLK" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="direct">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_pclk_23" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional_pt_20" target="functional_sync_2ff__functional__dout_ff:p:CLK" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="direct">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="846.0" y="720.0" />
+            </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_sync_2ff__functional_dir_meta_28_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__functional_dir_meta_28" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_width">
-          <mxGeometry as="geometry" x="0.0" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
+        <mxCell id="functional_sync_2ff__functional_pt_24" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="anchor">
+          <mxGeometry as="geometry" x="129" y="793.0" width="2" height="2" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_pbar_25" value="" style="shape=line;direction=south;strokeColor=#111111;strokeWidth=2.4;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_bar">
+          <mxGeometry as="geometry" x="130" y="786.0" width="1" height="16" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_pt_26" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="junction_dot">
+          <mxGeometry as="geometry" x="470.5" y="790.5" width="7" height="7" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_presetn_27" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__functional_pt_24" target="functional_sync_2ff__functional_pt_26" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="port_in">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_presetn_27_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_tick">
+          <mxGeometry as="geometry" x="209" y="788.0" width="12" height="12" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_presetn_27_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_width">
+          <mxGeometry as="geometry" x="203.0" y="801.0" width="24.0" height="18" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_presetn_27_lbl" value="presetn" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="wire_label">
+          <mxGeometry as="geometry" x="183.5" y="764.5" width="63.0" height="23.0" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_presetn_28" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional_pt_26" target="functional_sync_2ff__functional__meta_ff:p:S" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="direct">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="functional_sync_2ff__functional_w_presetn_29" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional_pt_26" target="functional_sync_2ff__functional__dout_ff:p:S" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="direct">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="934.0" y="794.0" />
+            </Array>
           </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_ain_din_29" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="din" bitWidth="1" role="port_in_anchor">
-          <mxGeometry as="geometry" x="203.0" y="1035.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_pbar_30" value="" style="shape=line;direction=south;strokeColor=#111111;strokeWidth=2.2;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_bar">
-          <mxGeometry as="geometry" x="204.0" y="1029.0" width="1" height="14" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_stin_din_31" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional_ain_din_29" target="functional_sync_2ff__functional__ff1:in:D" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="din" bitWidth="1" netRole="port_in">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_stin_din_31_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__functional_stin_din_31" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_tick">
-          <mxGeometry as="geometry" x="-0.62" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_stin_din_31_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__functional_stin_din_31" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_width">
-          <mxGeometry as="geometry" x="-0.62" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_aout_dout_32" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="dout" bitWidth="1" role="port_out_anchor">
-          <mxGeometry as="geometry" x="1503.0" y="1035.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_pbar_33" value="" style="shape=line;direction=south;strokeColor=#111111;strokeWidth=2.2;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="port_bar">
-          <mxGeometry as="geometry" x="1504.0" y="1029.0" width="1" height="14" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_stout_dout_34" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional__ff2:out:Q" target="functional_sync_2ff__functional_aout_dout_32" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="dout" bitWidth="1" netRole="port_out">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_stout_dout_34_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__functional_stout_dout_34" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_tick">
-          <mxGeometry as="geometry" x="0.62" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_stout_dout_34_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__functional_stout_dout_34" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_width">
-          <mxGeometry as="geometry" x="0.62" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rail_hdr_35" value="TÍN HIỆU DÙNG CHUNG (NGUỒN → CÁC ĐÍCH TRONG VÙNG)" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="rail_header">
-          <mxGeometry as="geometry" x="128.0" y="1252.0" width="520" height="22" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rsrc_lbl_36" value="pclk  ←  IN.pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=1;align=left;verticalAlign=bottom;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="rail_source">
-          <mxGeometry as="geometry" x="128.0" y="1290.0" width="122.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rsrc_pclk_37" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1">
-          <mxGeometry as="geometry" x="127.0" y="1317.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rend_pclk_38" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1">
-          <mxGeometry as="geometry" x="2131.0" y="1317.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rdot_pclk_0_39" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="junction_dot">
-          <mxGeometry as="geometry" x="444.5" y="1314.5" width="7" height="7" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rseg_pclk_0_41" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__functional_rsrc_pclk_37" target="functional_sync_2ff__functional_rdot_pclk_0_39" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rseg_pclk_0_41_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__functional_rseg_pclk_0_41" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_tick">
-          <mxGeometry as="geometry" x="-0.35" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rseg_pclk_0_41_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__functional_rseg_pclk_0_41" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_width">
-          <mxGeometry as="geometry" x="-0.35" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rtap_pclk_0_40" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1">
-          <mxGeometry as="geometry" x="447.0" y="1290.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rbr_pclk_0_42" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional_rdot_pclk_0_39" target="functional_sync_2ff__functional_rtap_pclk_0_40" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail_branch">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rsnk_pclk_0_43" value="ff1.pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="rail_sink">
-          <mxGeometry as="geometry" x="422.5" y="1328.0" width="51.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rdot_pclk_1_44" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="junction_dot">
-          <mxGeometry as="geometry" x="1718.5" y="1314.5" width="7" height="7" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rseg_pclk_1_46" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__functional_rdot_pclk_0_39" target="functional_sync_2ff__functional_rdot_pclk_1_44" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rtap_pclk_1_45" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1">
-          <mxGeometry as="geometry" x="1721.0" y="1290.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rbr_pclk_1_47" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional_rdot_pclk_1_44" target="functional_sync_2ff__functional_rtap_pclk_1_45" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail_branch">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rsnk_pclk_1_48" value="ff2.pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" role="rail_sink">
-          <mxGeometry as="geometry" x="1696.5" y="1328.0" width="51.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rtail_pclk_49" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__functional_rdot_pclk_1_44" target="functional_sync_2ff__functional_rend_pclk_38" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rsrc_lbl_50" value="presetn  ←  IN.presetn" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=1;align=left;verticalAlign=bottom;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="rail_source">
-          <mxGeometry as="geometry" x="128.0" y="1386.0" width="168.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rsrc_presetn_51" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1">
-          <mxGeometry as="geometry" x="127.0" y="1413.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rend_presetn_52" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1">
-          <mxGeometry as="geometry" x="2131.0" y="1413.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rdot_presetn_0_53" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="junction_dot">
-          <mxGeometry as="geometry" x="444.5" y="1410.5" width="7" height="7" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rseg_presetn_0_55" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__functional_rsrc_presetn_51" target="functional_sync_2ff__functional_rdot_presetn_0_53" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rseg_presetn_0_55_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.5;" parent="functional_sync_2ff__functional_rseg_presetn_0_55" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_tick">
-          <mxGeometry as="geometry" x="-0.35" y="0" width="12" height="12" relative="1">
-            <mxPoint x="-6" y="-6" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rseg_presetn_0_55_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=13;align=center;verticalAlign=top;" parent="functional_sync_2ff__functional_rseg_presetn_0_55" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" role="bus_width">
-          <mxGeometry as="geometry" x="-0.35" y="0" width="24" height="18" relative="1">
-            <mxPoint x="-12.0" y="7" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rtap_presetn_0_54" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1">
-          <mxGeometry as="geometry" x="447.0" y="1386.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rbr_presetn_0_56" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional_rdot_presetn_0_53" target="functional_sync_2ff__functional_rtap_presetn_0_54" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail_branch">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rsnk_presetn_0_57" value="ff1.presetn" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="rail_sink">
-          <mxGeometry as="geometry" x="413.0" y="1424.0" width="70.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rdot_presetn_1_58" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="junction_dot">
-          <mxGeometry as="geometry" x="1718.5" y="1410.5" width="7" height="7" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rseg_presetn_1_60" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__functional_rdot_presetn_0_53" target="functional_sync_2ff__functional_rdot_presetn_1_58" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rtap_presetn_1_59" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1">
-          <mxGeometry as="geometry" x="1721.0" y="1386.0" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rbr_presetn_1_61" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.5;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_sync_2ff__functional_rdot_presetn_1_58" target="functional_sync_2ff__functional_rtap_presetn_1_59" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail_branch">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rsnk_presetn_1_62" value="ff2.presetn" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=top;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" role="rail_sink">
-          <mxGeometry as="geometry" x="1687.0" y="1424.0" width="70.0" height="19.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__functional_rtail_presetn_63" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.6;endArrow=none;" parent="1" edge="1" source="functional_sync_2ff__functional_rdot_presetn_1_58" target="functional_sync_2ff__functional_rend_presetn_52" pageScope="functional_sync_2ff" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__frame_fsmd" value="" style="rounded=0;fillColor=none;strokeColor=#D97706;strokeWidth=2.2;dashed=1;dashPattern=10 6;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="region_frame">
-          <mxGeometry as="geometry" x="80.0" y="1600.0" width="2100.0" height="700.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__title_fsmd" value="3. FSMD — ĐIỀU KHIỂN VÀ DATAPATH" style="text;html=0;strokeColor=#D97706;strokeWidth=1.4;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;" parent="1" vertex="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="region_title">
-          <mxGeometry as="geometry" x="104.0" y="1614.0" width="407.0" height="38" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__ports_in" value="IN (RTL): pclk, presetn, din" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" role="module_ports_in">
-          <mxGeometry as="geometry" x="80.0" y="2324.0" width="191.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__ports_out" value="OUT (RTL): dout" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_sync_2ff" role="module_ports_out">
-          <mxGeometry as="geometry" x="80.0" y="2350.0" width="127.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__fsmd_box_no_fsm_banner_1" parent="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="fsmd_box" boxKey="no_fsm_banner" value="Không có FSM riêng — Chuỗi đồng bộ 2 FF nối tiếp (meta → dout), cùng pclk/presetn, reset = 1'b1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=2.0;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;spacing=6;" vertex="1">
-          <mxGeometry as="geometry" x="112.0" y="1672.0" width="2036.0" height="54.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__fsmd_box_s_in_2" parent="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="fsmd_box" boxKey="s_in" value="NGÕ VÀO KHÔNG ĐỒNG BỘ&#10;• din (1 bit: rx hoặc cts_n)&#10;• Chỉ là tín hiệu dữ liệu D&#10;• KHÔNG dùng din làm clock" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=top;whiteSpace=wrap;spacing=8;spacingTop=6;spacingLeft=10;spacingRight=10;" vertex="1">
-          <mxGeometry as="geometry" x="132.0" y="1772.0" width="460.0" height="260.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__fsmd_box_s_meta_3" parent="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="fsmd_box" boxKey="s_meta" value="TẦNG 1 — FF meta (1 FF)&#10;• P1 (!presetn, async): meta &lt;= 1'b1&#10;• P2 (posedge pclk):    meta &lt;= din&#10;• Lấy mẫu tín hiệu ngoài vào miền pclk&#10;  (giảm rủi ro siêu ổn định)" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=top;whiteSpace=wrap;spacing=8;spacingTop=6;spacingLeft=10;spacingRight=10;" vertex="1">
-          <mxGeometry as="geometry" x="752.0" y="1772.0" width="600.0" height="260.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__fsmd_box_s_dout_4" parent="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="fsmd_box" boxKey="s_dout" value="TẦNG 2 — FF dout (1 FF)&#10;• P1 (!presetn, async): dout &lt;= 1'b1&#10;• P2 (posedge pclk):    dout &lt;= meta_cũ&#10;• Xuất tín hiệu ổn định (rx_sync / cts_sync)&#10;• Tổng trễ đồng bộ: 2 chu kỳ pclk" style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=top;whiteSpace=wrap;spacing=8;spacingTop=6;spacingLeft=10;spacingRight=10;" vertex="1">
-          <mxGeometry as="geometry" x="1512.0" y="1772.0" width="616.0" height="260.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__fsmd_edge_5" parent="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="fsmd_edge" value="" style="edgeStyle=none;rounded=0;html=0;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;strokeColor=#111111;strokeWidth=1.6;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=10;" edge="1" source="functional_sync_2ff__fsmd_box_s_in_2" target="functional_sync_2ff__fsmd_box_s_meta_3">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__fsmd_lbl_6" parent="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="fsmd_label" value="din (1b)" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1">
-          <mxGeometry as="geometry" x="641.5" y="1859.0" width="61.0" height="26.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__fsmd_edge_7" parent="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="fsmd_edge" value="" style="edgeStyle=none;rounded=0;html=0;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;strokeColor=#111111;strokeWidth=1.6;endArrow=classic;endFill=1;jumpStyle=arc;jumpSize=10;" edge="1" source="functional_sync_2ff__fsmd_box_s_meta_3" target="functional_sync_2ff__fsmd_box_s_dout_4">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__fsmd_lbl_8" parent="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="fsmd_label" value="meta (1b, Q)" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=13;fontStyle=0;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1">
-          <mxGeometry as="geometry" x="1386.5" y="1859.0" width="91.0" height="26.0" />
-        </mxCell>
-        <mxCell id="functional_sync_2ff__fsmd_box_s_note_9" parent="1" pageScope="functional_sync_2ff" regionScope="fsmd" role="fsmd_box" boxKey="s_note" value="Quy tắc cập nhật đồng thời tại posedge pclk (sync_2ff.v:7-15):&#10;• Cả hai phép gán meta &lt;= din và dout &lt;= meta là gán không chặn (NBA): dout nhận giá trị CŨ của meta trước cạnh clock, còn meta nạp din mới.&#10;• Giá trị reset = 1'b1 cho cả 2 FF phù hợp mức nghỉ UART (rx=1) và CTS chưa cho phát (cts_n=1), tránh tạo sườn xuống giả sau reset." style="rounded=0;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=top;whiteSpace=wrap;spacing=8;spacingTop=6;spacingLeft=10;spacingRight=10;" vertex="1">
-          <mxGeometry as="geometry" x="132.0" y="2077.0" width="1996.0" height="145.0" />
         </mxCell>
       </root>
     </mxGraphModel>

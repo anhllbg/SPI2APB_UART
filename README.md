@@ -28,7 +28,7 @@ Nhánh `main` của repository này hợp nhất không mất lịch sử từ h
 
 `tt_um_hust_apb_uart` tích hợp `spi2apb` và `apb_uart_core`. Các bản trong `diagrams/architecture_viterbi/` và `diagrams/RTL_FUNCTIONAL_ARCHITECTURE.drawio` là tài liệu tham khảo lịch sử; file trong `diagrams/functional_dataflow/` ở trên là sơ đồ chính.
 
-Đã hoàn thiện **11 trang / 33 vùng** (*Kiến trúc tổng thể / Kiến trúc chức năng / FSMD*), giữ nguyên ID trang và 11 file RTL. Hai worker Orca Antigravity Gemini 4 Neon (High) đã review chéo; kết quả cuối **REVIEW_PASS ngày 13/12/2026**. [Hồ sơ kiểm tra sơ đồ](diagrams/functional_dataflow/VERIFICATION.json) ghi hash, kiểm tra XML/net/alias/geometry, mở/chỉnh sửa trên Draw.io thực tế và kiểm tra ảnh từng vùng. Các `VERIFICATION.json` ở thư mục lịch sử giữ nguyên kết quả cũ.
+Đã vẽ lại **11 trang /25 vùng** theo dạng trình bày phần cứng: tên khối tiếng Anh, tách `DATAPATH`/`CONTROL FSM` ở3 module có FSM, giữ11 ID trang và RTL. Hai worker Orca Antigravity Gemini4NeonHigh cùng thực hiện và review chéo; Codex hoàn tất phần sửa/kiểm tra còn lại sau khi Antigravity hết quota, theo yêu cầu người dùng. [Hồ sơ kiểm tra](diagrams/functional_dataflow/VERIFICATION.json) lưu hash, kiểm tra net/geometry, ảnh25 vùng và khả năng mở/chỉnh sửa Draw.io.
 
 Kiểm tra sơ đồ không thay thế mô phỏng, formal, synthesis hoặc STA. Chưa có toàn văn Specs 1.2; các điểm E3 `pstrb[0]`, RTS `reset_pending`, MISO theo `cs_sync` và RX lấy mẫu đơn vẫn được ghi rõ theo RTL hiện hành.
 
