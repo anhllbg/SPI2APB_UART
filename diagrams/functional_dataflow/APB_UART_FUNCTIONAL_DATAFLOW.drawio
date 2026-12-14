@@ -9365,8 +9365,8 @@
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_baud_timing__functional__baud_acc:p:pclk_lbl" value="pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=top;" parent="functional_baud_timing__functional__baud_acc" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="18.3" y="138.0" width="39.0" height="23.0" />
+        <mxCell id="functional_baud_timing__functional__baud_acc:p:pclk_lbl" value="pclk" style="text=1;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;" parent="functional_baud_timing__functional__baud_acc" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="47.80000000000001" y="114.0" width="48" height="20" />
         </mxCell>
         <mxCell id="functional_baud_timing__functional__baud_acc:p:presetn_rstbub" value="" style="shape=ellipse;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;" parent="functional_baud_timing__functional__baud_acc" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="rst_symbol">
           <mxGeometry as="geometry" x="100.0" y="110" width="10" height="10" />
@@ -9376,8 +9376,8 @@
             <mxPoint x="-2" y="8" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_baud_timing__functional__baud_acc:p:presetn_lbl" value="R" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=top;" parent="functional_baud_timing__functional__baud_acc" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="94.0" y="148.0" width="22.0" height="23.0" />
+        <mxCell id="functional_baud_timing__functional__baud_acc:p:presetn_lbl" value="R" style="text=1;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;" parent="functional_baud_timing__functional__baud_acc" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="115.0" y="124.0" width="48" height="20" />
         </mxCell>
         <mxCell id="functional_baud_timing__functional__baud_acc:p:CLR" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_baud_timing__functional__baud_acc" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="soft_reset||write_baud" bitWidth="1" role="terminal">
           <mxGeometry as="geometry" x="0.84" y="1.0" width="4" height="4" relative="1">
@@ -9477,8 +9477,8 @@
             <mxPoint x="-2" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_baud_timing__functional__baud_count:p:pclk_lbl" value="pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=top;" parent="functional_baud_timing__functional__baud_count" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="42.1" y="138.0" width="39.0" height="23.0" />
+        <mxCell id="functional_baud_timing__functional__baud_count:p:pclk_lbl" value="pclk" style="text=1;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;" parent="functional_baud_timing__functional__baud_count" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="71.60000000000002" y="114.0" width="48" height="20" />
         </mxCell>
         <mxCell id="functional_baud_timing__functional__baud_count:p:presetn_rstbub" value="" style="shape=ellipse;fillColor=#FFFFFF;strokeColor=#111111;strokeWidth=1.6;" parent="functional_baud_timing__functional__baud_count" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="rst_symbol">
           <mxGeometry as="geometry" x="153.4" y="110" width="10" height="10" />
@@ -9488,8 +9488,8 @@
             <mxPoint x="-2" y="8" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_baud_timing__functional__baud_count:p:presetn_lbl" value="R" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=16;fontStyle=0;align=center;verticalAlign=top;" parent="functional_baud_timing__functional__baud_count" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="147.4" y="148.0" width="22.0" height="23.0" />
+        <mxCell id="functional_baud_timing__functional__baud_count:p:presetn_lbl" value="R" style="text=1;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;" parent="functional_baud_timing__functional__baud_count" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="168.39999999999998" y="124.0" width="48" height="20" />
         </mxCell>
         <mxCell id="functional_baud_timing__functional_w_baud_acc_12" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_baud_timing__functional__baud_acc:p:Q" target="functional_baud_timing__functional__adder:p:a" pageScope="functional_baud_timing" regionScope="functional" rtlNet="baud_acc" bitWidth="4" netRole="direct">
           <mxGeometry as="geometry" relative="1" />
@@ -9794,101 +9794,83 @@
         <mxCell id="functional_baud_timing__functional_w_presetn_55" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_baud_timing__functional_pt_54" target="functional_baud_timing__functional__baud_count:p:presetn" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail_tap">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_rsrc_lbl_56" value="pclk ← pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=1;align=left;verticalAlign=bottom;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="rail_source">
-          <mxGeometry as="geometry" x="126" y="1162.0" width="96.0" height="22.0" />
+        <mxCell id="functional_baud_timing__clear_pclk_point_1" value="" style="shape=ellipse;opacity=0;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="point" rtlPort="pclk" portDirection="input">
+          <mxGeometry as="geometry" x="79.0" y="1189.0" width="2" height="2" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_57" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="anchor">
-          <mxGeometry as="geometry" x="125" y="1189" width="2" height="2" />
+        <mxCell id="functional_baud_timing__clear_pclk_point_2" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="junction_dot">
+          <mxGeometry as="geometry" x="224.8" y="1187.0" width="6" height="6" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_58" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="anchor">
-          <mxGeometry as="geometry" x="1109" y="1189" width="2" height="2" />
+        <mxCell id="functional_baud_timing__clear_pclk_point_3" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="junction_dot">
+          <mxGeometry as="geometry" x="878.6" y="1187.0" width="6" height="6" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_59" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="junction_dot">
-          <mxGeometry as="geometry" x="466.5" y="1186.5" width="7" height="7" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_pclk_60" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" parent="1" edge="1" source="functional_baud_timing__functional_pt_57" target="functional_baud_timing__functional_pt_59" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail">
+        <mxCell id="functional_baud_timing__clear_pclk_wire_5" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" edge="1" parent="1" source="functional_baud_timing__clear_pclk_point_1" target="functional_baud_timing__clear_pclk_point_2" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="distribution">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_pclk_60_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="bus_tick">
-          <mxGeometry as="geometry" x="200.0" y="1184" width="12" height="12" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_pclk_60_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="bus_width">
-          <mxGeometry as="geometry" x="194.0" y="1197" width="24.0" height="18" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_61" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="anchor">
-          <mxGeometry as="geometry" x="469" y="1165" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_pclk_62" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_baud_timing__functional_pt_59" target="functional_baud_timing__functional_pt_61" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail_branch">
+        <mxCell id="functional_baud_timing__clear_pclk_wire_6" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" edge="1" parent="1" source="functional_baud_timing__clear_pclk_point_2" target="functional_baud_timing__clear_pclk_point_3" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="distribution">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_rsnk_63" value="Accumulator.pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=center;verticalAlign=top;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="rail_sink">
-          <mxGeometry as="geometry" x="410.5" y="1198" width="119.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_64" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="junction_dot">
-          <mxGeometry as="geometry" x="926.5" y="1186.5" width="7" height="7" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_pclk_65" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" parent="1" edge="1" source="functional_baud_timing__functional_pt_59" target="functional_baud_timing__functional_pt_64" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail">
+        <mxCell id="functional_baud_timing__clear_pclk_wire_7" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" edge="1" parent="1" source="functional_baud_timing__clear_pclk_point_2" target="functional_baud_timing__functional_pt_48" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="distribution">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_66" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="anchor">
-          <mxGeometry as="geometry" x="929" y="1165" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_pclk_67" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_baud_timing__functional_pt_64" target="functional_baud_timing__functional_pt_66" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail_branch">
+        <mxCell id="functional_baud_timing__clear_pclk_wire_8" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" edge="1" parent="1" source="functional_baud_timing__functional_pt_52" target="functional_baud_timing__clear_pclk_point_3" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="distribution">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_rsnk_68" value="Baud Counter.pclk" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=center;verticalAlign=top;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="rail_sink">
-          <mxGeometry as="geometry" x="866.5" y="1198" width="127.0" height="20.0" />
+        <mxCell id="functional_baud_timing__clear_pclk_rail_source_10" value="pclk" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=15;align=left;verticalAlign=middle;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="rail_source">
+          <mxGeometry as="geometry" x="80.0" y="1159.0" width="37.0" height="22" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_pclk_69" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" parent="1" edge="1" source="functional_baud_timing__functional_pt_64" target="functional_baud_timing__functional_pt_58" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" netRole="rail">
+        <mxCell id="functional_baud_timing__clear_pclk_bus_width_11" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=left;verticalAlign=middle;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="pclk" bitWidth="1" role="bus_width">
+          <mxGeometry as="geometry" x="165.0" y="1197.0" width="18" height="18" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_pclk_slash_12" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" role="bus_tick">
+          <mxGeometry as="geometry" x="154.0" y="1184.0" width="12" height="12" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_presetn_point_13" value="" style="shape=ellipse;opacity=0;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="point">
+          <mxGeometry as="geometry" x="294.0" y="728.0" width="2" height="2" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_presetn_point_14" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="junction_dot">
+          <mxGeometry as="geometry" x="975.4" y="1267.0" width="6" height="6" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_presetn_point_15" value="" style="shape=ellipse;opacity=0;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="point">
+          <mxGeometry as="geometry" x="179.0" y="728.0" width="2" height="2" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_presetn_point_16" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="junction_dot">
+          <mxGeometry as="geometry" x="177.0" y="1267.0" width="6" height="6" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_presetn_point_18" value="" style="shape=ellipse;opacity=0;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="point" rtlPort="presetn" portDirection="input">
+          <mxGeometry as="geometry" x="79.0" y="1269.0" width="2" height="2" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_presetn_wire_19" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" edge="1" parent="1" source="functional_baud_timing__functional_pt_50" target="functional_baud_timing__clear_presetn_point_13" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="distribution">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_rsrc_lbl_70" value="presetn ← presetn" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=15;fontStyle=1;align=left;verticalAlign=bottom;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="rail_source">
-          <mxGeometry as="geometry" x="126" y="1242.0" width="143.0" height="22.0" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_71" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="anchor">
-          <mxGeometry as="geometry" x="125" y="1269" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_72" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="anchor">
-          <mxGeometry as="geometry" x="1109" y="1269" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_73" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="junction_dot">
-          <mxGeometry as="geometry" x="466.5" y="1266.5" width="7" height="7" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_presetn_74" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" parent="1" edge="1" source="functional_baud_timing__functional_pt_71" target="functional_baud_timing__functional_pt_73" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail">
+        <mxCell id="functional_baud_timing__clear_presetn_wire_20" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" edge="1" parent="1" source="functional_baud_timing__clear_presetn_point_13" target="functional_baud_timing__clear_presetn_point_15" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="distribution">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_presetn_74_tick" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="bus_tick">
-          <mxGeometry as="geometry" x="200.0" y="1264" width="12" height="12" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_presetn_74_bits" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=center;verticalAlign=middle;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="bus_width">
-          <mxGeometry as="geometry" x="194.0" y="1277" width="24.0" height="18" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_75" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="anchor">
-          <mxGeometry as="geometry" x="469" y="1245" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_presetn_76" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_baud_timing__functional_pt_73" target="functional_baud_timing__functional_pt_75" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail_branch">
+        <mxCell id="functional_baud_timing__clear_presetn_wire_22" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" edge="1" parent="1" source="functional_baud_timing__clear_presetn_point_14" target="functional_baud_timing__clear_presetn_point_16" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="distribution">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_rsnk_77" value="Accumulator.R" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=center;verticalAlign=top;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="rail_sink">
-          <mxGeometry as="geometry" x="418.0" y="1278" width="104.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_78" value="" style="shape=ellipse;fillColor=#111111;strokeColor=#111111;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="junction_dot">
-          <mxGeometry as="geometry" x="926.5" y="1266.5" width="7" height="7" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_presetn_79" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" parent="1" edge="1" source="functional_baud_timing__functional_pt_73" target="functional_baud_timing__functional_pt_78" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail">
+        <mxCell id="functional_baud_timing__clear_presetn_wire_23" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" edge="1" parent="1" source="functional_baud_timing__clear_presetn_point_14" target="functional_baud_timing__functional_pt_54" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="distribution">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_pt_80" value="" style="shape=ellipse;perimeter=none;opacity=0;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="anchor">
-          <mxGeometry as="geometry" x="929" y="1245" width="2" height="2" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_presetn_81" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_baud_timing__functional_pt_78" target="functional_baud_timing__functional_pt_80" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail_branch">
+        <mxCell id="functional_baud_timing__clear_presetn_wire_24" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" edge="1" parent="1" source="functional_baud_timing__clear_presetn_point_15" target="functional_baud_timing__clear_presetn_point_16" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="distribution">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="functional_baud_timing__functional_rsnk_82" value="Baud Counter.R" style="text;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=center;verticalAlign=top;" parent="1" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="rail_sink">
-          <mxGeometry as="geometry" x="874.0" y="1278" width="112.0" height="20.0" />
-        </mxCell>
-        <mxCell id="functional_baud_timing__functional_w_presetn_83" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" parent="1" edge="1" source="functional_baud_timing__functional_pt_78" target="functional_baud_timing__functional_pt_72" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="rail">
+        <mxCell id="functional_baud_timing__clear_presetn_wire_25" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=none;" edge="1" parent="1" source="functional_baud_timing__clear_presetn_point_16" target="functional_baud_timing__clear_presetn_point_18" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" netRole="distribution">
           <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_presetn_rail_source_26" value="presetn" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=15;align=left;verticalAlign=middle;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="rail_source">
+          <mxGeometry as="geometry" x="80.0" y="1239.0" width="59.0" height="22" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_presetn_bus_width_27" value="1" style="text;html=0;fillColor=#FFFFFF;strokeColor=none;fontFamily=Arial;fontColor=#111111;fontSize=14;align=left;verticalAlign=middle;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="presetn" bitWidth="1" role="bus_width">
+          <mxGeometry as="geometry" x="165.0" y="1277.0" width="18" height="18" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_presetn_slash_28" value="" style="shape=line;rotation=-45;strokeColor=#111111;strokeWidth=1.6;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" role="bus_tick">
+          <mxGeometry as="geometry" x="154.0" y="1264.0" width="12" height="12" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_pclk_input_bar" value="" style="shape=line;rotation=90;strokeColor=#111111;strokeWidth=2;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" role="port_bar">
+          <mxGeometry as="geometry" x="73.0" y="1189.5" width="14" height="1" />
+        </mxCell>
+        <mxCell id="functional_baud_timing__clear_presetn_input_bar" value="" style="shape=line;rotation=90;strokeColor=#111111;strokeWidth=2;" vertex="1" parent="1" pageScope="functional_baud_timing" regionScope="functional" role="port_bar">
+          <mxGeometry as="geometry" x="73.0" y="1269.5" width="14" height="1" />
         </mxCell>
       </root>
     </mxGraphModel>

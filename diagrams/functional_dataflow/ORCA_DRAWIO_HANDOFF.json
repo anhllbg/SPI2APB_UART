@@ -1,13 +1,13 @@
 {
   "task": "APB-UART presentation redraw: English hardware blocks, Datapath/Control FSM separation, direct canonical editing, final verification and authorized private Git update",
   "prepared_date": "2026-12-11",
-  "owner": "Codex final closure accepted; both Antigravity writers inactive; no remaining diagram edits",
+  "owner": "Codex; page06 connection clarification complete, no active diagram writer",
   "state": "DONE",
   "prompt_state": "READY",
   "worker_dispatches_in_this_task": 13,
   "required_orca_workers": 2,
   "target_drawio": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "target_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+  "target_sha256": "a807bfd6cf745bd12dab93e203e0c8ca9a541ff587a7fb1cb70b8310c02d99bb",
   "target_pages": [
     {
       "id": "functional_tt_um_hust_apb_uart",
@@ -88,7 +88,7 @@
     "Agent B:partial closure before quota, confirmed stopped via Orca",
     "Codex:user-authorized takeover, final corrections, source/render verification and private Git publication"
   ],
-  "next_action": "Parent records the accepted artifact in Git and pushes only to authorized private origin/main; no further worker tasks. Git itself records the publication commit.",
+  "next_action": "No diagram work remains. Git records the authorized private origin/main publication.",
   "repository": {
     "branch": "main",
     "path": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART",
@@ -545,5 +545,21 @@
     "review": "REVIEW_PASS",
     "remaining_diagram_defects": 0,
     "known_spec_limits": "E3 pstrb[0], RTS reset_pending, MISO cs_sync, single-sample RX; full Spec1.2 unavailable"
+  },
+  "baud_timing_connection_clarity": {
+    "date": "2026-12-14",
+    "status": "DONE",
+    "owner": "Codex, continuing explicit user takeover authorization; no new Orca workers",
+    "scope": "Only page06 baud_timing. User explicitly retained page03 unchanged; all other10 normalized XML pages equal the base revision.",
+    "base_revision": "b821b7845fcf25ded942ea81b14a2a69ad1f558a",
+    "input_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+    "output_sha256": "a807bfd6cf745bd12dab93e203e0c8ca9a541ff587a7fb1cb70b8310c02d99bb",
+    "preserved_terminals": 37,
+    "unchanged_data_control_edges": 27,
+    "unchanged_rtl_files": 11,
+    "module_sync": "11/11",
+    "geometry_net_and_text_issues": 0,
+    "publication_target": "Authorized private origin/main; Git records actual publication revision.",
+    "checks": "verify_clarity06.py, verify_all_11pages_25regions.py and codex_audit_extra.py all passed; real Draw.io exports and reversible edit probe passed; both06 regions and3 readable pin/distribution crops inspected."
   }
 }

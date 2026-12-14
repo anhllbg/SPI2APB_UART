@@ -1,10 +1,10 @@
 {
   "status": "DONE",
-  "phase": "All11 presentation pages/25 regions edited in place, synchronized, visually checked and accepted after Codex closure of worker review findings under explicit user authorization.",
+  "phase": "All11 presentation pages remain complete; latest change only clarifies physical clock/reset wiring on page06 baud_timing, preserving page03 and other9 pages.",
   "canonical_drawio": "diagrams/functional_dataflow/APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "canonical_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+  "canonical_sha256": "a807bfd6cf745bd12dab93e203e0c8ca9a541ff587a7fb1cb70b8310c02d99bb",
   "previous_handoff_a6_sha256": "695ed1ca581f2bb21a7ebe7a7c144a9a473d509235628eeca1df380132685dfe",
-  "preview_all_sha256": "0cdde2fafbcece2a64ac555e05c0b538ae59d3e998c4e32d6c7b4e725fc2a24f",
+  "preview_all_sha256": "de213d531aaea20bf02ab9a544e1a72c489f23cf8f1cd6decc7b65aa606e1804",
   "git_base_revision": "8013d9ae6900fc6b08d77aa7feefee34826606ba",
   "agents_used": {
     "agent_a": {
@@ -140,6 +140,14 @@
           "cells": 96
         }
       ]
+    },
+    "historical_snapshot_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+    "latest_page06_editability": {
+      "page": "06 baud_timing",
+      "graphEnabled": true,
+      "restoredModelEqual": true,
+      "labelMovedCssPixels": 12.200000000000045,
+      "graphScale": 0.61
     }
   },
   "verification_scope_note": "Diagram verification covers XML validity, 11 original page IDs, 25 useful regions (8x2 + 3x3), 11 unchanged RTL hashes, 100% RTL port coverage, presentation style/font/palette rules, orthogonal routing/collision geometry, real Draw.io load/editability/SVG/PNG exports, and readable visual crop inspection. This is NOT functional RTL simulation, formal verification, synthesis, or STA.",
@@ -540,9 +548,9 @@
     "diagrams/functional_dataflow/previews/05_apb_regs.svg": "0843c048b8b7e6e3f5094f7cf644de743d08e60628471f0ab8aac3c495181783",
     "diagrams/functional_dataflow/previews/05_apb_regs.png": "c98d1c103c4c07d8d31f9ae93787d457f7d8496e6229379dacc98ede613179aa",
     "diagrams/functional_dataflow/modules/05_apb_regs.drawio": "b6a39f95a8858ef7327bce10fe396cc759de63bae4c7d3a09c8537f3f0c90a00",
-    "diagrams/functional_dataflow/previews/06_baud_timing.svg": "5aa4f2e9eb877e8d6ed0984228a66a2065d8c0506247590fa6cfa99cab3e4f8f",
-    "diagrams/functional_dataflow/previews/06_baud_timing.png": "661f636aad4bbd0fb5c18a9d8300a1dcaa99d6d2c447af3de47ceac53ac162f1",
-    "diagrams/functional_dataflow/modules/06_baud_timing.drawio": "1a11d9c93e2824129fbc91b2ec52a56d75c4e696c7dc7ff9919abe59621a9cd7",
+    "diagrams/functional_dataflow/previews/06_baud_timing.svg": "577e8815696e876d865f8ca6d256c5d89a20d960b258b7a542bebe8b9a0fee4d",
+    "diagrams/functional_dataflow/previews/06_baud_timing.png": "c653f78abe80e7ed8e77041fd48ef606af36c66e929ec676ca875d17f9c77126",
+    "diagrams/functional_dataflow/modules/06_baud_timing.drawio": "a11e0748317587148e4bf52ac768d7ecb6652d36c104a8f68ceac432e3304882",
     "diagrams/functional_dataflow/previews/07_uart_tx.svg": "3380828dd0654b5a1d611ef54fc41f38e947042eaab139d229967314fde8aa93",
     "diagrams/functional_dataflow/previews/07_uart_tx.png": "65a28dfd796f0b0f395c15024e2b5f43b1c5aad3babe09870b9fdb636b194c33",
     "diagrams/functional_dataflow/modules/07_uart_tx.drawio": "8f7ad0f4b0f47a4aed4ae5629f27bd992edac25cc930ce1f7f8ea96af5f2ee6a",
@@ -666,6 +674,140 @@
       "state_ovals": 14,
       "tx_phase_control_cases": 512,
       "tx_phase_control_mismatches": 0
+    }
+  },
+  "latest_change_base_revision": "b821b7845fcf25ded942ea81b14a2a69ad1f558a",
+  "baud_timing_connection_clarity": {
+    "date": "2026-12-14",
+    "status": "DONE",
+    "owner": "Codex, continuing explicit user takeover authorization; no new Orca workers",
+    "scope": "Only page06 baud_timing. User explicitly retained page03 unchanged; all other10 normalized XML pages equal the base revision.",
+    "base_revision": "b821b7845fcf25ded942ea81b14a2a69ad1f558a",
+    "input_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
+    "output_sha256": "a807bfd6cf745bd12dab93e203e0c8ca9a541ff587a7fb1cb70b8310c02d99bb",
+    "changes": [
+      "Physical pclk and presetn distribution trees connect the external input directly to both Accumulator and Baud Counter pins.",
+      "One-bit width marks, branch dots, clock triangles, active-low reset bubbles and non-connecting wire jumps remain visible.",
+      "Removed separate rail sink inventories and unused rail tails; source labels no longer mask their wires."
+    ],
+    "connectivity": {
+      "pclk": {
+        "baseline_physical_components": 3,
+        "final_physical_components": 1,
+        "source": "functional_baud_timing__clear_pclk_point_1",
+        "sinks": [
+          "functional_baud_timing__functional__baud_acc:p:pclk",
+          "functional_baud_timing__functional__baud_count:p:pclk"
+        ],
+        "wire_segments": 6,
+        "branch_dots": 1,
+        "width_bits": 1,
+        "anonymous_open_ends": 0
+      },
+      "presetn": {
+        "baseline_physical_components": 3,
+        "final_physical_components": 1,
+        "source": "functional_baud_timing__clear_presetn_point_18",
+        "sinks": [
+          "functional_baud_timing__functional__baud_acc:p:presetn",
+          "functional_baud_timing__functional__baud_count:p:presetn"
+        ],
+        "wire_segments": 8,
+        "branch_dots": 1,
+        "width_bits": 1,
+        "anonymous_open_ends": 0
+      }
+    },
+    "preserved_terminals": 37,
+    "unchanged_data_control_edges": 27,
+    "unchanged_pages": [
+      "functional_tt_um_hust_apb_uart",
+      "functional_apb_uart",
+      "functional_apb_uart_core",
+      "functional_spi2apb",
+      "functional_apb_regs",
+      "functional_uart_tx",
+      "functional_uart_rx",
+      "functional_irq_ctrl",
+      "functional_rts_ctrl",
+      "functional_sync_2ff"
+    ],
+    "unchanged_rtl_files": 11,
+    "module_sync": "11/11",
+    "geometry_net_and_text_issues": 0,
+    "drawio": {
+      "engine": "Official hediet.vscode-drawio-1.24.0 webapp in Orca Chromium",
+      "page": "06 baud_timing",
+      "svg_png_export": {
+        "loaded": true,
+        "page": "06 baud_timing",
+        "width": 1642,
+        "height": 1343,
+        "saved": {
+          "ok": true,
+          "slug": "06_baud_timing"
+        }
+      },
+      "editability": {
+        "page": "06 baud_timing",
+        "graphEnabled": true,
+        "restoredModelEqual": true,
+        "labelMovedCssPixels": 12.200000000000045,
+        "graphScale": 0.61
+      },
+      "visual_inspection": "Both page06 regions at readable scale, plus 1:1 Accumulator pins, Baud Counter pins and bottom distribution crops. No label/wire overlap, interrupted wire, missing branch dot or anonymous open end found.",
+      "unchanged_pages": "Other10 previews reused byte-for-byte from the accepted base; no new all-page visual review claimed."
+    },
+    "commands": [
+      {
+        "command": "python verify_clarity06.py",
+        "exit_status": 0,
+        "result": "Baseline has3 disconnected physical components per net; final has1, exactly2 sink terminals,0 anonymous open ends; all37 terminals and27 data/control edges preserved; other10 pages unchanged."
+      },
+      {
+        "command": "orca reload --page 0a51d99c-3a33-4bcb-8630-5118e6237a02 --json; orca eval --page <same> --expression <clarity_export06.js> --json",
+        "exit_status": 0,
+        "result": "Loaded latest canonical from disk; real SVG/PNG export,1642x1343."
+      },
+      {
+        "command": "orca eval --page 0a51d99c-3a33-4bcb-8630-5118e6237a02 --expression <clarity06_edit_probe.js> --json",
+        "exit_status": 0,
+        "result": "Accumulator moved20 model pixels, anchored clock label followed; original model restored exactly. Initial label lookup by runtime custom attributes failed; corrected to stable existing cell ID before successful probe."
+      },
+      {
+        "command": "python sync_clarity06.py",
+        "exit_status": 0,
+        "result": "Only module06 and preview06 updated; montage rebuilt from repository previews."
+      },
+      {
+        "command": "python verify_all_11pages_25regions.py --check-sync --check-exports --check-docs --out=clarity06_generic_verification.json",
+        "exit_status": 0,
+        "result": "11 original page IDs,25 regions,11 matching modules,11 unchanged RTL hashes,0 errors."
+      },
+      {
+        "command": "python codex_audit_extra.py",
+        "exit_status": 0,
+        "result": "0 terminal net mismatches,0 glyph/wire collision candidates,0 different-net collinear overlaps on all11 pages."
+      },
+      {
+        "command": "git diff --check",
+        "exit_status": 0,
+        "result": "Clean."
+      }
+    ],
+    "tools": {
+      "Python": "3.14.7",
+      "Pillow": "12.3.0",
+      "Git": "2.56.0.windows.1",
+      "Orca": "1.4.295"
+    },
+    "scope_limit": "Diagram/source correspondence, actual graph connectivity, geometry, rendered appearance and editability only. No new RTL simulation, formal, synthesis or STA run for this diagram-only change.",
+    "publication_target": "Authorized private origin/main; Git records actual publication revision.",
+    "artifacts_sha256": {
+      "diagrams/functional_dataflow/modules/06_baud_timing.drawio": "a11e0748317587148e4bf52ac768d7ecb6652d36c104a8f68ceac432e3304882",
+      "diagrams/functional_dataflow/previews/06_baud_timing.svg": "577e8815696e876d865f8ca6d256c5d89a20d960b258b7a542bebe8b9a0fee4d",
+      "diagrams/functional_dataflow/previews/06_baud_timing.png": "c653f78abe80e7ed8e77041fd48ef606af36c66e929ec676ca875d17f9c77126",
+      "diagrams/functional_dataflow/PREVIEW_ALL.png": "de213d531aaea20bf02ab9a544e1a72c489f23cf8f1cd6decc7b65aa606e1804"
     }
   }
 }

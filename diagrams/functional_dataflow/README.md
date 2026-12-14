@@ -29,6 +29,7 @@ Toàn bộ định nghĩa tín hiệu điều khiển dẫn xuất, bảng mã t
    - Kiểm tra lỗi E1–E5 (`rtl/apb_regs.v:40-52`): `TXDATA` xét `pwrite && pstrb[0] && !tx_done`; `RXDATA/STAT` xét `pwrite`; `CTRL` xét `pwrite && !soft_reset && start_cmd && !tx_done`; `CFG` xét `pwrite && pstrb[0] && (!tx_done || rx_busy)`; `BAUD` xét `pwrite && (|pstrb[1:0]) && (!tx_done || rx_busy || baud_next[11:0]==12'd0)`; `IER` = 0; địa chỉ khác = 1.
    - Ưu tiên cập nhật: `reset_hold <= soft_reset` (async rst 0). Các thanh ghi còn lại: `!presetn` (async) > `soft_reset` (sync) > `write_ok` (`Config & TX Regs` dùng `pwdata[7:0]` và `baud_next`) / `read_rx` / `rx_complete` (đồng cạnh `read_rx && rx_complete` tiêu thụ byte cũ và nạp byte mới không overrun; `rx_complete && rx_done && !read_rx` chỉ bật `overrun<=1'b1`).
 5. **`06 baud_timing` (`rtl/baud_timing.v`):**
+   - Cập nhật 14-12-2026: `pclk` và `presetn` nối bằng dây liên tục từ ngõ vào tới cả `Accumulator` và `Baud Counter`; chấm đen là nhánh nối, vòng nhảy dây là giao không nối. Giữ nguyên đủ 37 terminal và các đường dữ liệu/điều khiển. [Ảnh hình 6](previews/06_baud_timing.png). Hình 3 và 9 trang còn lại giữ nguyên so với commit `b821b784`.
    - `baud_sum[4:0] = {1'b0, baud_acc} + {1'b0, baud[15:12]}`; `baud_limit[11:0] = baud_sum[4] ? baud[11:0] : (baud[11:0]-12'd1)`; `tick = (baud_count == baud_limit)` (enable tổ hợp). Ưu tiên: `!presetn` > `(soft_reset || write_baud)` > `tick` (`count<=0, acc<=baud_sum[3:0]`) > `count<=count+1`.
 6. **`11 sync_2ff` (`rtl/sync_2ff.v`):**
    - 2 FF (`meta`, `dout`) dùng chung `pclk`, async active-low **SET=1** (`!presetn -> 1'b1`), trễ 2 chu kỳ `pclk`.
@@ -54,7 +55,7 @@ Toàn bộ định nghĩa tín hiệu điều khiển dẫn xuất, bảng mã t
 
 ## Điều khiển dẫn xuất và quy ước ngoài hình
 
-Các biểu thức dùng giá trị RTL trước cạnh `pclk`. Reset/preset bất đồng bộ có ưu tiên cao nhất; `soft_reset` đồng bộ ghi đè cập nhật thông thường. Tam giác chỉ `pclk`, vòng tròn chỉ reset/preset tích cực thấp; `SR` là reset đồng bộ về giá trị mặc định, `SET` đồng bộ về1. `BAUD` của `Config & TX Regs` trở về `0x900d`. Khối tổ hợp không thêm thanh ghi hoặc chu kỳ. Các stub clock/reset mang cùng tên net và scope của vùng, liên kết với rail phía dưới. Chỉ các bus trình bày ghi rõ trong bảng dưới được gộp trường.
+Các biểu thức dùng giá trị RTL trước cạnh `pclk`. Reset/preset bất đồng bộ có ưu tiên cao nhất; `soft_reset` đồng bộ ghi đè cập nhật thông thường. Tam giác chỉ `pclk`, vòng tròn chỉ reset/preset tích cực thấp; `SR` là reset đồng bộ về giá trị mặc định, `SET` đồng bộ về1. `BAUD` của `Config & TX Regs` trở về `0x900d`. Khối tổ hợp không thêm thanh ghi hoặc chu kỳ. Hình 6 dùng dây clock/reset nối trực tiếp từ rail phía dưới tới từng chân. Các trang khác giữ quy ước stub clock/reset cùng tên net và scope liên kết với rail phía dưới. Chỉ các bus trình bày ghi rõ trong bảng dưới được gộp trường.
 
 ### `04_spi2apb`
 
