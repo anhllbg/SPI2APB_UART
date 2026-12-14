@@ -7,7 +7,7 @@
   "worker_dispatches_in_this_task": 13,
   "required_orca_workers": 2,
   "target_drawio": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "target_sha256": "a807bfd6cf745bd12dab93e203e0c8ca9a541ff587a7fb1cb70b8310c02d99bb",
+  "target_sha256": "a5f2197089f1f5ea1d5299ed5dd5581c663a4eb6ed29a861b1114c54b80db651",
   "target_pages": [
     {
       "id": "functional_tt_um_hust_apb_uart",
@@ -561,5 +561,14 @@
     "geometry_net_and_text_issues": 0,
     "publication_target": "Authorized private origin/main; Git records actual publication revision.",
     "checks": "verify_clarity06.py, verify_all_11pages_25regions.py and codex_audit_extra.py all passed; real Draw.io exports and reversible edit probe passed; both06 regions and3 readable pin/distribution crops inspected."
+  },
+  "reset_pin_label_clarification": {
+    "date": "2026-12-14",
+    "status": "DONE",
+    "owner": "Codex under existing takeover authorization",
+    "base_revision": "47e4c2d2dc4d838af95f568ecc1f400c94bc303c",
+    "input_sha256": "a807bfd6cf745bd12dab93e203e0c8ca9a541ff587a7fb1cb70b8310c02d99bb",
+    "output_sha256": "a5f2197089f1f5ea1d5299ed5dd5581c663a4eb6ed29a861b1114c54b80db651",
+    "changes": "Only2 R->presetn pin labels and their text-box widths; all wires, terminals, symbols, page IDs, other10 pages and RTL unchanged."
   }
 }

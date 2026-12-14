@@ -2,9 +2,9 @@
   "status": "DONE",
   "phase": "All11 presentation pages remain complete; latest change only clarifies physical clock/reset wiring on page06 baud_timing, preserving page03 and other9 pages.",
   "canonical_drawio": "diagrams/functional_dataflow/APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "canonical_sha256": "a807bfd6cf745bd12dab93e203e0c8ca9a541ff587a7fb1cb70b8310c02d99bb",
+  "canonical_sha256": "a5f2197089f1f5ea1d5299ed5dd5581c663a4eb6ed29a861b1114c54b80db651",
   "previous_handoff_a6_sha256": "695ed1ca581f2bb21a7ebe7a7c144a9a473d509235628eeca1df380132685dfe",
-  "preview_all_sha256": "de213d531aaea20bf02ab9a544e1a72c489f23cf8f1cd6decc7b65aa606e1804",
+  "preview_all_sha256": "a500652c494e361e88896fbaac21fc30d1c1689f76642fed7b3569b2ecd303c4",
   "git_base_revision": "8013d9ae6900fc6b08d77aa7feefee34826606ba",
   "agents_used": {
     "agent_a": {
@@ -548,9 +548,9 @@
     "diagrams/functional_dataflow/previews/05_apb_regs.svg": "0843c048b8b7e6e3f5094f7cf644de743d08e60628471f0ab8aac3c495181783",
     "diagrams/functional_dataflow/previews/05_apb_regs.png": "c98d1c103c4c07d8d31f9ae93787d457f7d8496e6229379dacc98ede613179aa",
     "diagrams/functional_dataflow/modules/05_apb_regs.drawio": "b6a39f95a8858ef7327bce10fe396cc759de63bae4c7d3a09c8537f3f0c90a00",
-    "diagrams/functional_dataflow/previews/06_baud_timing.svg": "577e8815696e876d865f8ca6d256c5d89a20d960b258b7a542bebe8b9a0fee4d",
-    "diagrams/functional_dataflow/previews/06_baud_timing.png": "c653f78abe80e7ed8e77041fd48ef606af36c66e929ec676ca875d17f9c77126",
-    "diagrams/functional_dataflow/modules/06_baud_timing.drawio": "a11e0748317587148e4bf52ac768d7ecb6652d36c104a8f68ceac432e3304882",
+    "diagrams/functional_dataflow/previews/06_baud_timing.svg": "2abb08969d59e1436928ee6d738cf98b58053ee5e237cbfc8b903465b08dba24",
+    "diagrams/functional_dataflow/previews/06_baud_timing.png": "2ec2a2c9618f06795b7e715852f91ab63f4e8e92ae71cba00f0b2c00c6f4c0de",
+    "diagrams/functional_dataflow/modules/06_baud_timing.drawio": "784e615c0ca1e9c4e76951c5c11ed1c0beb54b61867341eeb1d0acbea9278b2f",
     "diagrams/functional_dataflow/previews/07_uart_tx.svg": "3380828dd0654b5a1d611ef54fc41f38e947042eaab139d229967314fde8aa93",
     "diagrams/functional_dataflow/previews/07_uart_tx.png": "65a28dfd796f0b0f395c15024e2b5f43b1c5aad3babe09870b9fdb636b194c33",
     "diagrams/functional_dataflow/modules/07_uart_tx.drawio": "8f7ad0f4b0f47a4aed4ae5629f27bd992edac25cc930ce1f7f8ea96af5f2ee6a",
@@ -809,5 +809,43 @@
       "diagrams/functional_dataflow/previews/06_baud_timing.png": "c653f78abe80e7ed8e77041fd48ef606af36c66e929ec676ca875d17f9c77126",
       "diagrams/functional_dataflow/PREVIEW_ALL.png": "de213d531aaea20bf02ab9a544e1a72c489f23cf8f1cd6decc7b65aa606e1804"
     }
+  },
+  "reset_pin_label_clarification": {
+    "date": "2026-12-14",
+    "status": "DONE",
+    "owner": "Codex under existing takeover authorization",
+    "base_revision": "47e4c2d2dc4d838af95f568ecc1f400c94bc303c",
+    "input_sha256": "a807bfd6cf745bd12dab93e203e0c8ca9a541ff587a7fb1cb70b8310c02d99bb",
+    "output_sha256": "a5f2197089f1f5ea1d5299ed5dd5581c663a4eb6ed29a861b1114c54b80db651",
+    "changed_labels": [
+      "functional_baud_timing__functional__baud_acc:p:presetn_lbl",
+      "functional_baud_timing__functional__baud_count:p:presetn_lbl"
+    ],
+    "changes": "Only2 R->presetn pin labels and their text-box widths; all wires, terminals, symbols, page IDs, other10 pages and RTL unchanged.",
+    "visual_check": "Real Draw.io hediet.vscode-drawio-1.24.0 SVG/PNG export; both reset labels inspected at1:1. presetn text clears adjacent wire, pclk and CLR labels; active-low bubbles retained.",
+    "checks": [
+      {
+        "command": "python rename_reset06.py",
+        "exit_status": 0,
+        "result": "Exactly2 pin labels R->presetn and width48->68. Reverting those text edits reproduces the entire pre-edit XML; all wires, symbols, other10 pages and RTL unchanged."
+      },
+      {
+        "command": "orca eval --page dfcb09f3-1f3b-4946-9d66-4d087eedc045 --expression <clarity_export06.js> --json",
+        "exit_status": 0,
+        "result": "Latest canonical loaded; page06 real SVG/PNG exported."
+      },
+      {
+        "command": "python sync_clarity06.py",
+        "exit_status": 0,
+        "result": "Module06, preview06 and montage synchronized; other10 artifacts untouched."
+      },
+      {
+        "command": "python codex_audit_extra.py",
+        "exit_status": 0,
+        "result": "0 terminal-net mismatches,0 text/wire collisions,0 different-net stacked wires."
+      }
+    ],
+    "tools": "Python3.14.7 / Pillow12.3.0 / Orca1.4.295 / Draw.io1.24.0",
+    "scope": "Label/geometry/render inspection only; no new RTL simulation, formal, synthesis or STA."
   }
 }

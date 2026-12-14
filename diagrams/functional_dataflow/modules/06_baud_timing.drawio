@@ -293,8 +293,8 @@
             <mxPoint x="-2" y="8" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_baud_timing__functional__baud_acc:p:presetn_lbl" value="R" style="text=1;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;" parent="functional_baud_timing__functional__baud_acc" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="115.0" y="124.0" width="48" height="20" />
+        <mxCell id="functional_baud_timing__functional__baud_acc:p:presetn_lbl" value="presetn" style="text=1;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;" parent="functional_baud_timing__functional__baud_acc" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="115.0" y="124.0" width="68" height="20" />
         </mxCell>
         <mxCell id="functional_baud_timing__functional__baud_acc:p:CLR" value="" style="shape=ellipse;perimeter=none;fillColor=#111111;strokeColor=#111111;resizable=0;" parent="functional_baud_timing__functional__baud_acc" vertex="1" pageScope="functional_baud_timing" regionScope="functional" rtlNet="soft_reset||write_baud" bitWidth="1" role="terminal">
           <mxGeometry as="geometry" x="0.84" y="1.0" width="4" height="4" relative="1">
@@ -405,8 +405,8 @@
             <mxPoint x="-2" y="8" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_baud_timing__functional__baud_count:p:presetn_lbl" value="R" style="text=1;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;" parent="functional_baud_timing__functional__baud_count" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
-          <mxGeometry as="geometry" x="168.39999999999998" y="124.0" width="48" height="20" />
+        <mxCell id="functional_baud_timing__functional__baud_count:p:presetn_lbl" value="presetn" style="text=1;html=0;strokeColor=none;fillColor=#FFFFFF;fontFamily=Arial;fontColor=#111111;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;" parent="functional_baud_timing__functional__baud_count" vertex="1" pageScope="functional_baud_timing" regionScope="functional" role="port_label">
+          <mxGeometry as="geometry" x="168.39999999999998" y="124.0" width="68" height="20" />
         </mxCell>
         <mxCell id="functional_baud_timing__functional_w_baud_acc_12" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_baud_timing__functional__baud_acc:p:Q" target="functional_baud_timing__functional__adder:p:a" pageScope="functional_baud_timing" regionScope="functional" rtlNet="baud_acc" bitWidth="4" netRole="direct">
           <mxGeometry as="geometry" relative="1" />
