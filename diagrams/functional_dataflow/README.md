@@ -10,7 +10,7 @@ Bản14-12-2026 bổ sung **24 waveform đo từ mô phỏng RTL cho11 module**,
 - **Bố cục: 36 vùng trên11 trang —25 vùng kiến trúc/trạng thái và11 vùng Waveforms:**
   - **8 module không có FSM (`01`, `02`, `03`, `05`, `06`, `09`, `10`, `11`):** có **2 vùng kiến trúc gọn** — `1. System Context` (khung nét đứt `#2563EB`) và `2. Architecture` (khung nét đứt `#0D9488`). Có thêm vùng Waveforms riêng; không bịa FSM hoặc bảng trạng thái.
   - **3 module có FSM mã hóa thực (`04 spi2apb`, `07 uart_tx`, `08 uart_rx`):** có **3 vùng kiến trúc/trạng thái** — `1. System Context`, `2. Architecture` (tách rõ khung nét đứt `DATAPATH` và `CONTROL FSM` với tín hiệu điều khiển/trạng thái trực giao), và `3. State Diagram` (khung nét đứt `#D97706`, oval chỉ ghi tên trạng thái).
-- **Bảng màu & kiểu chữ:** khối nền trắng `#FFFFFF`, nét/dây/chữ đen `#111111`; khung phân vùng nét đứt có màu;14 state thật có nền pastel và waveform có màu sự kiện thống nhất; font Arial nhất quán (`>=14px`), dây trực giao gắn terminal thật, vạch chéo kèm độ rộng bit, ký hiệu tam giác clock và vòng đảo reset/preset (`R` / `S`) chuẩn phần cứng.
+- **Bảng màu & kiểu chữ:** khối nền trắng `#FFFFFF`, nét/dây/chữ đen `#111111`; khung phân vùng nét đứt có màu;14 state thật có nền pastel và waveform có màu sự kiện thống nhất; các mũi tên tự lặp trên state dùng cung cong; font Arial nhất quán (`>=14px`), dây trực giao gắn terminal thật, vạch chéo kèm độ rộng bit, ký hiệu tam giác clock và vòng đảo reset/preset (`R` / `S`) chuẩn phần cứng.
 
 ## Đặc tả RTL tóm tắt ngoài hình (đủ 11 module)
 
@@ -137,4 +137,4 @@ Trong State Diagram, `pha`, `idx`, `par`, `2stop`, `last` rút gọn lần lư�
 
 ## Kiểm tra bản WaveDrom14-12-2026
 
-**DONE:**11 trang /36 vùng,24 waveform đo từ Icarus và14 state có màu; SVG/PNG và module copies đã đồng bộ. Hash file chính: `4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a`. Các phương trình baud/RX/MISO/IRQ, ưu tiên FSM SPI và khoảng TX16 tick đã được kiểm tra từ VCD. Rà soát I/O độc lập xác nhận đủ160 đầu tín hiệu, đúng nguồn/đích/rộng và không còn lỗi hành lang clock/reset đã phát hiện.11 file RTL không thay đổi; giới hạn specs và phạm vi mô phỏng có chủ đích vẫn giữ nguyên.
+**DONE:**11 trang /36 vùng,24 waveform đo từ Icarus và14 state có màu; SVG/PNG và module copies đã đồng bộ. Hash file chính: `aaa6fe449932c4e97bd1e3c55ba3e932026d59571db7c8113d9ff2a3aa1beb8f`. Các phương trình baud/RX/MISO/IRQ, ưu tiên FSM SPI và khoảng TX16 tick đã được kiểm tra từ VCD. Rà soát I/O độc lập xác nhận đủ160 đầu tín hiệu, đúng nguồn/đích/rộng và không còn lỗi hành lang clock/reset đã phát hiện.11 file RTL không thay đổi; giới hạn specs và phạm vi mô phỏng có chủ đích vẫn giữ nguyên.

@@ -7,7 +7,7 @@
   "worker_dispatches_in_this_task": 13,
   "required_orca_workers": 2,
   "target_drawio": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "target_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
+  "target_sha256": "aaa6fe449932c4e97bd1e3c55ba3e932026d59571db7c8113d9ff2a3aa1beb8f",
   "target_pages": [
     {
       "id": "functional_tt_um_hust_apb_uart",
@@ -720,5 +720,19 @@
         "tool": "Python3.14.7; observed official Draw.io1.24.0 exports"
       }
     }
+  },
+  "fsm_self_loop_style": {
+    "date": "2026-12-14",
+    "status": "DONE",
+    "base_revision": "0928751bd64ee8ebffabd31dfe85c937e1ee9f3d",
+    "input_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
+    "output_sha256": "aaa6fe449932c4e97bd1e3c55ba3e932026d59571db7c8113d9ff2a3aa1beb8f",
+    "self_loop_count": 12,
+    "by_page": {
+      "spi2apb": 3,
+      "uart_tx": 5,
+      "uart_rx": 4
+    },
+    "scope": "Only12 self-loop connector styles changed to native editable curved mxGraph paths; all geometry, terminal IDs, conditions/actions, state colors, non-self transitions, waveforms and RTL identical."
   }
 }

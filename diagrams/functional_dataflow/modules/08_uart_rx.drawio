@@ -2474,7 +2474,7 @@
             <mxPoint x="-1" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_uart_rx__fsmd_tr_308" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_uart_rx__fsmd__st_idle:sp:sl_1" target="functional_uart_rx__fsmd__st_idle:sp:sl_2" pageScope="functional_uart_rx" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
+        <mxCell id="functional_uart_rx__fsmd_tr_308" value="" style="edgeStyle=none;rounded=0;orthogonal=0;strokeColor=#111111;strokeWidth=1.8;jumpStyle=none;jumpSize=10;endArrow=classic;endFill=1;curved=1;" parent="1" edge="1" source="functional_uart_rx__fsmd__st_idle:sp:sl_1" target="functional_uart_rx__fsmd__st_idle:sp:sl_2" pageScope="functional_uart_rx" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="580.2" y="1871.6" />
@@ -2495,7 +2495,7 @@
             <mxPoint x="-1" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_uart_rx__fsmd_tr_309" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_uart_rx__fsmd__st_start:sp:sl_1" target="functional_uart_rx__fsmd__st_start:sp:sl_2" pageScope="functional_uart_rx" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
+        <mxCell id="functional_uart_rx__fsmd_tr_309" value="" style="edgeStyle=none;rounded=0;orthogonal=0;strokeColor=#111111;strokeWidth=1.8;jumpStyle=none;jumpSize=10;endArrow=classic;endFill=1;curved=1;" parent="1" edge="1" source="functional_uart_rx__fsmd__st_start:sp:sl_1" target="functional_uart_rx__fsmd__st_start:sp:sl_2" pageScope="functional_uart_rx" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="1040.2" y="1871.6" />
@@ -2564,7 +2564,7 @@
             <mxPoint x="-1" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_uart_rx__fsmd_tr_313" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_uart_rx__fsmd__st_data:sp:sl_1" target="functional_uart_rx__fsmd__st_data:sp:sl_2" pageScope="functional_uart_rx" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
+        <mxCell id="functional_uart_rx__fsmd_tr_313" value="" style="edgeStyle=none;rounded=0;orthogonal=0;strokeColor=#111111;strokeWidth=1.8;jumpStyle=none;jumpSize=10;endArrow=classic;endFill=1;curved=1;" parent="1" edge="1" source="functional_uart_rx__fsmd__st_data:sp:sl_1" target="functional_uart_rx__fsmd__st_data:sp:sl_2" pageScope="functional_uart_rx" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="1540.2" y="1871.6" />
@@ -2637,7 +2637,7 @@
             <mxPoint x="-1" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_uart_rx__fsmd_tr_317" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_uart_rx__fsmd__st_stop:sp:sl_1" target="functional_uart_rx__fsmd__st_stop:sp:sl_2" pageScope="functional_uart_rx" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
+        <mxCell id="functional_uart_rx__fsmd_tr_317" value="" style="edgeStyle=none;rounded=0;orthogonal=0;strokeColor=#111111;strokeWidth=1.8;jumpStyle=none;jumpSize=10;endArrow=classic;endFill=1;curved=1;" parent="1" edge="1" source="functional_uart_rx__fsmd__st_stop:sp:sl_1" target="functional_uart_rx__fsmd__st_stop:sp:sl_2" pageScope="functional_uart_rx" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="1540.2" y="2320.4" />

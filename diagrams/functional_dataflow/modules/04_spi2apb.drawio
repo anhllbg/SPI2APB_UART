@@ -2220,7 +2220,7 @@
             <mxPoint x="-1" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_spi2apb__fsmd_tr_246" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_spi2apb__fsmd__st_apb_idle:sp:sl_1" target="functional_spi2apb__fsmd__st_apb_idle:sp:sl_2" pageScope="functional_spi2apb" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
+        <mxCell id="functional_spi2apb__fsmd_tr_246" value="" style="edgeStyle=none;rounded=0;orthogonal=0;strokeColor=#111111;strokeWidth=1.8;jumpStyle=none;jumpSize=10;endArrow=classic;endFill=1;curved=1;" parent="1" edge="1" source="functional_spi2apb__fsmd__st_apb_idle:sp:sl_1" target="functional_spi2apb__fsmd__st_apb_idle:sp:sl_2" pageScope="functional_spi2apb" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="673.5" y="1899.8" />
@@ -2257,7 +2257,7 @@
             <mxPoint x="-1" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_spi2apb__fsmd_tr_248" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_spi2apb__fsmd__st_apb_setup:sp:sl_1" target="functional_spi2apb__fsmd__st_apb_setup:sp:sl_2" pageScope="functional_spi2apb" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
+        <mxCell id="functional_spi2apb__fsmd_tr_248" value="" style="edgeStyle=none;rounded=0;orthogonal=0;strokeColor=#111111;strokeWidth=1.8;jumpStyle=none;jumpSize=10;endArrow=classic;endFill=1;curved=1;" parent="1" edge="1" source="functional_spi2apb__fsmd__st_apb_setup:sp:sl_1" target="functional_spi2apb__fsmd__st_apb_setup:sp:sl_2" pageScope="functional_spi2apb" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="1393.5" y="1899.8" />
@@ -2294,7 +2294,7 @@
             <mxPoint x="-1" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="functional_spi2apb__fsmd_tr_250" value="" style="edgeStyle=none;rounded=0;orthogonal=1;strokeColor=#111111;strokeWidth=1.8;jumpStyle=arc;jumpSize=10;endArrow=classic;endFill=1;" parent="1" edge="1" source="functional_spi2apb__fsmd__st_apb_access:sp:sl_1" target="functional_spi2apb__fsmd__st_apb_access:sp:sl_2" pageScope="functional_spi2apb" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
+        <mxCell id="functional_spi2apb__fsmd_tr_250" value="" style="edgeStyle=none;rounded=0;orthogonal=0;strokeColor=#111111;strokeWidth=1.8;jumpStyle=none;jumpSize=10;endArrow=classic;endFill=1;curved=1;" parent="1" edge="1" source="functional_spi2apb__fsmd__st_apb_access:sp:sl_1" target="functional_spi2apb__fsmd__st_apb_access:sp:sl_2" pageScope="functional_spi2apb" regionScope="fsmd" role="fsm_edge" netRole="fsm_trans">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="2118.4" y="1899.8" />

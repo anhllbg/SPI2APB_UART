@@ -2,9 +2,9 @@
   "status": "DONE",
   "phase": "11 original pages with25 architecture/state regions plus11 WaveDrom timing regions;24 measured waveform windows and14 pastel FSM states. Existing aligned I/O and11 route refinements preserved.",
   "canonical_drawio": "diagrams/functional_dataflow/APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "canonical_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
+  "canonical_sha256": "aaa6fe449932c4e97bd1e3c55ba3e932026d59571db7c8113d9ff2a3aa1beb8f",
   "previous_handoff_a6_sha256": "695ed1ca581f2bb21a7ebe7a7c144a9a473d509235628eeca1df380132685dfe",
-  "preview_all_sha256": "6e32f1263b5495054d51b73c1102152536b9a4ab5443fc61e3d7ee410b5ec911",
+  "preview_all_sha256": "ec3550e2dd7f8d5ceb280b3edc9ddd52292a7ce856faba2012acf931c67e5179",
   "git_base_revision": "8013d9ae6900fc6b08d77aa7feefee34826606ba",
   "agents_used": {
     "agent_a": {
@@ -615,21 +615,21 @@
     "diagrams/functional_dataflow/previews/03_apb_uart_core.svg": "a1129fd3b282788e9b7dfac1f6935d223642b233d36adef72db04a2771eb8cb6",
     "diagrams/functional_dataflow/previews/03_apb_uart_core.png": "497a1dc019543f80c9aaaa0e01dc9528d90b98002c77ff042080b51d1b85e956",
     "diagrams/functional_dataflow/modules/03_apb_uart_core.drawio": "788714cbd0e3f364103fe3ea43ef00a3d43a62c86d79452999fb1767e2eb9c87",
-    "diagrams/functional_dataflow/previews/04_spi2apb.svg": "eae49e0fcedfaef9f226e3174171ccf1acc01daa687321fb4af2d2098aaf25ed",
-    "diagrams/functional_dataflow/previews/04_spi2apb.png": "fed0cf90eb3bf63b6249858a9811c9df07fbef68c15e1b6119219acb915e2e72",
-    "diagrams/functional_dataflow/modules/04_spi2apb.drawio": "cedcff4af0d5cfb8f942aa1fc03065c8a4110ba31ea04108b254c4f08dcb788e",
+    "diagrams/functional_dataflow/previews/04_spi2apb.svg": "d3fe9889b804d0a7015855c4c3d2fe97139a573401cdb4ee60cc90f6ee9a569a",
+    "diagrams/functional_dataflow/previews/04_spi2apb.png": "01aa86161b6dcd5b0dd681e4708d5177f10b9707cf667905ea48fad99d553ca7",
+    "diagrams/functional_dataflow/modules/04_spi2apb.drawio": "95174c638e764b0abe6b83d225f693f545b70f2af5ef8e395ce9fd2852d53ab1",
     "diagrams/functional_dataflow/previews/05_apb_regs.svg": "2956c3f5615c4c64242c76f4e09cc71f71067dd156c8b91e228577be335a4485",
     "diagrams/functional_dataflow/previews/05_apb_regs.png": "28718b3d62b17e991bdb09088f19459ea6f1ed6d04a66a36c2c35fc5032250b4",
     "diagrams/functional_dataflow/modules/05_apb_regs.drawio": "2c6ad3bd9b0fa8ad8303d26b373eb6461de4fd56713cdd50dd12f640b5720cc6",
     "diagrams/functional_dataflow/previews/06_baud_timing.svg": "e64d5b4a0052e466de9467aa4c3564dd9fece7007494efd84f40d1ea3650400e",
     "diagrams/functional_dataflow/previews/06_baud_timing.png": "86b5fe8a5552bee93aa07d780614a62396ddcea0e5581830a2fd6ef5ab53f761",
     "diagrams/functional_dataflow/modules/06_baud_timing.drawio": "ef2628df183fcc97be99dab46db45f77fd79b351c5789ca3eacbeb3974f8a7fc",
-    "diagrams/functional_dataflow/previews/07_uart_tx.svg": "d2bc8ad805bc467c9bf5a915009b045f82899a07ea3f89d7a7058fc9ed15b17f",
-    "diagrams/functional_dataflow/previews/07_uart_tx.png": "ec3b5cef1e1ad31a9edfd4883264c70cb142dc2e44151359fac86162e0f9b78b",
-    "diagrams/functional_dataflow/modules/07_uart_tx.drawio": "e3d78b57640aa33de7037146508d8460ebe51373909441254ad12eef5e9d4f4c",
-    "diagrams/functional_dataflow/previews/08_uart_rx.svg": "c4bcf8a7cb7d2d3f86cff5d4e255b081a2276a54a491efb3781557a873412c0c",
-    "diagrams/functional_dataflow/previews/08_uart_rx.png": "3f21c85fe3de5f62c61a1616c8eec97f6adfc4f7d32682b8e0b69ab64e7b20bc",
-    "diagrams/functional_dataflow/modules/08_uart_rx.drawio": "8c3de87a8513136d8a47541913a850ace2b6a5dcb1f62af0b990174bf3f7d3bc",
+    "diagrams/functional_dataflow/previews/07_uart_tx.svg": "c2c894dd36f869e3d01ba5dc6735a4860ca59277cb7c1469a2df987ce2679d06",
+    "diagrams/functional_dataflow/previews/07_uart_tx.png": "9455199cd62b9f350db769e2cc99fdff7eac05519b213fb58f8361431ce6aadc",
+    "diagrams/functional_dataflow/modules/07_uart_tx.drawio": "ad6363b37496751e1ad729d82d0e700039a4ce9a8dd868eb1a8ce5dc0e6148f9",
+    "diagrams/functional_dataflow/previews/08_uart_rx.svg": "460a911ba433b889f1b8359be22842c8e0c6f40fdd4bf2ae5e1314341cd48e39",
+    "diagrams/functional_dataflow/previews/08_uart_rx.png": "f452b670699c53959a1f4c90d07b694938d30d10be5bb0fba09a36be9143bbbc",
+    "diagrams/functional_dataflow/modules/08_uart_rx.drawio": "0173abc0ec7658fd22797d74297062c4d87c20d1a1aa1ffced36b80195f54438",
     "diagrams/functional_dataflow/previews/09_irq_ctrl.svg": "77983cf8a2eed3c085150b2eb0a1360c998570364eac808c385c908960a6d58a",
     "diagrams/functional_dataflow/previews/09_irq_ctrl.png": "7033d46feb64449171e668d44838640604644cb1b1c282426a8ac0f68be44cbc",
     "diagrams/functional_dataflow/modules/09_irq_ctrl.drawio": "f81d07461d18532611c3b9dfeddbfbbaa0bbd0ff57f720738a2c8a042792b73a",
@@ -1346,5 +1346,39 @@
     "diagrams/functional_dataflow/waveforms/sources/10_rts_ctrl__ready.json": "c364060592ad98a95ab4458c829602359619eb36d7a700e7ed6e5129f0af3d9c",
     "diagrams/functional_dataflow/waveforms/sources/10_rts_ctrl__reset.json": "5c15c449ab08b61118043fe76a2799fdb8e646b5663af631e0308bc8899b59b2",
     "diagrams/functional_dataflow/waveforms/sources/11_sync_2ff__capture.json": "0c1a5d1572cf81ae41641ac031307ecdc782c4e924373b0c7bcbf6e7ff5c0875"
+  },
+  "fsm_self_loop_style": {
+    "date": "2026-12-14",
+    "status": "DONE",
+    "base_revision": "0928751bd64ee8ebffabd31dfe85c937e1ee9f3d",
+    "input_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
+    "output_sha256": "aaa6fe449932c4e97bd1e3c55ba3e932026d59571db7c8113d9ff2a3aa1beb8f",
+    "self_loop_count": 12,
+    "by_page": {
+      "spi2apb": 3,
+      "uart_tx": 5,
+      "uart_rx": 4
+    },
+    "scope": "Only12 self-loop connector styles changed to native editable curved mxGraph paths; all geometry, terminal IDs, conditions/actions, state colors, non-self transitions, waveforms and RTL identical.",
+    "commands": [
+      {
+        "command": "python curve_fsm_selfloops.py (Orca scratch)",
+        "exit_status": 0,
+        "result": "Inverse-style comparison reconstructs the entire pre-edit mxfile exactly; no other cell changes."
+      },
+      {
+        "command": "orca eval --page a3cd7cd3-99f1-46af-9461-11372f4e7ec2 --expression <export_curved_fsm.js> --json",
+        "exit_status": 0,
+        "result": "Switched to each04/07/08 tab explicitly; genuine Draw.io SVG/PNG exports succeeded. First scratch export attempt omitted tab switching, was detected by dimensions, discarded and rerun before workspace synchronization."
+      },
+      {
+        "command": "python sync_curved_selfloops.py (Orca scratch)",
+        "exit_status": 0,
+        "result": "3 module copies and preview pairs synchronized; montage rebuilt."
+      }
+    ],
+    "visual_review": "All3 real Draw.io FSM regions inspected at readable scale:12 rounded self-loops, endpoint arrows attached, conditions clear of strokes; no clipping or label collisions found.",
+    "verification_scope": "Appearance/source-preservation checks only; no new RTL simulation, formal, synthesis or STA. Prior simulation results remain tied to their unchanged RTL snapshot.",
+    "tools": "Python3.14.7 / Orca1.4.295 / Draw.io hediet.vscode-drawio-1.24.0"
   }
 }
