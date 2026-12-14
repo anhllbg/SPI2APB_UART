@@ -1,10 +1,10 @@
 {
   "status": "DONE",
-  "phase": "All11 presentation pages remain complete; latest change only clarifies physical clock/reset wiring on page06 baud_timing, preserving page03 and other9 pages.",
+  "phase": "11 original pages with25 architecture/state regions plus11 WaveDrom timing regions;24 measured waveform windows and14 pastel FSM states. Existing aligned I/O and11 route refinements preserved.",
   "canonical_drawio": "diagrams/functional_dataflow/APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "canonical_sha256": "a5f2197089f1f5ea1d5299ed5dd5581c663a4eb6ed29a861b1114c54b80db651",
+  "canonical_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
   "previous_handoff_a6_sha256": "695ed1ca581f2bb21a7ebe7a7c144a9a473d509235628eeca1df380132685dfe",
-  "preview_all_sha256": "a500652c494e361e88896fbaac21fc30d1c1689f76642fed7b3569b2ecd303c4",
+  "preview_all_sha256": "6e32f1263b5495054d51b73c1102152536b9a4ab5443fc61e3d7ee410b5ec911",
   "git_base_revision": "8013d9ae6900fc6b08d77aa7feefee34826606ba",
   "agents_used": {
     "agent_a": {
@@ -72,62 +72,61 @@
     ],
     "observation_logged": "05_apb_regs R2 routes 10 internal-to-module-output signals (write_cfg, write_baud, tx_data, cfg, baud, ier, rx_done, parity_err, frame_err, overrun) cleanly to internal sinks while their external peer connections are shown in R1 System Context."
   },
-  "style": "Style-Gate Addendum presentation form: 100% English short names/hardware symbols inside figures; white blocks/shapes, black stroke/text/wires (#111111), Arial >=14px; colored dashed frames only for regions (1. System Context #2563EB, 2. Architecture #0D9488, 3. State Diagram #D97706) and DATAPATH/CONTROL FSM subzones. 8 non-FSM pages use 2 regions (no forced 3rd table region); 3 true-FSM pages (spi2apb, uart_tx, uart_rx) use 3 regions with state-name-only ovals (3, 6, 5 states = 14 total).",
+  "style": "White architecture blocks and black Arial text/wires; colored dashed frames; real FSM states use semantic pastel fills matching WaveDrom event/state bus colors. Waveforms rendered at native size.",
   "real_drawio_acceptance": {
-    "engine": "Official Draw.io from hediet.vscode-drawio-1.24.0 in Orca Chromium",
+    "engine": "Official Draw.io hediet.vscode-drawio-1.24.0 in Orca Chromium",
     "canonical_loaded_cleanly": true,
     "all_11_tabs_switched_and_exported": true,
-    "visual_regions_inspected": 25,
     "final_editability_probe": {
       "captured": true,
       "restoredModelEqual": true,
-      "labelMovedCssPixels": 19.200000000000045,
-      "graphScale": 0.96,
+      "labelMovedCssPixels": 0,
+      "graphScale": 0.36,
       "editability": [
         {
           "name": "01 tt_um_hust_apb_uart",
           "enabled": true,
-          "cells": 324
+          "cells": 323
         },
         {
           "name": "02 apb_uart",
           "enabled": true,
-          "cells": 262
+          "cells": 254
         },
         {
           "name": "03 apb_uart_core",
           "enabled": true,
-          "cells": 637
+          "cells": 641
         },
         {
           "name": "04 spi2apb",
           "enabled": true,
-          "cells": 640
+          "cells": 635
         },
         {
           "name": "05 apb_regs",
           "enabled": true,
-          "cells": 711
+          "cells": 703
         },
         {
           "name": "06 baud_timing",
           "enabled": true,
-          "cells": 228
+          "cells": 225
         },
         {
           "name": "07 uart_tx",
           "enabled": true,
-          "cells": 556
+          "cells": 554
         },
         {
           "name": "08 uart_rx",
           "enabled": true,
-          "cells": 729
+          "cells": 724
         },
         {
           "name": "09 irq_ctrl",
           "enabled": true,
-          "cells": 215
+          "cells": 210
         },
         {
           "name": "10 rts_ctrl",
@@ -137,29 +136,26 @@
         {
           "name": "11 sync_2ff",
           "enabled": true,
-          "cells": 96
+          "cells": 95
         }
       ]
     },
-    "historical_snapshot_sha256": "abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37",
-    "latest_page06_editability": {
-      "page": "06 baud_timing",
-      "graphEnabled": true,
-      "restoredModelEqual": true,
-      "labelMovedCssPixels": 12.200000000000045,
-      "graphScale": 0.61
-    }
+    "current_colored_fsm_regions_inspected": 3,
+    "current_timing_regions_inspected": 11,
+    "all_25_architecture_state_regions_visual_review": "Independent I/O review plus current executor3 colored FSM reviews;5 revised power corridors rechecked; waveform source/36-region bounds checked separately."
   },
-  "verification_scope_note": "Diagram verification covers XML validity, 11 original page IDs, 25 useful regions (8x2 + 3x3), 11 unchanged RTL hashes, 100% RTL port coverage, presentation style/font/palette rules, orthogonal routing/collision geometry, real Draw.io load/editability/SVG/PNG exports, and readable visual crop inspection. This is NOT functional RTL simulation, formal verification, synthesis, or STA.",
+  "verification_scope_note": "Directed functional RTL simulation and diagram/timing/source/layout checks. No formal, synthesis, STA, gate-level or analog metastability run; full Spec1.2 unavailable. Existing known Spec/RTL gaps retained.",
   "page_ids_match": true,
   "automated_overall": "PASS",
   "totals": {
     "pages": 11,
-    "regions": 25,
+    "regions": 36,
     "coded_fsm_pages": 3,
     "non_fsm_pages": 8,
     "total_state_ovals": 14,
-    "unresolved_issues": 0
+    "unresolved_issues": 0,
+    "waveforms": 24,
+    "timing_regions": 11
   },
   "pages": [
     {
@@ -167,22 +163,29 @@
       "page_name": "01 tt_um_hust_apb_uart",
       "regions": [
         "overview",
-        "functional"
+        "functional",
+        "timing"
       ],
-      "region_count": 2,
+      "region_count": 3,
       "state_ovals": 0,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 96.0,
-          "width": 1760.0,
+          "width": 2360.0,
           "height": 360.0
         },
         "functional": {
           "x": 40.0,
           "y": 496.0,
-          "width": 1760.0,
+          "width": 2360.0,
           "height": 880.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 1476.0,
+          "width": 2164.0,
+          "height": 636.0
         }
       },
       "status": "PASS",
@@ -193,22 +196,29 @@
       "page_name": "02 apb_uart",
       "regions": [
         "overview",
-        "functional"
+        "functional",
+        "timing"
       ],
-      "region_count": 2,
+      "region_count": 3,
       "state_ovals": 0,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 96.0,
-          "width": 1520.0,
+          "width": 2120.0,
           "height": 480.0
         },
         "functional": {
           "x": 40.0,
           "y": 616.0,
-          "width": 1520.0,
-          "height": 580.0
+          "width": 2120.0,
+          "height": 700.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 1416.0,
+          "width": 1300.0,
+          "height": 576.0
         }
       },
       "status": "PASS",
@@ -219,22 +229,29 @@
       "page_name": "03 apb_uart_core",
       "regions": [
         "overview",
-        "functional"
+        "functional",
+        "timing"
       ],
-      "region_count": 2,
+      "region_count": 3,
       "state_ovals": 0,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 96.0,
-          "width": 2120.0,
+          "width": 2720.0,
           "height": 480.0
         },
         "functional": {
           "x": 40.0,
           "y": 616.0,
-          "width": 2120.0,
+          "width": 2720.0,
           "height": 1304.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 2020.0,
+          "width": 1300.0,
+          "height": 666.0
         }
       },
       "status": "PASS",
@@ -246,28 +263,35 @@
       "regions": [
         "overview",
         "functional",
-        "fsmd"
+        "fsmd",
+        "timing"
       ],
-      "region_count": 3,
+      "region_count": 4,
       "state_ovals": 3,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 76.0,
-          "width": 2280.0,
+          "width": 2880.0,
           "height": 424.0
         },
         "functional": {
           "x": 40.0,
           "y": 544.0,
-          "width": 2280.0,
+          "width": 2880.0,
           "height": 1176.0
         },
         "fsmd": {
           "x": 40.0,
           "y": 1764.0,
-          "width": 2280.0,
+          "width": 2880.0,
           "height": 676.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 2540.0,
+          "width": 2764.0,
+          "height": 2190.0
         }
       },
       "status": "PASS",
@@ -278,22 +302,29 @@
       "page_name": "05 apb_regs",
       "regions": [
         "overview",
-        "functional"
+        "functional",
+        "timing"
       ],
-      "region_count": 2,
+      "region_count": 3,
       "state_ovals": 0,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 96.0,
-          "width": 2080.0,
-          "height": 730.0
+          "width": 2680.0,
+          "height": 734.0
         },
         "functional": {
           "x": 40.0,
-          "y": 864.0,
-          "width": 2080.0,
+          "y": 868.0,
+          "width": 2680.0,
           "height": 1260.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 2228.0,
+          "width": 1300.0,
+          "height": 1532.0
         }
       },
       "status": "PASS",
@@ -304,22 +335,29 @@
       "page_name": "06 baud_timing",
       "regions": [
         "overview",
-        "functional"
+        "functional",
+        "timing"
       ],
-      "region_count": 2,
+      "region_count": 3,
       "state_ovals": 0,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 96.0,
-          "width": 1600.0,
+          "width": 2200.0,
           "height": 296.0
         },
         "functional": {
           "x": 40.0,
           "y": 424.0,
-          "width": 1600.0,
+          "width": 2200.0,
           "height": 896.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 1420.0,
+          "width": 1744.0,
+          "height": 546.0
         }
       },
       "status": "PASS",
@@ -331,28 +369,35 @@
       "regions": [
         "overview",
         "functional",
-        "fsmd"
+        "fsmd",
+        "timing"
       ],
-      "region_count": 3,
+      "region_count": 4,
       "state_ovals": 6,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 76.0,
-          "width": 2120.0,
-          "height": 380.0
+          "width": 2720.0,
+          "height": 396.0
         },
         "functional": {
           "x": 40.0,
-          "y": 500.0,
-          "width": 2120.0,
+          "y": 516.0,
+          "width": 2720.0,
           "height": 1170.0
         },
         "fsmd": {
           "x": 40.0,
-          "y": 1712.0,
-          "width": 2120.0,
+          "y": 1728.0,
+          "width": 2720.0,
           "height": 656.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 2484.0,
+          "width": 1300.0,
+          "height": 1292.0
         }
       },
       "status": "PASS",
@@ -364,28 +409,35 @@
       "regions": [
         "overview",
         "functional",
-        "fsmd"
+        "fsmd",
+        "timing"
       ],
-      "region_count": 3,
+      "region_count": 4,
       "state_ovals": 5,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 76.0,
-          "width": 2240.0,
-          "height": 400.0
+          "width": 2840.0,
+          "height": 416.0
         },
         "functional": {
           "x": 40.0,
-          "y": 520.0,
-          "width": 2240.0,
+          "y": 536.0,
+          "width": 2840.0,
           "height": 1196.0
         },
         "fsmd": {
           "x": 40.0,
-          "y": 1756.0,
-          "width": 2240.0,
+          "y": 1772.0,
+          "width": 2840.0,
           "height": 666.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 2538.0,
+          "width": 1564.0,
+          "height": 2696.0
         }
       },
       "status": "PASS",
@@ -396,22 +448,29 @@
       "page_name": "09 irq_ctrl",
       "regions": [
         "overview",
-        "functional"
+        "functional",
+        "timing"
       ],
-      "region_count": 2,
+      "region_count": 3,
       "state_ovals": 0,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 76.0,
-          "width": 1660.0,
-          "height": 380.0
+          "width": 2260.0,
+          "height": 388.0
         },
         "functional": {
           "x": 40.0,
-          "y": 500.0,
-          "width": 1660.0,
+          "y": 508.0,
+          "width": 2260.0,
           "height": 600.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 1208.0,
+          "width": 1300.0,
+          "height": 426.0
         }
       },
       "status": "PASS",
@@ -422,22 +481,29 @@
       "page_name": "10 rts_ctrl",
       "regions": [
         "overview",
-        "functional"
+        "functional",
+        "timing"
       ],
-      "region_count": 2,
+      "region_count": 3,
       "state_ovals": 0,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 76.0,
-          "width": 1340.0,
+          "width": 1940.0,
           "height": 320.0
         },
         "functional": {
           "x": 40.0,
           "y": 440.0,
-          "width": 1340.0,
+          "width": 1940.0,
           "height": 500.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 1040.0,
+          "width": 1300.0,
+          "height": 754.0
         }
       },
       "status": "PASS",
@@ -448,22 +514,29 @@
       "page_name": "11 sync_2ff",
       "regions": [
         "overview",
-        "functional"
+        "functional",
+        "timing"
       ],
-      "region_count": 2,
+      "region_count": 3,
       "state_ovals": 0,
       "region_bounds": {
         "overview": {
           "x": 40.0,
           "y": 96.0,
-          "width": 1280.0,
-          "height": 280.0
+          "width": 1880.0,
+          "height": 292.0
         },
         "functional": {
           "x": 40.0,
-          "y": 412.0,
-          "width": 1280.0,
+          "y": 424.0,
+          "width": 1880.0,
           "height": 456.0
+        },
+        "timing": {
+          "x": 40.0,
+          "y": 980.0,
+          "width": 1300.0,
+          "height": 396.0
         }
       },
       "status": "PASS",
@@ -533,39 +606,39 @@
     }
   },
   "artifacts_sha256": {
-    "diagrams/functional_dataflow/previews/01_tt_um_hust_apb_uart.svg": "6cb9263451d90f8f6cdece4a1e16b6d7c5753b0617fb7fb03152c353c3378d8d",
-    "diagrams/functional_dataflow/previews/01_tt_um_hust_apb_uart.png": "2193504f8671a7c61e5cd383e187dd0fe4fd4f14a3af43fa19c241b69818ddd6",
-    "diagrams/functional_dataflow/modules/01_tt_um_hust_apb_uart.drawio": "cc6e1e342824827dd77648c5708e8157abf97ac75fc5d16953fb2bfcf50e46f5",
-    "diagrams/functional_dataflow/previews/02_apb_uart.svg": "629d569f8693444f6d40798bfec04e3ba00b068ecd8957bdd7c512f5651a09e2",
-    "diagrams/functional_dataflow/previews/02_apb_uart.png": "37cf130b616d4566022e4e58c451f27e5eabafea0eb4eb2cffc1a9e17c2f5a01",
-    "diagrams/functional_dataflow/modules/02_apb_uart.drawio": "42565c5e5a25166fdd42d27484445241f596997e4a319a8de08129c54b551e30",
-    "diagrams/functional_dataflow/previews/03_apb_uart_core.svg": "c1e6747b4a4d15d59994f9c27e334b69580346c1c95a841fe24fa0a0864a91ba",
-    "diagrams/functional_dataflow/previews/03_apb_uart_core.png": "d3bd0ea917f0af8ed482c2c46f058fcbaed8dae0e18ffa523656c79092630a63",
-    "diagrams/functional_dataflow/modules/03_apb_uart_core.drawio": "8128e440c0a0a00a9ff6c75068de87e8117bd774b38220bdb5011123c8fc8aa5",
-    "diagrams/functional_dataflow/previews/04_spi2apb.svg": "96d6320dfc9f85e1f3e94f4fcb58b681454ff393e6f911b766967d3b1c6563d1",
-    "diagrams/functional_dataflow/previews/04_spi2apb.png": "b085930b55b9b7383dcd172599cd6090fdb1f303dc7438cdf440f8cfc602ac5f",
-    "diagrams/functional_dataflow/modules/04_spi2apb.drawio": "8d9179392c220b40354763fb2497fb15b406c54c148cd73f34df7bdba0aaf586",
-    "diagrams/functional_dataflow/previews/05_apb_regs.svg": "0843c048b8b7e6e3f5094f7cf644de743d08e60628471f0ab8aac3c495181783",
-    "diagrams/functional_dataflow/previews/05_apb_regs.png": "c98d1c103c4c07d8d31f9ae93787d457f7d8496e6229379dacc98ede613179aa",
-    "diagrams/functional_dataflow/modules/05_apb_regs.drawio": "b6a39f95a8858ef7327bce10fe396cc759de63bae4c7d3a09c8537f3f0c90a00",
-    "diagrams/functional_dataflow/previews/06_baud_timing.svg": "2abb08969d59e1436928ee6d738cf98b58053ee5e237cbfc8b903465b08dba24",
-    "diagrams/functional_dataflow/previews/06_baud_timing.png": "2ec2a2c9618f06795b7e715852f91ab63f4e8e92ae71cba00f0b2c00c6f4c0de",
-    "diagrams/functional_dataflow/modules/06_baud_timing.drawio": "784e615c0ca1e9c4e76951c5c11ed1c0beb54b61867341eeb1d0acbea9278b2f",
-    "diagrams/functional_dataflow/previews/07_uart_tx.svg": "3380828dd0654b5a1d611ef54fc41f38e947042eaab139d229967314fde8aa93",
-    "diagrams/functional_dataflow/previews/07_uart_tx.png": "65a28dfd796f0b0f395c15024e2b5f43b1c5aad3babe09870b9fdb636b194c33",
-    "diagrams/functional_dataflow/modules/07_uart_tx.drawio": "8f7ad0f4b0f47a4aed4ae5629f27bd992edac25cc930ce1f7f8ea96af5f2ee6a",
-    "diagrams/functional_dataflow/previews/08_uart_rx.svg": "a6964c1bc2e91f8825039849609656c8cf9abcadcb2185f49e582ad4e63e457a",
-    "diagrams/functional_dataflow/previews/08_uart_rx.png": "205d2d6b0f0cdc4fec21167776aa68e8ea116d40728c52a230741cca9332e222",
-    "diagrams/functional_dataflow/modules/08_uart_rx.drawio": "e6fee1b2f11e769d300e8a1765367c507afd13a303beb7c1fda0b4ce94084ce0",
-    "diagrams/functional_dataflow/previews/09_irq_ctrl.svg": "873b97c3ff29a800032839866b53e38affd2476a56bb8284d5b0333f0eaf9c40",
-    "diagrams/functional_dataflow/previews/09_irq_ctrl.png": "00ac312f09aae29f4ebd2df664a5f2715dc6ea4dd8e47b99090ac6da1fa91004",
-    "diagrams/functional_dataflow/modules/09_irq_ctrl.drawio": "0cac5006fbafcb6c2f7449094526e07cf08f3631ab62dc7e450aea1675da8deb",
-    "diagrams/functional_dataflow/previews/10_rts_ctrl.svg": "0ca51005a1f265ac80be74ea125fe66b4fb364ffd3da762898a6b28e48b17f2e",
-    "diagrams/functional_dataflow/previews/10_rts_ctrl.png": "a17fb5c595458528ce7ff008c2bb7448d519628545ed56163abdb73afd607b8d",
-    "diagrams/functional_dataflow/modules/10_rts_ctrl.drawio": "c7d080a8847f737e1d76862092970d242b2ba9e3f589efb49bdb4d467ea03c28",
-    "diagrams/functional_dataflow/previews/11_sync_2ff.svg": "5f4f2c0c9aea2e2e4fcd1ea7df96d52c658ac9dee9a3a253c2c867d116c7a1b3",
-    "diagrams/functional_dataflow/previews/11_sync_2ff.png": "9bc6d3cde2657d18ab0b75360831373a8ab2e222ae631c87c5010ca7b84a2b4d",
-    "diagrams/functional_dataflow/modules/11_sync_2ff.drawio": "e62cd8ed3abdde871ec34d47a800e6d509f063e7a85214aff4d2039465e40079"
+    "diagrams/functional_dataflow/previews/01_tt_um_hust_apb_uart.svg": "15166642415de4eccc233036f19a523b7c3eda4a7ac0e7b6888d1c73bb5c42fd",
+    "diagrams/functional_dataflow/previews/01_tt_um_hust_apb_uart.png": "b0ab16d45628bcd63c105baa37f19b90e331a9721546cc96e1d92a70d88edc4e",
+    "diagrams/functional_dataflow/modules/01_tt_um_hust_apb_uart.drawio": "5fed4e9ef6c124907c277bddaa746ffab24d09bd4bdcca81935a2b77a76d39db",
+    "diagrams/functional_dataflow/previews/02_apb_uart.svg": "72ea5076f15ad4917c3b5358afbc98321524cd31628a05c10ab259236b0c12df",
+    "diagrams/functional_dataflow/previews/02_apb_uart.png": "020b0dcc75f7c12f972619447f29ce6cdc0d0718f2fbb775a42c54e9f42ebb3e",
+    "diagrams/functional_dataflow/modules/02_apb_uart.drawio": "7830652c410fee02e8ab2fe85f5f41f744ea872440920a2c0f09592806c267ef",
+    "diagrams/functional_dataflow/previews/03_apb_uart_core.svg": "a1129fd3b282788e9b7dfac1f6935d223642b233d36adef72db04a2771eb8cb6",
+    "diagrams/functional_dataflow/previews/03_apb_uart_core.png": "497a1dc019543f80c9aaaa0e01dc9528d90b98002c77ff042080b51d1b85e956",
+    "diagrams/functional_dataflow/modules/03_apb_uart_core.drawio": "788714cbd0e3f364103fe3ea43ef00a3d43a62c86d79452999fb1767e2eb9c87",
+    "diagrams/functional_dataflow/previews/04_spi2apb.svg": "eae49e0fcedfaef9f226e3174171ccf1acc01daa687321fb4af2d2098aaf25ed",
+    "diagrams/functional_dataflow/previews/04_spi2apb.png": "fed0cf90eb3bf63b6249858a9811c9df07fbef68c15e1b6119219acb915e2e72",
+    "diagrams/functional_dataflow/modules/04_spi2apb.drawio": "cedcff4af0d5cfb8f942aa1fc03065c8a4110ba31ea04108b254c4f08dcb788e",
+    "diagrams/functional_dataflow/previews/05_apb_regs.svg": "2956c3f5615c4c64242c76f4e09cc71f71067dd156c8b91e228577be335a4485",
+    "diagrams/functional_dataflow/previews/05_apb_regs.png": "28718b3d62b17e991bdb09088f19459ea6f1ed6d04a66a36c2c35fc5032250b4",
+    "diagrams/functional_dataflow/modules/05_apb_regs.drawio": "2c6ad3bd9b0fa8ad8303d26b373eb6461de4fd56713cdd50dd12f640b5720cc6",
+    "diagrams/functional_dataflow/previews/06_baud_timing.svg": "e64d5b4a0052e466de9467aa4c3564dd9fece7007494efd84f40d1ea3650400e",
+    "diagrams/functional_dataflow/previews/06_baud_timing.png": "86b5fe8a5552bee93aa07d780614a62396ddcea0e5581830a2fd6ef5ab53f761",
+    "diagrams/functional_dataflow/modules/06_baud_timing.drawio": "ef2628df183fcc97be99dab46db45f77fd79b351c5789ca3eacbeb3974f8a7fc",
+    "diagrams/functional_dataflow/previews/07_uart_tx.svg": "d2bc8ad805bc467c9bf5a915009b045f82899a07ea3f89d7a7058fc9ed15b17f",
+    "diagrams/functional_dataflow/previews/07_uart_tx.png": "ec3b5cef1e1ad31a9edfd4883264c70cb142dc2e44151359fac86162e0f9b78b",
+    "diagrams/functional_dataflow/modules/07_uart_tx.drawio": "e3d78b57640aa33de7037146508d8460ebe51373909441254ad12eef5e9d4f4c",
+    "diagrams/functional_dataflow/previews/08_uart_rx.svg": "c4bcf8a7cb7d2d3f86cff5d4e255b081a2276a54a491efb3781557a873412c0c",
+    "diagrams/functional_dataflow/previews/08_uart_rx.png": "3f21c85fe3de5f62c61a1616c8eec97f6adfc4f7d32682b8e0b69ab64e7b20bc",
+    "diagrams/functional_dataflow/modules/08_uart_rx.drawio": "8c3de87a8513136d8a47541913a850ace2b6a5dcb1f62af0b990174bf3f7d3bc",
+    "diagrams/functional_dataflow/previews/09_irq_ctrl.svg": "77983cf8a2eed3c085150b2eb0a1360c998570364eac808c385c908960a6d58a",
+    "diagrams/functional_dataflow/previews/09_irq_ctrl.png": "7033d46feb64449171e668d44838640604644cb1b1c282426a8ac0f68be44cbc",
+    "diagrams/functional_dataflow/modules/09_irq_ctrl.drawio": "f81d07461d18532611c3b9dfeddbfbbaa0bbd0ff57f720738a2c8a042792b73a",
+    "diagrams/functional_dataflow/previews/10_rts_ctrl.svg": "b6b8a73b1b4d097ecb83a33ae37effe0a22c06d159b64f76d7936ca88c3ff20e",
+    "diagrams/functional_dataflow/previews/10_rts_ctrl.png": "4d155dabf19f9ec38694c6e557f13283520b7cc891410b940943be6bd75bacda",
+    "diagrams/functional_dataflow/modules/10_rts_ctrl.drawio": "0bf8e8cd179ca65f455f72769cb2493b5aa8356e21e36e86be7e22192278c4e2",
+    "diagrams/functional_dataflow/previews/11_sync_2ff.svg": "173620cd75bf791726f7363ce4fa9cb6956d9cb8d2ae7323491b01f54937c624",
+    "diagrams/functional_dataflow/previews/11_sync_2ff.png": "1b867c11ad6a567a06b9715c1877752b25c1eac69ec200ddd095a4f895dfca10",
+    "diagrams/functional_dataflow/modules/11_sync_2ff.drawio": "0ebe8fa972f966403e26dc8545448cd39c30fca337edaccce5f3bce3d5e2fc90"
   },
   "review_history": [
     {
@@ -847,5 +920,431 @@
     ],
     "tools": "Python3.14.7 / Pillow12.3.0 / Orca1.4.295 / Draw.io1.24.0",
     "scope": "Label/geometry/render inspection only; no new RTL simulation, formal, synthesis or STA."
+  },
+  "waveform_completion": {
+    "date": "2026-12-14",
+    "status": "DONE",
+    "executor": "Current Codex session; no new workers launched",
+    "base_revision": "66dea3a2ef21c8e40ce26d9471e0e526037efa7e",
+    "preserved_user_layout_sha256": "826d0ff7410f55a21498b31330342727879f0b7e29e2f9fe33704de2c64124b9",
+    "canonical_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
+    "pages": 11,
+    "original_regions": 25,
+    "waveform_regions": 11,
+    "total_regions": 36,
+    "waveforms": 24,
+    "colored_state_ovals": 14,
+    "source": "Only rtl/*.v; deterministic Icarus simulation with no random stimulus/seed",
+    "rtl_sha256_unchanged": 11,
+    "functional_simulation": {
+      "status": "PASS",
+      "clock_ns": 10,
+      "scenarios_passed": true,
+      "properties_checked": {
+        "baud_combinational": 1904,
+        "rx_sample_complete": 1904,
+        "miso_gate": 1907,
+        "sync_pipeline": 1904,
+        "irq_priority": 1904,
+        "spi_fsm_priority": 1904
+      },
+      "tx_index_intervals_ns": [
+        160.0,
+        160.0,
+        160.0,
+        160.0,
+        160.0,
+        160.0
+      ],
+      "waveforms": 24,
+      "modules": 11,
+      "rtl_files_unchanged": 11,
+      "observed_states": {
+        "u_tx": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "u_rx": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "u_spi": [
+          0,
+          1,
+          2
+        ]
+      },
+      "scope": "Deterministic functional RTL scenarios and timing/source/render checks; no formal proof, synthesis, STA or analog metastability simulation."
+    },
+    "tools": {
+      "Python": "3.14.7",
+      "Node": "26.13.1",
+      "npm": "11.20.0",
+      "Icarus": "12.0 stable (WSL)",
+      "WaveDrom": "3.11.1",
+      "resvg": "2.6.2",
+      "Draw.io": "hediet.vscode-drawio-1.24.0",
+      "Orca": "1.4.295"
+    },
+    "commands": [
+      {
+        "command": "npm install --ignore-scripts --no-audit --no-fund",
+        "cwd": "diagrams/functional_dataflow/waveforms",
+        "exit_status": 0,
+        "result": "Pinned renderer dependencies and package-lock.json installed; npm ci is now reproducible."
+      },
+      {
+        "command": "python run.py",
+        "cwd": "diagrams/functional_dataflow/waveforms",
+        "exit_status": 0,
+        "result": "Icarus elaboration/simulation passed;24 WaveDrom sources+SVG/PNG pairs;11 modules; all14 true states visited; independent timing checks passed."
+      },
+      {
+        "command": "python apply_io_handoff_to_waveforms.py (Orca scratch)",
+        "exit_status": 0,
+        "result": "Applied11 exact guarded waypoint-only deltas; all original source/target/net/width/direction attributes retained."
+      },
+      {
+        "command": "python integrate_drawio.py",
+        "cwd": "diagrams/functional_dataflow/waveforms",
+        "exit_status": 0,
+        "result": "Only owned waveform cells and14 state fill colors updated; existing user architecture cells preserved."
+      },
+      {
+        "command": "orca eval --page 2131adee-8f01-4e04-bf61-35c6f0dc8439 --expression <codex_export_all.js> --json",
+        "exit_status": 0,
+        "result": "All11 tabs loaded and real Draw.io SVG/PNG exports succeeded."
+      },
+      {
+        "command": "python sync_waveform_combined.py (Orca scratch)",
+        "exit_status": 0,
+        "result": "11 module copies,11 preview pairs and montage synchronized."
+      },
+      {
+        "command": "python verify_drawio.py",
+        "cwd": "diagrams/functional_dataflow/waveforms",
+        "exit_status": 0,
+        "result": "11 original page IDs,36 regions,24 source-identical SVG images at native size,14 colored real states,11 synced modules."
+      },
+      {
+        "command": "python codex_audit_extra.py (Orca scratch)",
+        "exit_status": 0,
+        "result": "0 terminal-net mismatches,0 glyph/wire candidates,0 different-net collinear overlaps."
+      },
+      {
+        "command": "orca eval --page 2131adee-8f01-4e04-bf61-35c6f0dc8439 --expression <waveform move/restore probe> --json",
+        "exit_status": 0,
+        "result": "A WaveDrom image cell moved20 model units then restored to identical model XML; all11 graphs editable. Unrelated external din label intentionally stayed fixed."
+      },
+      {
+        "command": "python fix_combined_power_lanes.py (Orca scratch)",
+        "exit_status": 0,
+        "result": "Clock/reset lanes20px apart, below left refs; overview grows4/16/16/8/12px on05/07/08/09/11; all subsequent regions including WaveDrom translated equally."
+      },
+      {
+        "command": "python verify_drawio.py after latest real Draw.io export/module sync",
+        "exit_status": 0,
+        "result": "All11 modules and24 embedded WaveDrom SVG sources match; bounds and14 state colors pass."
+      }
+    ],
+    "visual_review": {
+      "standalone_waveforms": 24,
+      "real_drawio_waveform_regions": 11,
+      "real_drawio_colored_fsmd_regions": 3,
+      "defects_fixed": [
+        "Trimmed leading bus zeroes to prevent read-data labels colliding in half-cycle cells.",
+        "Widened full-frame/APB state lanes so PARITY/APB_SETUP/APB_ACCESS fit.",
+        "Made reset an actual asynchronous edge before first pclk, eliminating initial unknown reset state.",
+        "Matched native WaveDrom bus palette to drawio state colors; black signal text."
+      ],
+      "remaining_waveform_or_color_defects": 0,
+      "revised_overview_corridors_inspected": 5
+    },
+    "io_coordination": {
+      "other_existing_session": "76a75559-18e0-4e9c-b298-6466010c2645",
+      "writer_release_message": "msg_cb4f492b0cc0",
+      "refinement_edges": 11,
+      "aligned_io_leads": 160,
+      "scope": "Existing160 I/O leads retained;11 earlier guarded route refinements plus explicit20px lower power lanes on5 pages; later regions translated intact. Final independent read-only source/visual review PASS.",
+      "final_readonly_review": {
+        "status": "REVIEW_PASS",
+        "canonical_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
+        "workspace_writes": 0,
+        "prior_combined_review_sha256": "cffddcbfca0c76af776f0394254e252b7cdd87683a65d1f087f7e383f041ad1a",
+        "pages": [
+          {
+            "page": "01 tt_um_hust_apb_uart",
+            "io_leads": 10,
+            "original_terminals": 71,
+            "preservation": "PASS"
+          },
+          {
+            "page": "02 apb_uart",
+            "io_leads": 18,
+            "original_terminals": 53,
+            "preservation": "PASS"
+          },
+          {
+            "page": "03 apb_uart_core",
+            "io_leads": 21,
+            "original_terminals": 119,
+            "preservation": "PASS"
+          },
+          {
+            "page": "04 spi2apb",
+            "io_leads": 17,
+            "original_terminals": 121,
+            "preservation": "PASS"
+          },
+          {
+            "page": "05 apb_regs",
+            "io_leads": 25,
+            "original_terminals": 124,
+            "preservation": "PASS"
+          },
+          {
+            "page": "06 baud_timing",
+            "io_leads": 9,
+            "original_terminals": 37,
+            "preservation": "PASS"
+          },
+          {
+            "page": "07 uart_tx",
+            "io_leads": 14,
+            "original_terminals": 92,
+            "preservation": "PASS"
+          },
+          {
+            "page": "08 uart_rx",
+            "io_leads": 20,
+            "original_terminals": 122,
+            "preservation": "PASS"
+          },
+          {
+            "page": "09 irq_ctrl",
+            "io_leads": 12,
+            "original_terminals": 43,
+            "preservation": "PASS"
+          },
+          {
+            "page": "10 rts_ctrl",
+            "io_leads": 8,
+            "original_terminals": 22,
+            "preservation": "PASS"
+          },
+          {
+            "page": "11 sync_2ff",
+            "io_leads": 6,
+            "original_terminals": 14,
+            "preservation": "PASS"
+          }
+        ],
+        "corridors": [
+          {
+            "page": "05 apb_regs",
+            "pclk_lane_y": 796.0,
+            "presetn_lane_y": 816.0,
+            "separation_px": 20,
+            "overview_growth_px": 4,
+            "frame_bottom_margin_px": 14.0,
+            "orthogonal_and_no_block_transit": true
+          },
+          {
+            "page": "07 uart_tx",
+            "pclk_lane_y": 440.0,
+            "presetn_lane_y": 460.0,
+            "separation_px": 20,
+            "overview_growth_px": 16,
+            "frame_bottom_margin_px": 12.0,
+            "orthogonal_and_no_block_transit": true
+          },
+          {
+            "page": "08 uart_rx",
+            "pclk_lane_y": 460.0,
+            "presetn_lane_y": 480.0,
+            "separation_px": 20,
+            "overview_growth_px": 16,
+            "frame_bottom_margin_px": 12.0,
+            "orthogonal_and_no_block_transit": true
+          },
+          {
+            "page": "09 irq_ctrl",
+            "pclk_lane_y": 432.0,
+            "presetn_lane_y": 452.0,
+            "separation_px": 20,
+            "overview_growth_px": 8,
+            "frame_bottom_margin_px": 12.0,
+            "orthogonal_and_no_block_transit": true
+          },
+          {
+            "page": "11 sync_2ff",
+            "pclk_lane_y": 356.0,
+            "presetn_lane_y": 376.0,
+            "separation_px": 20,
+            "overview_growth_px": 12,
+            "frame_bottom_margin_px": 12.0,
+            "orthogonal_and_no_block_transit": true
+          }
+        ],
+        "io_leads": 160,
+        "end_caps_remaining": 0,
+        "rtl_hashes_unchanged": 11,
+        "module_sync": "11/11",
+        "all_original_terminal_net_width_direction_and_state_semantics_preserved": true,
+        "visual_review": "Fresh real Draw.io overview crops05/07/08/09/11 inspected at readable scale. Both power leads are now simple lower orthogonal lanes,20px apart, with readable names and no detours over reference blocks, crossings through data wires, cap marks, clipping or label collisions. Previously passed other I/O/source/width/page03 shared-label checks remain preserved by exact cell/translation comparison.",
+        "scope": "Bounded I/O/source/terminal/width and5 power corridor re-review only. Waveform and colored FSM acceptance belongs to the other coordinator. No simulation/formal/synthesis/STA run.",
+        "command": "python final_io_recheck.py",
+        "exit_status": 0,
+        "tool": "Python3.14.7; observed official Draw.io1.24.0 exports"
+      }
+    },
+    "scope_limit": "Directed functional RTL simulation and diagram/timing/source/layout checks. No formal, synthesis, STA, gate-level or analog metastability run; full Spec1.2 unavailable. Existing known Spec/RTL gaps retained.",
+    "power_lane_corrections": {
+      "input_sha256": "cffddcbfca0c76af776f0394254e252b7cdd87683a65d1f087f7e383f041ad1a",
+      "output_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
+      "pages": [
+        {
+          "page": "functional_apb_regs",
+          "pclk_lane_y": 796,
+          "presetn_lane_y": 816,
+          "separation": 20,
+          "grow_and_translate_y": 4,
+          "source_target_net_width_style_unchanged": true
+        },
+        {
+          "page": "functional_uart_tx",
+          "pclk_lane_y": 440,
+          "presetn_lane_y": 460,
+          "separation": 20,
+          "grow_and_translate_y": 16,
+          "source_target_net_width_style_unchanged": true
+        },
+        {
+          "page": "functional_uart_rx",
+          "pclk_lane_y": 460,
+          "presetn_lane_y": 480,
+          "separation": 20,
+          "grow_and_translate_y": 16,
+          "source_target_net_width_style_unchanged": true
+        },
+        {
+          "page": "functional_irq_ctrl",
+          "pclk_lane_y": 432,
+          "presetn_lane_y": 452,
+          "separation": 20,
+          "grow_and_translate_y": 8,
+          "source_target_net_width_style_unchanged": true
+        },
+        {
+          "page": "functional_sync_2ff",
+          "pclk_lane_y": 356,
+          "presetn_lane_y": 376,
+          "separation": 20,
+          "grow_and_translate_y": 12,
+          "source_target_net_width_style_unchanged": true
+        }
+      ]
+    },
+    "simulation_artifacts": {
+      "vcd_sha256": "6c9417a6525e7a9e8764f0d28f5894e5c7b5a87512a3969973f9c319edf29055",
+      "log_sha256": "bb087e0d78ef6e8b880aa9efaf0bc7f312f95356c06fd79655344bfa899dfd47",
+      "local_location": "waveforms/.build (ignored; regenerate with python run.py)"
+    }
+  },
+  "waveform_artifacts_sha256": {
+    "diagrams/functional_dataflow/waveforms/.gitignore": "c0a184df9a0f9306d305c7fe135987dde1012fc34ef01d06be9a46f226d4e957",
+    "diagrams/functional_dataflow/waveforms/build.py": "4700dc898b22b4ddc1056d55921e5764d0d89f9087d7fbf6f6a0d29607ec3f66",
+    "diagrams/functional_dataflow/waveforms/index.html": "450843d3b6d4d8659d1ff1f8d77acd494e07b7ec99a80d20ee3e75fbb902311d",
+    "diagrams/functional_dataflow/waveforms/integrate_drawio.py": "e00ddba34c952509e3dc12ef6d77038cb7d59dcfb75368a39f00c165b183bf4f",
+    "diagrams/functional_dataflow/waveforms/integration.json": "b9c3d9f17f055ca24c07c66d489f87c990de6a9c32c268441aa236935aad2853",
+    "diagrams/functional_dataflow/waveforms/manifest.json": "9b3ba7fa96111251c89edd057acdb9a1470cc64a74b11c52a6468561d08ee10b",
+    "diagrams/functional_dataflow/waveforms/package-lock.json": "70ee66f64ad07ea667c2973386d61a269bc9b1bb4b89a4e1ddf2e0d1c8cac974",
+    "diagrams/functional_dataflow/waveforms/package.json": "eff8e4b541fe1cc010c35175d4aafb02377a2c61d2577dbc1b243854e1182c5b",
+    "diagrams/functional_dataflow/waveforms/README.md": "28a81d3f4966a1377ac27d67baf60002417b9e296c66e2cbf6088b6368ec15d1",
+    "diagrams/functional_dataflow/waveforms/render.mjs": "e3e472d3839f530b31731bce540cf9f68a8f0f6f663bf51897e859437eb05a0e",
+    "diagrams/functional_dataflow/waveforms/run.py": "fd8dd31c8d3f859aa4efd67a60cb519ce59840855789daf7e278bf7f2b4795ad",
+    "diagrams/functional_dataflow/waveforms/tb_timing.sv": "46a91c4c235e6ae02b1854c86d797ff2956a7f3c5b7313a856ad793a4596b3e4",
+    "diagrams/functional_dataflow/waveforms/VERIFICATION.json": "f3a69d8bbff1c96651f1803f7b6b294254a67f8c7f73a4d4a83e80eb289cda90",
+    "diagrams/functional_dataflow/waveforms/verify.py": "9a740f2003a9357d2c5a278cac5a35b0a6bc1867c880e01a9eecf6faa9d11b63",
+    "diagrams/functional_dataflow/waveforms/verify_drawio.py": "8ffe10628e352d78501f57da1e51bd652e7f65fea051ae0ba665312d189a4c6a",
+    "diagrams/functional_dataflow/waveforms/renders/01_tt_um_hust_apb_uart__bridge.png": "3a414bd0165b67908741144610256999eed2ba622b2f76a8ac34ddd5138a59f6",
+    "diagrams/functional_dataflow/waveforms/renders/01_tt_um_hust_apb_uart__bridge.svg": "3fa4d6427787d5c66fe2bbdf7d622b45f4f32db8804eef948616c1cbe637d39a",
+    "diagrams/functional_dataflow/waveforms/renders/02_apb_uart__launch.png": "c53a8ec267b955b64b570d33daee852960d01aa0f3411594050d1c054ef461ea",
+    "diagrams/functional_dataflow/waveforms/renders/02_apb_uart__launch.svg": "c33ce1578289687c010017c01927a6aaf1297e593a4facdc6b7e2086b2426df0",
+    "diagrams/functional_dataflow/waveforms/renders/03_apb_uart_core__launch.png": "d426c739a222fc78a62217839e4a332feb14cc7ddc415f75bfb35f2c14d84c97",
+    "diagrams/functional_dataflow/waveforms/renders/03_apb_uart_core__launch.svg": "5709759fbd92b312e5e759866163a18c348dac737d9225bcd735d56f94a04a51",
+    "diagrams/functional_dataflow/waveforms/renders/04_spi2apb__cs.png": "e861979eb343c1a070defe308a3ef3e2131ac2c4db7c122aaa79661b15059aa8",
+    "diagrams/functional_dataflow/waveforms/renders/04_spi2apb__cs.svg": "c1b4b5a6030c8d197abac161c88688cf99eb993566cd94e378f74502f37adbea",
+    "diagrams/functional_dataflow/waveforms/renders/04_spi2apb__read.png": "583bbe091c5236549d44e8b0e05f6ff9521937779720c7680461f48a365fabfc",
+    "diagrams/functional_dataflow/waveforms/renders/04_spi2apb__read.svg": "7a1864e07af2f4ca834aac363c9570da66b7e2faf3ac6586d7562971bbdfeff1",
+    "diagrams/functional_dataflow/waveforms/renders/04_spi2apb__status.png": "f239f216c194a1f2e34081f2d1031add64df0c40a9d07887a1f49ee0285a9062",
+    "diagrams/functional_dataflow/waveforms/renders/04_spi2apb__status.svg": "dee0ab36b4c796fcf0f5d65282d9357393a8dc9e7c0ca9ce248bde236ffd7f38",
+    "diagrams/functional_dataflow/waveforms/renders/04_spi2apb__write.png": "00d8bc4f26200515b066bb1e9188f4f2346846a7cfe22539cb8d379a2a380d3f",
+    "diagrams/functional_dataflow/waveforms/renders/04_spi2apb__write.svg": "16e019424c113692710b4fa7a09ac0c559d44247e01fe07294fcbf4a39b2034c",
+    "diagrams/functional_dataflow/waveforms/renders/05_apb_regs__receive.png": "4bdfbe97e1a54682a963d53c35e4176f6c4e7069b08325e2f1ced934be80af3f",
+    "diagrams/functional_dataflow/waveforms/renders/05_apb_regs__receive.svg": "f960b1bebe0407a91ff5f548cfccc1ca54ea2ca87fe09bead0146e851ec8d27a",
+    "diagrams/functional_dataflow/waveforms/renders/05_apb_regs__reset.png": "843a657818765826f937a32fe806b85f1271fd5933070bcd6bab7dd377386e59",
+    "diagrams/functional_dataflow/waveforms/renders/05_apb_regs__reset.svg": "5e3ebc1c419d4d2f00e2f8fc7d47037335b1539faa093000f9ee2d30a910bebe",
+    "diagrams/functional_dataflow/waveforms/renders/05_apb_regs__write.png": "783bce421dd411470c35f67c49dccbfe90b521d5c3dac9d1ba0ae3a7e2b5bff6",
+    "diagrams/functional_dataflow/waveforms/renders/05_apb_regs__write.svg": "f322c0fb842bf742f081f24e5af8637fa1df73f666d7219f63462d1972ae4244",
+    "diagrams/functional_dataflow/waveforms/renders/06_baud_timing__fraction.png": "b8b32a74d3c53d9ecf9ab7b26938aee407908535290a84a2fff7a9b95636a767",
+    "diagrams/functional_dataflow/waveforms/renders/06_baud_timing__fraction.svg": "f73870770087d09ec1d11cc85ffe098b5ea6897b487ecc48bbf00e6d858839ca",
+    "diagrams/functional_dataflow/waveforms/renders/07_uart_tx__boundary.png": "2d020437c31851d3d6e3066f9cc4ca518bda8fffec66b7fdf838acce5321e87c",
+    "diagrams/functional_dataflow/waveforms/renders/07_uart_tx__boundary.svg": "e2cf7e7edb2256c0c0d8589bda5ca186528818c5c1c7614388e1e7a5bfd1f180",
+    "diagrams/functional_dataflow/waveforms/renders/07_uart_tx__frame.png": "4e46f88ff25beea92d1ef348b3dc4a87d70240b5c48447eb69bafcb3975d3597",
+    "diagrams/functional_dataflow/waveforms/renders/07_uart_tx__frame.svg": "a27a197362f8f1e2405bd957b5de3eb42095c954119994ed07624d3473788f04",
+    "diagrams/functional_dataflow/waveforms/renders/07_uart_tx__launch.png": "b50a1e8312173c906d5779cbdeda7fb0621c65b6f6d7602a8e3a6e7632f3e71c",
+    "diagrams/functional_dataflow/waveforms/renders/07_uart_tx__launch.svg": "74a3860ecc7ac7e83f6db702bf9f299db312ca8aa4cc233573cec8b108bc203f",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__abort.png": "a7b96c73190360cdbbb6aab585bfc4a28bffc331be251f64d5075166f100b757",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__abort.svg": "e1f70af77b8f848065bf9840dd5e0c95553079c93c8dee7a872800d7360a2843",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__complete.png": "99fd693ef623c3cb917ea34140f1962ea421ad1fc0d5f6680261cdbfd830fd87",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__complete.svg": "15b5d30812aeabc37c93fb5aba1d9be4691bbcf8dc2df4a5b7dbc58fae8f2ccb",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__data.png": "26142babfa131648fe881abc92038f1b743d93136f9e5c8cd783383063de2ed4",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__data.svg": "b9bb23a913bec79f46a12ae37406cd9b2540c4124a3fb896c267a607105d2717",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__false.png": "960205a474295f2e1d236f8c7266974d5b7cdec79d6b1ef9ab1b8fccbf48b974",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__false.svg": "ec25f6cacaefd5beb8df6f27e0f144b2d8c0eed401c24ff8069dc2d5a8a80e56",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__parity.png": "fc3ac0f0b3605db101e223243085270f629197d92dd32356e23b7ea1855aadef",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__parity.svg": "86c3080e012013002719a5aeadfdbdab092463a8daa578cdd5bc189eb68d37de",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__start.png": "0f309487c4accdc11b5238181e5da80fa449c30769bfac6c9e69a041a0c540c5",
+    "diagrams/functional_dataflow/waveforms/renders/08_uart_rx__start.svg": "3bbcab67333c67f43abfec71e5f43b2a3bacd427abefaff9c0021a54f38d44b3",
+    "diagrams/functional_dataflow/waveforms/renders/09_irq_ctrl__mask.png": "342ed80cb7ae70ea73c8888913f0ea60ca34205c598621383e5c212afa41c045",
+    "diagrams/functional_dataflow/waveforms/renders/09_irq_ctrl__mask.svg": "5e65ad0210c3b7bc778040ea0bb6c6e7469649bd06c0c9387e3b3a129fc32a99",
+    "diagrams/functional_dataflow/waveforms/renders/10_rts_ctrl__ready.png": "dadd97a5158fd8a79f42be41b0197ee9bc92970cedf0132da2534e487df686a5",
+    "diagrams/functional_dataflow/waveforms/renders/10_rts_ctrl__ready.svg": "3a7fe563d242c20225820b8994bc4c9d86f0a4f73611bdffba209835ee41aab5",
+    "diagrams/functional_dataflow/waveforms/renders/10_rts_ctrl__reset.png": "5912eca931d596561e66f4db7a00171d2f26a66d9eb10b7d2b85e8f92d21a285",
+    "diagrams/functional_dataflow/waveforms/renders/10_rts_ctrl__reset.svg": "856619d93f045095c9d47d5480fda3409e181cbb0f725dfb7fc61701022c2d17",
+    "diagrams/functional_dataflow/waveforms/renders/11_sync_2ff__capture.png": "603320e2be5f2515408618deef3073b5b4863822fe6d07822492f31d8266ba2c",
+    "diagrams/functional_dataflow/waveforms/renders/11_sync_2ff__capture.svg": "c532c162f3d0f07f33f8883471b07fe2d196ec0c9322b7917ce8659a4d847da8",
+    "diagrams/functional_dataflow/waveforms/sources/01_tt_um_hust_apb_uart__bridge.json": "25e12e43d645c82a937ff97fe52569ac94b3e5895b36ad61d901d759dae9152d",
+    "diagrams/functional_dataflow/waveforms/sources/02_apb_uart__launch.json": "e830c67670a17264e36a5a43432c355ec1a4f52d2d3842611e96e7f31f1d4888",
+    "diagrams/functional_dataflow/waveforms/sources/03_apb_uart_core__launch.json": "4eb74fb303c13a66ef39c6adce65e989db06501ca6116ae10696af2b7e0846c7",
+    "diagrams/functional_dataflow/waveforms/sources/04_spi2apb__cs.json": "7acaa59e91ab46b019705c1381429d6e9681ae6fdbb900c44e2ae00d457e296b",
+    "diagrams/functional_dataflow/waveforms/sources/04_spi2apb__read.json": "cdd44e8dc328103c7f424cb6a61dd222235f1f27f418b9781fd0a6b7f6d2264c",
+    "diagrams/functional_dataflow/waveforms/sources/04_spi2apb__status.json": "527ebaa7431a8bf28e77e10dea1dacd54f5eeb7a518a20f08b4fdfd0fb1cda3a",
+    "diagrams/functional_dataflow/waveforms/sources/04_spi2apb__write.json": "6b5574c1b01793c0ce87977fc7283e7378dc5edc12183593815e6907b2f39a03",
+    "diagrams/functional_dataflow/waveforms/sources/05_apb_regs__receive.json": "ba542631339f839b740f7908925da2e3c46ed18007904b919a72cdf2a0efd48a",
+    "diagrams/functional_dataflow/waveforms/sources/05_apb_regs__reset.json": "35b052bfa98192ded41d4a30406a8011aaf15674718613d8f95ce64e7ea21082",
+    "diagrams/functional_dataflow/waveforms/sources/05_apb_regs__write.json": "0d0d7a3e9187a7f3870001a4c2672ab846c34a3e7cc2ef27fd154afdecab2994",
+    "diagrams/functional_dataflow/waveforms/sources/06_baud_timing__fraction.json": "ff96e621e7145b478e61d1c42eee63d335f5324e145aba63e5948d77354b118e",
+    "diagrams/functional_dataflow/waveforms/sources/07_uart_tx__boundary.json": "afe34196c4b31d3cf4611e4aeda0e5ed1f479788bff73d3f78496c4929344fa2",
+    "diagrams/functional_dataflow/waveforms/sources/07_uart_tx__frame.json": "1aac446ac7680234f257c54d757661f752266d1a38dc143a1c80e0b8576cae83",
+    "diagrams/functional_dataflow/waveforms/sources/07_uart_tx__launch.json": "0e4a7e18f713d7bfd2a4e1bc2c6ae59b37153fdfed07e5f8273329bc0050a2bc",
+    "diagrams/functional_dataflow/waveforms/sources/08_uart_rx__abort.json": "eb67cfad5c013638b2cc00334caffd39c426ba7b724b5f4951266df580bef018",
+    "diagrams/functional_dataflow/waveforms/sources/08_uart_rx__complete.json": "60e3d0f3023cc8d2bb0f9034eb6a940d544df0fca1ba3e234350387d4a73e507",
+    "diagrams/functional_dataflow/waveforms/sources/08_uart_rx__data.json": "ae0e6ebfc96ee2339b9a7e7bca30f888fee4bad19e377ee7608e808ffa2cb284",
+    "diagrams/functional_dataflow/waveforms/sources/08_uart_rx__false.json": "ec539d1e12a3723e47770c905d7a42d6ebc99683925c14eb2c6ca5d35eefdf81",
+    "diagrams/functional_dataflow/waveforms/sources/08_uart_rx__parity.json": "06dcf7e3b6bf20bc0ee235d48726f176a938bcadc4e03ae238cba78c29cdb525",
+    "diagrams/functional_dataflow/waveforms/sources/08_uart_rx__start.json": "e45a0cbf1b16a304e957e93caaaee3d309a431cad407df178a0c75bb7d802ee0",
+    "diagrams/functional_dataflow/waveforms/sources/09_irq_ctrl__mask.json": "ed3f3349922bbe63e1b55c8fa7eb3e1ba99adbc737e2d9ff5627c98ca6d646e7",
+    "diagrams/functional_dataflow/waveforms/sources/10_rts_ctrl__ready.json": "c364060592ad98a95ab4458c829602359619eb36d7a700e7ed6e5129f0af3d9c",
+    "diagrams/functional_dataflow/waveforms/sources/10_rts_ctrl__reset.json": "5c15c449ab08b61118043fe76a2799fdb8e646b5663af631e0308bc8899b59b2",
+    "diagrams/functional_dataflow/waveforms/sources/11_sync_2ff__capture.json": "0c1a5d1572cf81ae41641ac031307ecdc782c4e924373b0c7bcbf6e7ff5c0875"
   }
 }

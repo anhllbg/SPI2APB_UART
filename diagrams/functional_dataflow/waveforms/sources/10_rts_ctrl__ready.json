@@ -1,0 +1,52 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "010101010101010101010101"
+    },
+    {
+      "name": "presetn",
+      "wave": "1......................."
+    },
+    {
+      "name": "reset_pending",
+      "wave": "0......................."
+    },
+    {
+      "name": "reset_hold",
+      "wave": "0...........1...0......."
+    },
+    {
+      "name": "rx_dis",
+      "wave": "0.......1...0..........."
+    },
+    {
+      "name": "rx_done",
+      "wave": "0...1...0..............."
+    },
+    {
+      "name": "rts_n",
+      "wave": "0...1...........0......."
+    },
+    {
+      "name": "EVENT",
+      "wave": "6...4...........6.......",
+      "data": [
+        "READY",
+        "BUSY",
+        "READY"
+      ]
+    }
+  ],
+  "head": {
+    "text": "Active-low receive readiness",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

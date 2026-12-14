@@ -1,0 +1,81 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "1010101010101010"
+    },
+    {
+      "name": "rx_sync",
+      "wave": "1..............."
+    },
+    {
+      "name": "rx_phase [3:0]",
+      "wave": "2.2.2.5.2.......",
+      "data": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "name": "rx_idx [2:0]",
+      "wave": "2...............",
+      "data": [
+        "7"
+      ]
+    },
+    {
+      "name": "rx_sample",
+      "wave": "0.....1.0......."
+    },
+    {
+      "name": "rx_state [2:0]",
+      "wave": "8.......3.......",
+      "data": [
+        "STOP",
+        "IDLE"
+      ]
+    },
+    {
+      "name": "rx_shift [7:0]",
+      "wave": "2...............",
+      "data": [
+        "A5"
+      ]
+    },
+    {
+      "name": "rx_parity_bad",
+      "wave": "0..............."
+    },
+    {
+      "name": "rx_second_stop",
+      "wave": "1..............."
+    },
+    {
+      "name": "rx_complete",
+      "wave": "0.....1.0......."
+    },
+    {
+      "name": "EVENT",
+      "wave": "2.....6.2.......",
+      "data": [
+        "-",
+        "DONE",
+        "-"
+      ]
+    }
+  ],
+  "head": {
+    "text": "Final STOP sample and completion",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "0101010101"
+    },
+    {
+      "name": "psel",
+      "wave": "0.1...0..."
+    },
+    {
+      "name": "penable",
+      "wave": "0...1.0..."
+    },
+    {
+      "name": "pwrite",
+      "wave": "0.1...0..."
+    },
+    {
+      "name": "paddr [11:0]",
+      "wave": "2.2.......",
+      "data": [
+        "0",
+        "8"
+      ]
+    },
+    {
+      "name": "pstrb [3:0]",
+      "wave": "2.2.......",
+      "data": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "name": "pwdata [31:0]",
+      "wave": "2.2.......",
+      "data": [
+        "0",
+        "3"
+      ]
+    },
+    {
+      "name": "pready",
+      "wave": "1........."
+    },
+    {
+      "name": "pslverr",
+      "wave": "0........."
+    },
+    {
+      "name": "write_cfg",
+      "wave": "0...1.0..."
+    },
+    {
+      "name": "cfg [6:0]",
+      "wave": "2....2....",
+      "data": [
+        "0",
+        "3"
+      ]
+    },
+    {
+      "name": "EVENT",
+      "wave": "2.4.6.2...",
+      "data": [
+        "-",
+        "SETUP",
+        "WR",
+        "-"
+      ]
+    }
+  ],
+  "head": {
+    "text": "APB CFG write",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

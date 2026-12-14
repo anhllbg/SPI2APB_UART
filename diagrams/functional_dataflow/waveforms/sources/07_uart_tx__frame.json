@@ -1,0 +1,78 @@
+{
+  "signal": [
+    {
+      "name": "tx_data [7:0]",
+      "wave": "2............",
+      "data": [
+        "A5"
+      ]
+    },
+    {
+      "name": "cfg [6:0]",
+      "wave": "2............",
+      "data": [
+        "1F"
+      ]
+    },
+    {
+      "name": "tx_state [2:0]",
+      "wave": "56.......78.3",
+      "data": [
+        "START",
+        "DATA",
+        "PARITY",
+        "STOP",
+        "IDLE"
+      ]
+    },
+    {
+      "name": "tx_idx [2:0]",
+      "wave": "2.2222222....",
+      "data": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "name": "tx_second_stop",
+      "wave": "0..........1."
+    },
+    {
+      "name": "tx_parity",
+      "wave": "01.0..1.0...."
+    },
+    {
+      "name": "tx",
+      "wave": "01010.10101.."
+    },
+    {
+      "name": "tx_done",
+      "wave": "0...........1"
+    },
+    {
+      "name": "EVENT",
+      "wave": "2..........8.",
+      "data": [
+        "-",
+        "STOP2"
+      ]
+    }
+  ],
+  "head": {
+    "text": "TX A5,8 data bits,even parity,2 stop bits",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "160 ns/div =16 ticks/bit | tick=1 | RTL simulation"
+  },
+  "config": {
+    "hscale": 2
+  }
+}

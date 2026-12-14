@@ -2,13 +2,15 @@
 
 Mở [APB_UART_FUNCTIONAL_DATAFLOW.drawio](APB_UART_FUNCTIONAL_DATAFLOW.drawio), gồm **11 trang module** giữ nguyên toàn bộ ID gốc (`functional_tt_um_hust_apb_uart` … `functional_sync_2ff`), đã xác nhận mở và chỉnh sửa trực tiếp trong Draw.io (diagrams.net / VS Code Draw.io Integration). Thư mục `modules/` chứa 11 file đồng bộ theo từng trang; `previews/` chứa ảnh xuất SVG/PNG từ engine Draw.io thực tế (`hediet.vscode-drawio-1.24.0`); `PREVIEW_ALL.png` là ảnh tổng hợp.
 
+Bản14-12-2026 bổ sung **24 waveform đo từ mô phỏng RTL cho11 module**, nhúng SVG trực tiếp vào file chính và tô màu14 state thật. [Xem waveform và mã WaveDrom](waveforms/index.html) · [Cách tái tạo và phạm vi kiểm tra](waveforms/README.md). Đã giữ nguyên các chỉnh sửa căn160 đầu I/O mới nhất, nhận bàn giao và ghép11 chỉnh tuyến bằng cell ID. Không thay kiến trúc bằng generator cũ.
+
 ## Quy ước trình bày (Presentation Redraw — Style-Gate Addendum)
 
 - **Ngôn ngữ & mật độ trong hình:** toàn bộ tên khối/vùng/tín hiệu trong hình dùng tiếng Anh ngắn gọn (tên chức năng hoặc ký hiệu phần cứng chuẩn như `Accumulator`, `Baud Counter`, `Meta FF`, `Output FF`, `MUX`, `+`, `-1`, `==`, `!=`, `AND`, `OR`, `XOR`, `NOT`), **không** đưa bảng cập nhật thanh ghi, đoạn giải thích, số dòng code hay chú thích Việt hóa vào bên trong hình.
-- **Số vùng theo bản chất RTL (tổng 25 vùng hữu ích trên 11 trang):**
-  - **8 module không có FSM (`01`, `02`, `03`, `05`, `06`, `09`, `10`, `11`):** chỉ dùng **2 vùng gọn** — `1. System Context` (khung nét đứt `#2563EB`) và `2. Architecture` (khung nét đứt `#0D9488`). Không ép vùng thứ ba chứa bảng lặp lại.
-  - **3 module có FSM mã hóa thực (`04 spi2apb`, `07 uart_tx`, `08 uart_rx`):** dùng **3 vùng** — `1. System Context`, `2. Architecture` (tách rõ khung nét đứt `DATAPATH` và `CONTROL FSM` với tín hiệu điều khiển/trạng thái trực giao), và `3. State Diagram` (khung nét đứt `#D97706`, oval chỉ ghi tên trạng thái).
-- **Bảng màu & kiểu chữ:** khối nền trắng `#FFFFFF`, nét/dây/chữ đen `#111111`; chỉ khung phân vùng nét đứt có màu; font Arial nhất quán (`>=14px`), dây trực giao gắn terminal thật, vạch chéo kèm độ rộng bit, ký hiệu tam giác clock và vòng đảo reset/preset (`R` / `S`) chuẩn phần cứng.
+- **Bố cục: 36 vùng trên11 trang —25 vùng kiến trúc/trạng thái và11 vùng Waveforms:**
+  - **8 module không có FSM (`01`, `02`, `03`, `05`, `06`, `09`, `10`, `11`):** có **2 vùng kiến trúc gọn** — `1. System Context` (khung nét đứt `#2563EB`) và `2. Architecture` (khung nét đứt `#0D9488`). Có thêm vùng Waveforms riêng; không bịa FSM hoặc bảng trạng thái.
+  - **3 module có FSM mã hóa thực (`04 spi2apb`, `07 uart_tx`, `08 uart_rx`):** có **3 vùng kiến trúc/trạng thái** — `1. System Context`, `2. Architecture` (tách rõ khung nét đứt `DATAPATH` và `CONTROL FSM` với tín hiệu điều khiển/trạng thái trực giao), và `3. State Diagram` (khung nét đứt `#D97706`, oval chỉ ghi tên trạng thái).
+- **Bảng màu & kiểu chữ:** khối nền trắng `#FFFFFF`, nét/dây/chữ đen `#111111`; khung phân vùng nét đứt có màu;14 state thật có nền pastel và waveform có màu sự kiện thống nhất; font Arial nhất quán (`>=14px`), dây trực giao gắn terminal thật, vạch chéo kèm độ rộng bit, ký hiệu tam giác clock và vòng đảo reset/preset (`R` / `S`) chuẩn phần cứng.
 
 ## Đặc tả RTL tóm tắt ngoài hình (đủ 11 module)
 
@@ -29,28 +31,28 @@ Toàn bộ định nghĩa tín hiệu điều khiển dẫn xuất, bảng mã t
    - Kiểm tra lỗi E1–E5 (`rtl/apb_regs.v:40-52`): `TXDATA` xét `pwrite && pstrb[0] && !tx_done`; `RXDATA/STAT` xét `pwrite`; `CTRL` xét `pwrite && !soft_reset && start_cmd && !tx_done`; `CFG` xét `pwrite && pstrb[0] && (!tx_done || rx_busy)`; `BAUD` xét `pwrite && (|pstrb[1:0]) && (!tx_done || rx_busy || baud_next[11:0]==12'd0)`; `IER` = 0; địa chỉ khác = 1.
    - Ưu tiên cập nhật: `reset_hold <= soft_reset` (async rst 0). Các thanh ghi còn lại: `!presetn` (async) > `soft_reset` (sync) > `write_ok` (`Config & TX Regs` dùng `pwdata[7:0]` và `baud_next`) / `read_rx` / `rx_complete` (đồng cạnh `read_rx && rx_complete` tiêu thụ byte cũ và nạp byte mới không overrun; `rx_complete && rx_done && !read_rx` chỉ bật `overrun<=1'b1`).
 5. **`06 baud_timing` (`rtl/baud_timing.v`):**
-   - Cập nhật 14-12-2026: `pclk` và `presetn` nối bằng dây liên tục từ ngõ vào tới cả `Accumulator` và `Baud Counter`; hai chân reset ghi rõ `presetn` và giữ vòng tròn tích cực thấp; chấm đen là nhánh nối, vòng nhảy dây là giao không nối. Giữ nguyên đủ 37 terminal và các đường dữ liệu/điều khiển. [Ảnh hình 6](previews/06_baud_timing.png). Hình 3 và 9 trang còn lại giữ nguyên so với commit `b821b784`.
+   - Cập nhật 14-12-2026: `pclk` và `presetn` nối bằng dây liên tục từ ngõ vào tới cả `Accumulator` và `Baud Counter`; hai chân reset ghi rõ `presetn` và giữ vòng tròn tích cực thấp; chấm đen là nhánh nối, vòng nhảy dây là giao không nối. Giữ nguyên đủ 37 terminal và các đường dữ liệu/điều khiển. [Ảnh hình 6](previews/06_baud_timing.png). Trong đợt sửa riêng hình6 trước đây, hình3 và9 trang còn lại được giữ nguyên; đợt WaveDrom/căn I/O hiện tại áp dụng cho11 trang.
    - `baud_sum[4:0] = {1'b0, baud_acc} + {1'b0, baud[15:12]}`; `baud_limit[11:0] = baud_sum[4] ? baud[11:0] : (baud[11:0]-12'd1)`; `tick = (baud_count == baud_limit)` (enable tổ hợp). Ưu tiên: `!presetn` > `(soft_reset || write_baud)` > `tick` (`count<=0, acc<=baud_sum[3:0]`) > `count<=count+1`.
 6. **`11 sync_2ff` (`rtl/sync_2ff.v`):**
    - 2 FF (`meta`, `dout`) dùng chung `pclk`, async active-low **SET=1** (`!presetn -> 1'b1`), trễ 2 chu kỳ `pclk`.
 
 ### Nhóm 5 module (Agent B vẽ: 3 FSM thật + 2 Non-FSM)
 
-7. **`04 spi2apb` (`rtl/spi2apb.v` — True FSM, 3 vùng):**
+7. **`04 spi2apb` (`rtl/spi2apb.v` — True FSM, 3 vùng kiến trúc/trạng thái + Waveforms):**
    - **1 miền xung nhịp duy nhất `pclk`:** mọi FF (kể cả đồng bộ SPI 7 FF: `cs_meta/cs_sync` reset=1, `sclk_meta/sclk_sync/sclk_prev` và `mosi_meta/mosi_sync` reset=0) đều chạy theo `posedge pclk`; `spi_sclk` là ngõ vào dữ liệu, tạo `sclk_rise = sclk_sync && !sclk_prev` và `sclk_fall = !sclk_sync && sclk_prev`.
    - **FSM APB duy nhất (`bus_state[1:0]`):** `APB_IDLE=2'd0`, `APB_SETUP=2'd1`, `APB_ACCESS=2'd2`; `psel = (bus_state != APB_IDLE)`, `penable = (bus_state == APB_ACCESS)`, `pstrb = pwrite ? 4'hF : 4'h0`.
    - **Định nghĩa điều khiển/mốc khung 56 bit:** `bit_count[5:0]` bão hòa tại `6'd56`; `command_bits[7:0]` dịch khi `bit_count < 8` (`command_bits[7]` vào `unused_command_bit`); tại `bit_count == 7` dùng giá trị trước cạnh `command_bits[6:0]` chốt `pwrite <= command_bits[6]`, `paddr <= {6'd0, command_bits[2:0], mosi_sync, 2'b00}`, `cmd_error <= |command_bits[5:3]`, `rd_valid = !command_bits[6] && !(|command_bits[5:3])`; `pwdata[31:0]` dịch khi `16 <= bit_count < 48 && pwrite`; `response_index[4:0] = 5'd31 - bit_count[4:0] + 5'd16`; `miso_bit` chốt tại `sclk_fall` (`16..47: !cmd_error && !pwrite && response[response_index]`, `54: cmd_error`, `55: apb_error`, khác: `0`); `spi_miso = !cs_sync && miso_bit`.
    - **Ưu tiên ghi đè sau `case(bus_state)`:** `rd_launch = !cs_sync && sclk_rise && bit_count==7 && rd_valid`; `wr_launch = !cs_sync && sclk_rise && bit_count==47 && pwrite && !cmd_error`; `apb_launch = rd_launch || wr_launch` ghi đè `bus_state <= APB_SETUP` từ mọi trạng thái (kể cả `default 2'd3` chỉ về `APB_IDLE` khi `!apb_launch`); khi `cs_sync=1`, xóa `bit_count`, `cmd_error`, `apb_error`, `response`, `miso_bit` (ghi đè cập nhật `APB_ACCESS` cùng cạnh nhưng không xóa `bus_state`/`pwrite`/`paddr`/`pwdata`/`command_bits`).
-8. **`07 uart_tx` (`rtl/uart_tx.v` — True FSM, 3 vùng):**
+8. **`07 uart_tx` (`rtl/uart_tx.v` — True FSM, 3 vùng kiến trúc/trạng thái + Waveforms):**
    - **Mã trạng thái (`tx_state[2:0]`):** `IDLE=0`, `WAIT_CTS=1`, `START=2`, `DATA=3`, `PARITY=4`, `STOP=5`; `tx_done = (tx_state == IDLE)` (tổ hợp).
    - **Không thêm chu kỳ / không thêm thanh ghi `data_q`/`cfg_q`:** `last_bit[2:0] = 3'd4 + {1'b0, cfg[1:0]}`; `cfg[6]` nối `unused_cfg`; `tx` là 1 FF (async SET=1 và `soft_reset -> 1`) chọn trực tiếp qua `TX MUX` (`0` ở `WAIT_CTS->START`, `tx_data[0]` ở `START->DATA`, `tx_data[tx_idx+1]` trong `DATA`, `tx_parity` ở `DATA->PARITY`, `1` ở `STOP/reset`, giữ `tx` khi chưa tới `tick && tx_phase==15`).
    - **Ưu tiên & phục hồi default:** `!presetn` (async) > `soft_reset` (sync) > `IDLE/WAIT_CTS/tick`. Trong `START/DATA/PARITY/STOP`, `tx_phase[3:0]` tăng mỗi `tick` (16 tick/bit); nhánh `default (6,7) -> IDLE` **chỉ chạy khi `tick && tx_phase==4'd15`**.
-9. **`08 uart_rx` (`rtl/uart_rx.v` — True FSM, 3 vùng):**
+9. **`08 uart_rx` (`rtl/uart_rx.v` — True FSM, 3 vùng kiến trúc/trạng thái + Waveforms):**
    - **Mã trạng thái (`rx_state[2:0]`):** `IDLE=0`, `START=2`, `DATA=3`, `PARITY=4`, `STOP=5` (không dùng mã `1`); `rx_busy = (rx_state!=IDLE && rx_state!=START)`; `rx_sample = tick && (rx_phase==4'd7)` (lấy mẫu đơn); `rx_complete = rx_sample && (rx_state==STOP) && (!cfg[2] || rx_second_stop)`; `rx_frame_bad = rx_stop_bad || !rx_sync` (tổ hợp chốt cùng cạnh `rx_complete` vào `apb_regs`); `cfg[5]` nối `unused_cfg`.
    - **Ưu tiên & phục hồi default:** `!presetn` (async, `rx_prev<=1`, còn lại `0`) > `soft_reset` (sync) > `abrt = write_cfg || write_baud` (ngay tại `pclk`, không chờ `tick`: `rx_state<=IDLE`, `rx_prev<=rx_sync`) > `tick` (`rx_prev<=rx_sync`; false start tại `START & rx_sample & rx_sync -> IDLE`; `DATA` ghi chỉ mục `rx_shift[rx_idx] <= rx_sync`; `default (1,6,7) -> IDLE` **chỉ chạy khi `!abrt && rx_sample`**).
-10. **`09 irq_ctrl` (`rtl/irq_ctrl.v` — Non-FSM, 2 vùng):**
+10. **`09 irq_ctrl` (`rtl/irq_ctrl.v` — Non-FSM, 2 vùng kiến trúc + Waveforms):**
     - 1 FF `irq` (độ trễ đăng ký 1 chu kỳ `pclk`): `!presetn` (async) > `soft_reset` (sync) -> `1'b0`; bình thường `irq <= (ier[0] && tx_done) || (ier[1] && rx_done) || (ier[2] && (parity_err || frame_err || overrun))`.
-11. **`10 rts_ctrl` (`rtl/rts_ctrl.v` — Non-FSM, 2 vùng):**
+11. **`10 rts_ctrl` (`rtl/rts_ctrl.v` — Non-FSM, 2 vùng kiến trúc + Waveforms):**
     - 1 FF `reset_pending` (async active-low **SET=1** khi `!presetn`, xóa về `1'b0` ở `posedge pclk` đầu tiên theo SI-09) kết hợp cổng OR 5 ngõ vào tổ hợp: `rts_n = !presetn || reset_pending || reset_hold || rx_dis || rx_done` (tích cực thấp = sẵn sàng nhận).
 
 ## Điều khiển dẫn xuất và quy ước ngoài hình
@@ -123,7 +125,7 @@ Các biểu thức dùng giá trị RTL trước cạnh `pclk`. Reset/preset b�
 
 Trong State Diagram, `pha`, `idx`, `par`, `2stop`, `last` rút gọn lần lượt các net `tx_phase`/`rx_phase`, `tx_idx`/`rx_idx`, `tx_parity`/`rx_parity`, `tx_second_stop`/`rx_second_stop`, `last_bit`; `d` là `tx_data`, `shift` là `rx_shift`, `par_bad` là `rx_parity_bad`, `stop_bad` là `rx_stop_bad`. Đây là nhãn trình bày theo từng vùng, không phải thanh ghi hoặc net RTL mới. State giữ nguyên khi chưa có guard chuyển trạng thái, kể cả trong các tick chưa đến mẫu/biên bit.
 
-## Trạng thái tiến độ & giới hạn đối chiếu
+## Hồ sơ lịch sử đợt vẽ lại13-12-2026
 
 - **Trạng thái:** `DONE` — 11 trang /25 vùng đã vẽ lại, đồng bộ và kiểm tra cuối đạt (13/12/2026).
 - **SHA256 file chính:** `abcb8269095abd20e7acb9912e318faf5302b8a31f271c2b7cf7eae3d96a2a37`.
@@ -132,3 +134,7 @@ Trong State Diagram, `pha`, `idx`, `par`, `2stop`, `last` rút gọn lần lư�
 - RTL11 file giữ nguyên hash. Khác biệt Specs1.1/RTL giữ theo nguồn: E3 TXDATA xét `pstrb[0]`, RTS có `reset_pending`, MISO chặn theo `cs_sync`, RX lấy mẫu đơn phase7; chưa có toàn văn Specs1.2. Không tuyên bố đạt mọi specs.
 
 - Kiểm tra cuối:11/11 module đồng bộ;25/25 vùng xem riêng;0 lỗi net/geometry/glyph-wire/đè đoạn khác net;11/11 graph Draw.io bật chỉnh sửa. Thử dịch khối20 đơn vị làm nhãn tín hiệu đi theo đúng20 đơn vị, sau đó trả model XML về nguyên trạng.512 tổ hợp phase TX khớp nhánh cập nhật nguồn; đây là kiểm tra biểu thức sơ đồ, không phải mô phỏng RTL.
+
+## Kiểm tra bản WaveDrom14-12-2026
+
+**DONE:**11 trang /36 vùng,24 waveform đo từ Icarus và14 state có màu; SVG/PNG và module copies đã đồng bộ. Hash file chính: `4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a`. Các phương trình baud/RX/MISO/IRQ, ưu tiên FSM SPI và khoảng TX16 tick đã được kiểm tra từ VCD. Rà soát I/O độc lập xác nhận đủ160 đầu tín hiệu, đúng nguồn/đích/rộng và không còn lỗi hành lang clock/reset đã phát hiện.11 file RTL không thay đổi; giới hạn specs và phạm vi mô phỏng có chủ đích vẫn giữ nguyên.

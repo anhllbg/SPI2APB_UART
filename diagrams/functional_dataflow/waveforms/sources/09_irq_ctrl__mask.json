@@ -1,0 +1,56 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "0101010101010101010101"
+    },
+    {
+      "name": "soft_reset",
+      "wave": "0.........1.0........."
+    },
+    {
+      "name": "ier [2:0]",
+      "wave": "2.....2.....2.........",
+      "data": [
+        "0",
+        "1",
+        "4"
+      ]
+    },
+    {
+      "name": "tx_done",
+      "wave": "0.1.........0........."
+    },
+    {
+      "name": "frame_err",
+      "wave": "0...........1...0....."
+    },
+    {
+      "name": "irq",
+      "wave": "0......1...0.1...0...."
+    },
+    {
+      "name": "EVENT",
+      "wave": "2......6..9.26...2....",
+      "data": [
+        "-",
+        "IRQ",
+        "SRST",
+        "-",
+        "IRQ",
+        "-"
+      ]
+    }
+  ],
+  "head": {
+    "text": "Registered IRQ and soft reset",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

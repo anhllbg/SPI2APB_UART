@@ -1,0 +1,39 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "01010101010101"
+    },
+    {
+      "name": "presetn",
+      "wave": "0.....1......."
+    },
+    {
+      "name": "reset_pending",
+      "wave": "1......0......"
+    },
+    {
+      "name": "rts_n",
+      "wave": "1......0......"
+    },
+    {
+      "name": "EVENT",
+      "wave": "9.....2.......",
+      "data": [
+        "RST",
+        "-"
+      ]
+    }
+  ],
+  "head": {
+    "text": "Reset recovery",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

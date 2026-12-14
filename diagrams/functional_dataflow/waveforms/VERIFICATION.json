@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "clock_ns": 10,
+  "scenarios_passed": true,
+  "properties_checked": {
+    "baud_combinational": 1904,
+    "rx_sample_complete": 1904,
+    "miso_gate": 1907,
+    "sync_pipeline": 1904,
+    "irq_priority": 1904,
+    "spi_fsm_priority": 1904
+  },
+  "tx_index_intervals_ns": [
+    160.0,
+    160.0,
+    160.0,
+    160.0,
+    160.0,
+    160.0
+  ],
+  "waveforms": 24,
+  "modules": 11,
+  "rtl_files_unchanged": 11,
+  "observed_states": {
+    "u_tx": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "u_rx": [
+      0,
+      2,
+      3,
+      4,
+      5
+    ],
+    "u_spi": [
+      0,
+      1,
+      2
+    ]
+  },
+  "scope": "Deterministic functional RTL scenarios and timing/source/render checks; no formal proof, synthesis, STA or analog metastability simulation."
+}

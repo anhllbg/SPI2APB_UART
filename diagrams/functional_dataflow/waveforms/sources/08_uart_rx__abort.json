@@ -1,0 +1,57 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "01010101010101"
+    },
+    {
+      "name": "tick",
+      "wave": "1.....0......."
+    },
+    {
+      "name": "rx_sync",
+      "wave": "1.0.....1....."
+    },
+    {
+      "name": "write_cfg",
+      "wave": "0.....1.0....."
+    },
+    {
+      "name": "write_baud",
+      "wave": "0............."
+    },
+    {
+      "name": "rx_state [2:0]",
+      "wave": "3..5...3......",
+      "data": [
+        "IDLE",
+        "START",
+        "IDLE"
+      ]
+    },
+    {
+      "name": "rx_prev",
+      "wave": "1..0.........."
+    },
+    {
+      "name": "EVENT",
+      "wave": "2.....9.2.....",
+      "data": [
+        "-",
+        "ABRT",
+        "-"
+      ]
+    }
+  ],
+  "head": {
+    "text": "Configuration write aborts without tick",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

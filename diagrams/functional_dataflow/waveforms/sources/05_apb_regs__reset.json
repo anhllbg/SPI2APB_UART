@@ -1,0 +1,81 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "0101010101"
+    },
+    {
+      "name": "psel",
+      "wave": "0.1...0..."
+    },
+    {
+      "name": "penable",
+      "wave": "0...1.0..."
+    },
+    {
+      "name": "paddr [11:0]",
+      "wave": "2.2.......",
+      "data": [
+        "4",
+        "C"
+      ]
+    },
+    {
+      "name": "pstrb [3:0]",
+      "wave": "2.2.......",
+      "data": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "pwdata [31:0]",
+      "wave": "2.2.......",
+      "data": [
+        "3",
+        "100"
+      ]
+    },
+    {
+      "name": "soft_reset",
+      "wave": "0...10...."
+    },
+    {
+      "name": "reset_hold",
+      "wave": "0....1.0.."
+    },
+    {
+      "name": "cfg [6:0]",
+      "wave": "2....2....",
+      "data": [
+        "3",
+        "0"
+      ]
+    },
+    {
+      "name": "rx_done",
+      "wave": "1....0...."
+    },
+    {
+      "name": "EVENT",
+      "wave": "2...94.2..",
+      "data": [
+        "-",
+        "SRST",
+        "HOLD",
+        "-"
+      ]
+    }
+  ],
+  "head": {
+    "text": "Soft reset and reset_hold",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

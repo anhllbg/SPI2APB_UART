@@ -1,0 +1,85 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "010101010101010101"
+    },
+    {
+      "name": "psel",
+      "wave": "0.........1...0..."
+    },
+    {
+      "name": "penable",
+      "wave": "0...........1.0..."
+    },
+    {
+      "name": "rx_complete",
+      "wave": "0.1.0.1.0...1.0..."
+    },
+    {
+      "name": "rx_shift [7:0]",
+      "wave": "2.2...2.....2.....",
+      "data": [
+        "0",
+        "3C",
+        "55",
+        "A5"
+      ]
+    },
+    {
+      "name": "prdata [31:0]",
+      "wave": "2...........222...",
+      "data": [
+        "0",
+        "3C",
+        "A5",
+        "0"
+      ]
+    },
+    {
+      "name": "read_rx",
+      "wave": "0...........1.0..."
+    },
+    {
+      "name": "rx_data [7:0]",
+      "wave": "2..2.........2....",
+      "data": [
+        "0",
+        "3C",
+        "A5"
+      ]
+    },
+    {
+      "name": "rx_done",
+      "wave": "0..1.............."
+    },
+    {
+      "name": "overrun",
+      "wave": "0......1.....0...."
+    },
+    {
+      "name": "EVENT",
+      "wave": "2.5.2.59....6.2...",
+      "data": [
+        "-",
+        "RX",
+        "-",
+        "RX",
+        "OVR",
+        "RD+RX",
+        "-"
+      ]
+    }
+  ],
+  "head": {
+    "text": "Overrun and simultaneous RXDATA read/receive",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

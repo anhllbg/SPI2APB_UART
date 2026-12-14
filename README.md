@@ -24,11 +24,12 @@ Nhánh `main` của repository này hợp nhất không mất lịch sử từ h
 
 - [Sơ đồ draw.io chính](diagrams/functional_dataflow/APB_UART_FUNCTIONAL_DATAFLOW.drawio): 11 trang module, mở và chỉnh sửa trực tiếp bằng Draw.io Integration trong VS Code hoặc diagrams.net.
 - [Ảnh xem trước](diagrams/functional_dataflow/previews/) và [hướng dẫn sơ đồ](diagrams/functional_dataflow/README.md).
+- [24 waveform WaveDrom đo từ RTL](diagrams/functional_dataflow/waveforms/index.html), [mã nguồn và lệnh tái tạo](diagrams/functional_dataflow/waveforms/README.md); FSM dùng màu pastel thống nhất.
 - [Đối chiếu specs và RTL](diagrams/architecture_viterbi/DOI_CHIEU_SPECS_VA_RTL.md).
 
 `tt_um_hust_apb_uart` tích hợp `spi2apb` và `apb_uart_core`. Các bản trong `diagrams/architecture_viterbi/` và `diagrams/RTL_FUNCTIONAL_ARCHITECTURE.drawio` là tài liệu tham khảo lịch sử; file trong `diagrams/functional_dataflow/` ở trên là sơ đồ chính.
 
-Đã vẽ lại **11 trang /25 vùng** theo dạng trình bày phần cứng: tên khối tiếng Anh, tách `DATAPATH`/`CONTROL FSM` ở3 module có FSM, giữ11 ID trang và RTL. Hai worker Orca Antigravity Gemini4NeonHigh cùng thực hiện và review chéo; Codex hoàn tất phần sửa/kiểm tra còn lại sau khi Antigravity hết quota, theo yêu cầu người dùng. [Hồ sơ kiểm tra](diagrams/functional_dataflow/VERIFICATION.json) lưu hash, kiểm tra net/geometry, ảnh25 vùng và khả năng mở/chỉnh sửa Draw.io.
+Đã vẽ lại **11 trang /36 vùng** theo dạng trình bày phần cứng: tên khối tiếng Anh, tách `DATAPATH`/`CONTROL FSM` ở3 module có FSM, giữ11 ID trang và RTL. Hai worker Orca Antigravity Gemini4NeonHigh cùng thực hiện và review chéo; Codex hoàn tất phần sửa/kiểm tra còn lại sau khi Antigravity hết quota, theo yêu cầu người dùng. [Hồ sơ kiểm tra](diagrams/functional_dataflow/VERIFICATION.json) lưu hash, kiểm tra net/geometry, ảnh kiến trúc/trạng thái và waveform và khả năng mở/chỉnh sửa Draw.io.
 
 Kiểm tra sơ đồ không thay thế mô phỏng, formal, synthesis hoặc STA. Chưa có toàn văn Specs 1.2; các điểm E3 `pstrb[0]`, RTS `reset_pending`, MISO theo `cs_sync` và RX lấy mẫu đơn vẫn được ghi rõ theo RTL hiện hành.
 

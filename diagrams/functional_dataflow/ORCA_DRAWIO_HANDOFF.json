@@ -1,13 +1,13 @@
 {
   "task": "APB-UART presentation redraw: English hardware blocks, Datapath/Control FSM separation, direct canonical editing, final verification and authorized private Git update",
   "prepared_date": "2026-12-11",
-  "owner": "Codex; page06 connection clarification complete, no active diagram writer",
+  "owner": "Codex; waveform/FSM/I/O integration accepted, all diagram writes complete",
   "state": "DONE",
   "prompt_state": "READY",
   "worker_dispatches_in_this_task": 13,
   "required_orca_workers": 2,
   "target_drawio": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "target_sha256": "a5f2197089f1f5ea1d5299ed5dd5581c663a4eb6ed29a861b1114c54b80db651",
+  "target_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
   "target_pages": [
     {
       "id": "functional_tt_um_hust_apb_uart",
@@ -88,7 +88,7 @@
     "Agent B:partial closure before quota, confirmed stopped via Orca",
     "Codex:user-authorized takeover, final corrections, source/render verification and private Git publication"
   ],
-  "next_action": "No diagram work remains. Git records the authorized private origin/main publication.",
+  "next_action": "No diagram work remains. Authorized private origin/main publication is recorded by Git.",
   "repository": {
     "branch": "main",
     "path": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART",
@@ -570,5 +570,155 @@
     "input_sha256": "a807bfd6cf745bd12dab93e203e0c8ca9a541ff587a7fb1cb70b8310c02d99bb",
     "output_sha256": "a5f2197089f1f5ea1d5299ed5dd5581c663a4eb6ed29a861b1114c54b80db651",
     "changes": "Only2 R->presetn pin labels and their text-box widths; all wires, terminals, symbols, page IDs, other10 pages and RTL unchanged."
+  },
+  "waveform_completion": {
+    "date": "2026-12-14",
+    "status": "DONE",
+    "base_revision": "66dea3a2ef21c8e40ce26d9471e0e526037efa7e",
+    "preserved_user_layout_sha256": "826d0ff7410f55a21498b31330342727879f0b7e29e2f9fe33704de2c64124b9",
+    "canonical_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
+    "pages": 11,
+    "total_regions": 36,
+    "waveforms": 24,
+    "colored_state_ovals": 14,
+    "rtl_sha256_unchanged": 11,
+    "io_coordination": {
+      "other_existing_session": "76a75559-18e0-4e9c-b298-6466010c2645",
+      "writer_release_message": "msg_cb4f492b0cc0",
+      "refinement_edges": 11,
+      "aligned_io_leads": 160,
+      "scope": "Existing160 I/O leads retained;11 earlier guarded route refinements plus explicit20px lower power lanes on5 pages; later regions translated intact. Final independent read-only source/visual review PASS.",
+      "final_readonly_review": {
+        "status": "REVIEW_PASS",
+        "canonical_sha256": "4a9d250e169d887e013313ace0ee227d062431ac91310790320a8c04fc14098a",
+        "workspace_writes": 0,
+        "prior_combined_review_sha256": "cffddcbfca0c76af776f0394254e252b7cdd87683a65d1f087f7e383f041ad1a",
+        "pages": [
+          {
+            "page": "01 tt_um_hust_apb_uart",
+            "io_leads": 10,
+            "original_terminals": 71,
+            "preservation": "PASS"
+          },
+          {
+            "page": "02 apb_uart",
+            "io_leads": 18,
+            "original_terminals": 53,
+            "preservation": "PASS"
+          },
+          {
+            "page": "03 apb_uart_core",
+            "io_leads": 21,
+            "original_terminals": 119,
+            "preservation": "PASS"
+          },
+          {
+            "page": "04 spi2apb",
+            "io_leads": 17,
+            "original_terminals": 121,
+            "preservation": "PASS"
+          },
+          {
+            "page": "05 apb_regs",
+            "io_leads": 25,
+            "original_terminals": 124,
+            "preservation": "PASS"
+          },
+          {
+            "page": "06 baud_timing",
+            "io_leads": 9,
+            "original_terminals": 37,
+            "preservation": "PASS"
+          },
+          {
+            "page": "07 uart_tx",
+            "io_leads": 14,
+            "original_terminals": 92,
+            "preservation": "PASS"
+          },
+          {
+            "page": "08 uart_rx",
+            "io_leads": 20,
+            "original_terminals": 122,
+            "preservation": "PASS"
+          },
+          {
+            "page": "09 irq_ctrl",
+            "io_leads": 12,
+            "original_terminals": 43,
+            "preservation": "PASS"
+          },
+          {
+            "page": "10 rts_ctrl",
+            "io_leads": 8,
+            "original_terminals": 22,
+            "preservation": "PASS"
+          },
+          {
+            "page": "11 sync_2ff",
+            "io_leads": 6,
+            "original_terminals": 14,
+            "preservation": "PASS"
+          }
+        ],
+        "corridors": [
+          {
+            "page": "05 apb_regs",
+            "pclk_lane_y": 796.0,
+            "presetn_lane_y": 816.0,
+            "separation_px": 20,
+            "overview_growth_px": 4,
+            "frame_bottom_margin_px": 14.0,
+            "orthogonal_and_no_block_transit": true
+          },
+          {
+            "page": "07 uart_tx",
+            "pclk_lane_y": 440.0,
+            "presetn_lane_y": 460.0,
+            "separation_px": 20,
+            "overview_growth_px": 16,
+            "frame_bottom_margin_px": 12.0,
+            "orthogonal_and_no_block_transit": true
+          },
+          {
+            "page": "08 uart_rx",
+            "pclk_lane_y": 460.0,
+            "presetn_lane_y": 480.0,
+            "separation_px": 20,
+            "overview_growth_px": 16,
+            "frame_bottom_margin_px": 12.0,
+            "orthogonal_and_no_block_transit": true
+          },
+          {
+            "page": "09 irq_ctrl",
+            "pclk_lane_y": 432.0,
+            "presetn_lane_y": 452.0,
+            "separation_px": 20,
+            "overview_growth_px": 8,
+            "frame_bottom_margin_px": 12.0,
+            "orthogonal_and_no_block_transit": true
+          },
+          {
+            "page": "11 sync_2ff",
+            "pclk_lane_y": 356.0,
+            "presetn_lane_y": 376.0,
+            "separation_px": 20,
+            "overview_growth_px": 12,
+            "frame_bottom_margin_px": 12.0,
+            "orthogonal_and_no_block_transit": true
+          }
+        ],
+        "io_leads": 160,
+        "end_caps_remaining": 0,
+        "rtl_hashes_unchanged": 11,
+        "module_sync": "11/11",
+        "all_original_terminal_net_width_direction_and_state_semantics_preserved": true,
+        "visual_review": "Fresh real Draw.io overview crops05/07/08/09/11 inspected at readable scale. Both power leads are now simple lower orthogonal lanes,20px apart, with readable names and no detours over reference blocks, crossings through data wires, cap marks, clipping or label collisions. Previously passed other I/O/source/width/page03 shared-label checks remain preserved by exact cell/translation comparison.",
+        "scope": "Bounded I/O/source/terminal/width and5 power corridor re-review only. Waveform and colored FSM acceptance belongs to the other coordinator. No simulation/formal/synthesis/STA run.",
+        "command": "python final_io_recheck.py",
+        "exit_status": 0,
+        "tool": "Python3.14.7; observed official Draw.io1.24.0 exports"
+      }
+    }
   }
 }

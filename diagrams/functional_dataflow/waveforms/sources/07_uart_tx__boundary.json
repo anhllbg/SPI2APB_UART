@@ -1,0 +1,70 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "0101010101010101"
+    },
+    {
+      "name": "tick",
+      "wave": "1..............."
+    },
+    {
+      "name": "tx_phase [3:0]",
+      "wave": "22.2.5.2.2.2.2.2",
+      "data": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "name": "tx_idx [2:0]",
+      "wave": "2...............",
+      "data": [
+        "0"
+      ]
+    },
+    {
+      "name": "tx_state [2:0]",
+      "wave": "5......6........",
+      "data": [
+        "START",
+        "DATA"
+      ]
+    },
+    {
+      "name": "tx_parity",
+      "wave": "0......1........"
+    },
+    {
+      "name": "tx",
+      "wave": "0......1........"
+    },
+    {
+      "name": "EVENT",
+      "wave": "2....5.6........",
+      "data": [
+        "-",
+        "P15",
+        "DATA"
+      ]
+    }
+  ],
+  "head": {
+    "text": "One bit =16 ticks; phase15 boundary",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}
