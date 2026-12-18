@@ -2,7 +2,7 @@
 
 Mở [APB_UART_FUNCTIONAL_DATAFLOW.drawio](APB_UART_FUNCTIONAL_DATAFLOW.drawio), gồm **12 trang: `00 System Context` và11 trang module**. Các trang module giữ nguyên toàn bộ ID gốc (`functional_tt_um_hust_apb_uart` … `functional_sync_2ff`), đã xác nhận mở và chỉnh sửa trực tiếp trong Draw.io (diagrams.net / VS Code Draw.io Integration). Thư mục `modules/` chứa 11 file đồng bộ theo từng trang; `previews/` chứa ảnh xuất SVG/PNG từ engine Draw.io thực tế (`hediet.vscode-drawio-1.24.0`); `PREVIEW_ALL.png` là ảnh tổng hợp.
 
-Bản cập nhật waveform gồm **40 giản đồ từ mô phỏng RTL cho 11 module**, nhúng SVG trực tiếp vào file chính và tô màu14 state thật. [Xem waveform và mã WaveDrom](waveforms/index.html) · [Cách tái tạo và phạm vi kiểm tra](waveforms/README.md). Đã giữ nguyên các chỉnh sửa căn160 đầu I/O mới nhất, nhận bàn giao và ghép11 chỉnh tuyến bằng cell ID. Không thay kiến trúc bằng generator cũ.
+Bộ sơ đồ gồm **40 giản đồ thời gian từ mô phỏng RTL cho 11 module**. File chính nhúng trực tiếp các hình SVG và dùng màu để phân biệt 14 trạng thái. [Xem waveform và mã WaveDrom](waveforms/index.html) · [Dữ liệu mô phỏng và phạm vi kiểm tra](waveforms/README.md).
 
 ## Quy ước trình bày (Presentation Redraw — Style-Gate Addendum)
 

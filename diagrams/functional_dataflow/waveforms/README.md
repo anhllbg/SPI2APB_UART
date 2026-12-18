@@ -24,18 +24,11 @@ Hai phép thử tích hợp tại top dùng cùng dữ liệu 0x53. Phép phát 
 
 Cửa sổ SPI read cố ý đặt `pready=0` rồi cho hoàn tất với `pslverr=1` để thể hiện wait và lỗi APB; cửa sổ SPI write minh họa giao dịch bình thường. UART dùng `cfg=0x1F`, dữ liệu `0xA5`, `tick=1` cho các unit TX/RX; wrapper/core dùng cấu hình8N1 và baud nguyên1. Đây là các kích thích kiểm tra riêng từng khối, không phải cùng một phiên UART chạy xuyên toàn bộ11 instance.
 
-## Tái tạo
+## Xem và đối chiếu kết quả
 
-Trong thư mục này, dùng Node20+, Python3, Icarus12 (native hoặc WSL trên Windows):
+Mở [index.html](index.html) để xem 40 waveform đã xuất. Mỗi hình có mã WaveJSON trong [sources/](sources/) và hai bản SVG, PNG trong [renders/](renders/). Có thể xem trực tiếp các tệp này mà không cần cài Python.
 
-```sh
-npm ci --ignore-scripts
-python run.py
-```
-
-`run.py` chỉ dùng `../../../rtl/*.v`; không dùng bản `src/` hoặc RTL tham khảo. Nó biên dịch `tb_timing.sv`, chạy mô phỏng, xuất VCD vào `.build/` (không commit), tạo WaveJSON, render bằng WaveDrom3.11.1 và resvg2.6.2, rồi kiểm tra các phương trình/thời điểm độc lập trong `verify.py`. Phiên bản dependency khóa trong `package-lock.json`. Mỗi giá trị và thời điểm lấy mẫu được lưu trong [manifest.json](manifest.json); kết quả trong [VERIFICATION.json](VERIFICATION.json).
-
-`python integrate_drawio.py` là bước **riêng**, chỉ cập nhật vùng WaveDrom do script sở hữu và giữ nguyên 14 state có sẵn. Nó giữ nguyên các cell kiến trúc, dây, vị trí và ID trang hiện có. Sau đó đồng bộ các trang trong modules/, xuất lại previews/ bằng Draw.io và chạy `python verify_drawio.py`. Không chạy các generator kiến trúc cũ.
+[manifest.json](manifest.json) lưu dữ liệu và mốc lấy mẫu từ lần mô phỏng với [tb_timing.sv](tb_timing.sv) và [RTL tham chiếu](../../../rtl/). [VERIFICATION.json](VERIFICATION.json) ghi kết quả kiểm tra của lần chạy đó. Các script Python tạo và kiểm tra waveform được giữ cục bộ.
 
 Đây là các tình huống mô phỏng chức năng có chủ đích, không phải toàn bộ testplan, formal, synthesis, STA, mô phỏng metastability hoặc signoff mọi cấu hình UART. Không thêm FSM cho8 wrapper/module không có FSM riêng. Các điểm Spec1.1/RTL và việc thiếu toàn văn Spec1.2 tiếp tục được ghi trong README/VERIFICATION của bộ sơ đồ.
 
