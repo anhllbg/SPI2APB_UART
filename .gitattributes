@@ -1,3 +1,9 @@
 # Preserve reviewed draw.io bytes and SHA256 across Git checkouts.
 /diagrams/functional_dataflow/*.drawio -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /diagrams/functional_dataflow/modules/*.drawio -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/diagrams/functional_dataflow/waveforms/index.html linguist-documentation
+/fpga/sim/run.do linguist-language=Tcl
+/flow/sensitivity/run.sh text eol=lf
+# Tool exports from write_sdc. Keep hand-written constraints in the language totals.
+/flow/pre_layout/wrapper.sdc linguist-generated
+/layout/sdc/tt_um_hust_apb_uart.sdc text eol=lf linguist-generated

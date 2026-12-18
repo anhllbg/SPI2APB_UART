@@ -28,7 +28,13 @@ Cửa sổ SPI read cố ý đặt `pready=0` rồi cho hoàn tất với `pslve
 
 Mở [index.html](index.html) để xem 40 waveform đã xuất. Mỗi hình có mã WaveJSON trong [sources/](sources/) và hai bản SVG, PNG trong [renders/](renders/). Có thể xem trực tiếp các tệp này mà không cần cài Python.
 
-[manifest.json](manifest.json) lưu dữ liệu và mốc lấy mẫu từ lần mô phỏng với [tb_timing.sv](tb_timing.sv) và [RTL tham chiếu](../../../rtl/). [VERIFICATION.json](VERIFICATION.json) ghi kết quả kiểm tra của lần chạy đó. Các script Python tạo và kiểm tra waveform được giữ cục bộ.
+[manifest.json](manifest.json) và [VERIFICATION.json](VERIFICATION.json) lưu dữ liệu và kết quả kiểm tra của lần mô phỏng gốc với `tb_timing.sv`. [Testbench Verilog hiện tại](tb_timing.v) dùng cùng [RTL tham chiếu](../../../rtl/). Các công cụ dựng hình được giữ cục bộ. Để tạo lại VCD bằng Icarus Verilog với cùng chế độ mô phỏng, chạy từ thư mục gốc của dự án trên Linux hoặc WSL.
+
+```sh
+mkdir -p build
+iverilog -g2012 -s tb -o build/timing.vvp diagrams/functional_dataflow/waveforms/tb_timing.v rtl/*.v
+(cd build && vvp timing.vvp)
+```
 
 Đây là các tình huống mô phỏng chức năng có chủ đích, không phải toàn bộ testplan, formal, synthesis, STA, mô phỏng metastability hoặc signoff mọi cấu hình UART. Không thêm FSM cho8 wrapper/module không có FSM riêng. Các điểm Spec1.1/RTL và việc thiếu toàn văn Spec1.2 tiếp tục được ghi trong README/VERIFICATION của bộ sơ đồ.
 

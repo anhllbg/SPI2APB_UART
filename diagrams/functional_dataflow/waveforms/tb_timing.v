@@ -4,9 +4,10 @@ module tb;
   always #5 clk=~clk;
   reg rst=1;
   task step(input integer n); repeat(n) begin @(negedge clk); #1; end endtask
-  task mark(input string s); $display("MARK %s %0t",s,$time); endtask
-  task check(input reg ok,input string what);
-    if(ok!==1'b1) $fatal(1,"CHECK FAILED: %s",what);
+  // Packed text arguments keep the same markers in Verilog-2005.
+  task mark(input [8*64-1:0] s); $display("MARK %0s %0t",s,$time); endtask
+  task check(input reg ok,input [8*128-1:0] what);
+    if(ok!==1'b1) $fatal(1,"CHECK FAILED: %0s",what);
   endtask
 
   reg din=1;
@@ -37,8 +38,10 @@ module tb;
     .rx_parity_bad(r_parity),.rx_frame_bad(r_frame),.tx_data(),.cfg(),.baud(),.ier(),
     .rx_done(),.parity_err(),.frame_err(),.overrun(),.soft_reset(),.start_tx(),.write_cfg(),.write_baud(),.reset_hold());
   task reg_write(input [11:0] addr,input [31:0] data,input [3:0] strb);
-    r_addr=addr;r_data=data;r_strb=strb;r_write=1;r_sel=1;r_enable=0;step(1);
-    r_enable=1;step(1);r_sel=0;r_enable=0;r_write=0;step(1);
+    begin
+      r_addr=addr;r_data=data;r_strb=strb;r_write=1;r_sel=1;r_enable=0;step(1);
+      r_enable=1;step(1);r_sel=0;r_enable=0;r_write=0;step(1);
+    end
   endtask
 
   reg c_sel=0,c_enable=0,c_write=0;reg [11:0] c_addr=0;
@@ -50,8 +53,10 @@ module tb;
     .paddr(c_addr),.pstrb(c_strb),.pwdata(c_data),.pready(),.pslverr(),.prdata(),
     .rx(c_rx),.cts_n(c_cts),.tx(),.rts_n(),.irq());
   task core_write(input [11:0] addr,input [31:0] data);
-    c_addr=addr;c_data=data;c_strb=4'hf;c_write=1;c_sel=1;c_enable=0;step(1);
-    c_enable=1;step(1);c_sel=0;c_enable=0;c_write=0;step(1);
+    begin
+      c_addr=addr;c_data=data;c_strb=4'hf;c_write=1;c_sel=1;c_enable=0;step(1);
+      c_enable=1;step(1);c_sel=0;c_enable=0;c_write=0;step(1);
+    end
   endtask
   reg cs=1,sclk=0,mosi=0;reg ready=1,slverr=0;reg [31:0] prdata=32'h0000900d;
   spi2apb u_spi(.pclk(clk),.presetn(rst),.spi_cs_n(cs),.spi_sclk(sclk),.spi_mosi(mosi),
@@ -59,7 +64,7 @@ module tb;
   reg tt_rx=1; reg [31:0] readback; reg [1:0] status;
   wire [7:0] ui={3'b0,mosi,sclk,cs,1'b0,tt_rx};
   tt_um_hust_apb_uart u_tt(.ui_in(ui),.uo_out(),.uio_in(8'b0),.uio_out(),.uio_oe(),.ena(1'b1),.clk(clk),.rst_n(rst));
-  task spi_frame(input [7:0] cmd,input [31:0] data,input string label);
+  task spi_frame(input [7:0] cmd,input [31:0] data,input [8*32-1:0] label);
     reg [55:0] request; integer i;
     begin
       mark(label); request={cmd,8'h00,data,8'h00};cs=0;sclk=0;step(4);

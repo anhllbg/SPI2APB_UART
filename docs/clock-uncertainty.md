@@ -1,6 +1,6 @@
 # Độ nhạy của slack theo ràng buộc SDC
 
-Giữ nguyên layout, netlist và SPEF của sta_16. Mỗi thử nghiệm thay đổi một lệnh trên bản sao [SDC gốc](../flow/sensitivity/baseline.sdc). Đơn vị trong bảng là ns. ΔWS bằng WS thử nghiệm trừ WS gốc cùng corner.
+Giữ nguyên layout, netlist và SPEF của sta_16. [Script chạy thử nghiệm](../flow/sensitivity/run.sh) sao chép [SDC gốc](../layout/sdc/tt_um_hust_apb_uart.sdc) vào `build/sensitivity/<scenario>/`. Kịch bản baseline giữ nguyên SDC. Hai kịch bản còn lại lần lượt bổ sung một lệnh thay đổi setup hoặc hold uncertainty. Đơn vị trong bảng là ns. ΔWS bằng WS thử nghiệm trừ WS gốc cùng corner.
 
 | Corner | Uncertainty | Setup WS | Δ setup | Hold WS | Δ hold |
 |---|---|---:|---:|---:|---:|

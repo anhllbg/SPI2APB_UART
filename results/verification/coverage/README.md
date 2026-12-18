@@ -36,4 +36,4 @@ vcover report -details -code bcesft -du=apb_regs -du=apb_uart -du=apb_uart_core 
 - `compile_rtl.log`, `compile_tb.log`: Log biên dịch `src/` và `tb/` (0 errors, 0 warnings)
 - `coverage_rtl_summary.txt`: Báo cáo tổng hợp code coverage riêng 11 module RTL
 - `coverage_rtl_details.txt`: Báo cáo chi tiết từng dòng/nhánh/FSM/toggle của 11 module RTL
-- `coverage_html/`: Báo cáo HTML tương tác (mở `index.html` trên trình duyệt)
+- [Tải báo cáo HTML tương tác](coverage_html.zip). Giải nén toàn bộ tệp rồi mở `coverage_html/index.html` trong trình duyệt.

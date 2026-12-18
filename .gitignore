@@ -37,6 +37,7 @@ fpga/build_reports/
 
 # Local scratch runs and PowerPoint export drafts (official results live in results/)
 tb/runs/
+/results/verification/coverage/coverage_html/
 docs/PROMPT_PPT_UARTV2.md
 docs/UARTv2_PPT/
 docs/UARTv2_PPT.zip

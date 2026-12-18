@@ -28,7 +28,7 @@ Lần chạy đầy đủ trên Questa Intel Starter 2024.3 dùng seed 12345. T1
 
 Nhóm chạy lại toàn bộ `tb/tb_spec.v` (`T01–T15` và `B01`, `+BONUS +SEED=12345`) trên 11 module RTL chính trong `src/` bằng **Questa Altera Starter FPGA Edition-64 2025.2** có bật `+cover=bcesft`. Lần chạy đạt `TB_SUCCESS` với **582.801 phép so, 0 lỗi, 0 cảnh báo biên dịch** ([log đầy đủ](../../results/verification/coverage/tb_spec_T01-T15_B01_seed12345.log)).
 
-Khi lọc riêng 11 Design Unit RTL trong `src/` (loại trừ mã testbench), tổng độ phủ **Total Coverage By Design Unit đạt `95,15%`** ([tóm tắt](../../results/verification/coverage/coverage_rtl_summary.txt) · [chi tiết](../../results/verification/coverage/coverage_rtl_details.txt) · [HTML](../../results/verification/coverage/coverage_html/index.html)):
+Khi lọc riêng 11 Design Unit RTL trong `src/` (loại trừ mã testbench), tổng độ phủ **Total Coverage By Design Unit đạt `95,15%`** ([tóm tắt](../../results/verification/coverage/coverage_rtl_summary.txt) · [chi tiết](../../results/verification/coverage/coverage_rtl_details.txt) · [HTML tương tác (ZIP)](../../results/verification/coverage/coverage_html.zip)):
 
 | Hạng mục | Bins | Hits | Misses | Tỷ lệ | Ghi chú |
 |---|---:|---:|---:|---:|---|
