@@ -1,0 +1,92 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "0101010101010101010101"
+    },
+    {
+      "name": "bit_count [5:0]",
+      "wave": "2......2..............",
+      "data": [
+        "7",
+        "8"
+      ]
+    },
+    {
+      "name": "paddr [11:0]",
+      "wave": "2......2..............",
+      "data": [
+        "C",
+        "4"
+      ]
+    },
+    {
+      "name": "bus_state [1:0]",
+      "wave": "2......4.5.2..........",
+      "data": [
+        "APB_IDLE",
+        "APB_SETUP",
+        "APB_ACCESS",
+        "APB_IDLE"
+      ]
+    },
+    {
+      "name": "psel",
+      "wave": "0......1...0.........."
+    },
+    {
+      "name": "penable",
+      "wave": "0........1.0.........."
+    },
+    {
+      "name": "pready",
+      "wave": "1....................."
+    },
+    {
+      "name": "pslverr",
+      "wave": "0....................."
+    },
+    {
+      "name": "prdata [31:0]",
+      "wave": "2........6.2..........",
+      "data": [
+        "0",
+        "53",
+        "0"
+      ]
+    },
+    {
+      "name": "response [31:0]",
+      "wave": "2..........6..........",
+      "data": [
+        "0",
+        "53"
+      ]
+    },
+    {
+      "name": "rx_done",
+      "wave": "1..........0.........."
+    },
+    {
+      "name": "EVENT",
+      "wave": "2......4.6.2..........",
+      "data": [
+        "-",
+        "SETUP",
+        "RD",
+        "-"
+      ]
+    }
+  ],
+  "head": {
+    "text": "SPI RXDATA read via the integrated APB slave",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 2
+  }
+}

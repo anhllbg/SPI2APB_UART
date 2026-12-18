@@ -1,4 +1,4 @@
-"""Append/update only owned WaveDrom regions and color existing FSM states.
+"""Append/update only owned WaveDrom regions and preserve existing FSM states.
 
 Existing architecture cells, wiring, user geometry and page IDs are preserved.
 This script never regenerates the architecture or changes RTL.
@@ -25,6 +25,7 @@ def main():
     before={c.get('id'):norm(c) for c in tree.findall('.//mxCell') if '__timing_' not in c.get('id','')}
     changed_states=[];regions=[]
     for page in tree.findall('diagram'):
+        if page.get('role')=='system_context':continue
         pid=page.get('id');slug=page.get('name').replace(' ','_');root=page.find('mxGraphModel/root');model=page.find('mxGraphModel')
         owned=[c for c in root if '__timing_' in c.get('id','')]
         for c in owned:root.remove(c)
@@ -36,7 +37,8 @@ def main():
         boxes=[b for b in boxes if b is not None]
         assert boxes,pid
         old_bottom=max(float(g.get('y','0'))+float(g.get('height','0')) for g in boxes)
-        x=40;y=old_bottom+100;cy=y+56
+        frame0=next(c for c in owned if c.get('role')=='timing_frame').find('mxGeometry')
+        x=float(frame0.get('x'));y=max(old_bottom+80,float(frame0.get('y')));cy=y+56
         charts=[c for c in manifest['charts'] if c['page']==slug]
         assert charts,pid
         w=max(c['width'] for c in charts)+64
@@ -56,22 +58,21 @@ def main():
         for c in root:
             if c.get('role')=='fsm_state':
                 name=c.get('value');assert name in COLORS,name
-                style=dict(p.split('=',1) if '=' in p else (p,'1') for p in c.get('style','').split(';') if p)
-                style['fillColor']=COLORS[name];style['fontColor']='#111111';style['strokeColor']='#111111'
-                c.set('style',';'.join(k+'='+v for k,v in style.items())+';');changed_states.append(c.get('id'))
+                assert 'fillColor='+COLORS[name]+';' in c.get('style')
+                changed_states.append(c.get('id'))
         model.set('pageWidth',str(max(float(model.get('pageWidth','0')),x+w+80)))
         model.set('pageHeight',str(max(float(model.get('pageHeight','0')),y+height+80)))
         regions.append({'page':pid,'waveforms':len(charts),'x':x,'y':y,'width':w,'height':height})
     after={c.get('id'):c for c in tree.findall('.//mxCell')}
     for cid,old in before.items():
         assert cid in after,cid
-        if cid not in changed_states:assert old==norm(after[cid]),'Modified existing user cell: '+cid
+        assert old==norm(after[cid]),'Modified existing user cell: '+cid
     assert len(changed_states)==14
     E.indent(tree,space='  ');CANONICAL.write_bytes(E.tostring(tree,encoding='utf-8',xml_declaration=True))
     receipt={'input_sha256':hashlib.sha256(raw).hexdigest(),'output_sha256':hashlib.sha256(CANONICAL.read_bytes()).hexdigest(),
-        'preserved_existing_cells':len(before)-len(changed_states),'colored_states':changed_states,'regions':regions,
+        'preserved_existing_cells':len(before),'colored_states':changed_states,'regions':regions,
         'source_rtl_sha256':manifest['source_sha256'],'palette':COLORS}
     (HERE/'integration.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8')
-    print('INTEGRATION_PASS:11 existing pages,24 WaveDrom charts,14 colored states; existing architecture preserved')
+    print('INTEGRATION_PASS:12 existing pages,40 WaveDrom charts,14 colored states; existing architecture preserved')
 
 if __name__=='__main__':main()

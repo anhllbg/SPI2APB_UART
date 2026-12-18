@@ -1,0 +1,64 @@
+{
+  "signal": [
+    {
+      "name": "tx_data [7:0]",
+      "wave": "2..........",
+      "data": [
+        "53"
+      ]
+    },
+    {
+      "name": "tx_state [2:0]",
+      "wave": "42.......52",
+      "data": [
+        "START",
+        "DATA",
+        "STOP",
+        "IDLE"
+      ]
+    },
+    {
+      "name": "tx_idx [2:0]",
+      "wave": "2.2222222..",
+      "data": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "name": "tx",
+      "wave": "01.0.10101."
+    },
+    {
+      "name": "tx_done",
+      "wave": "0.........1"
+    },
+    {
+      "name": "EVENT",
+      "wave": "52.......86",
+      "data": [
+        "START",
+        "-",
+        "STOP",
+        "END"
+      ]
+    }
+  ],
+  "head": {
+    "text": "UART 8N1 output after SPI writes",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "160 ns/div =16 ticks/bit | tick=1 | RTL simulation"
+  },
+  "config": {
+    "hscale": 2
+  }
+}

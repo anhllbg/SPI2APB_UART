@@ -1,3 +1,5 @@
+// Wrapper UART cho hệ thống có APB master sẵn. Các cổng APB nối thẳng
+// vào apb_uart_core. TX, RTS_N và IRQ là các đầu ra UART của wrapper.
 module apb_uart (
     input wire pclk, presetn, psel, penable, pwrite,
     input wire [11:0] paddr,

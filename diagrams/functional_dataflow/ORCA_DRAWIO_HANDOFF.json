@@ -1,14 +1,18 @@
 {
   "task": "APB-UART presentation redraw: English hardware blocks, Datapath/Control FSM separation, direct canonical editing, final verification and authorized private Git update",
   "prepared_date": "2026-12-11",
-  "owner": "Codex; waveform/FSM/I/O integration accepted, all diagram writes complete",
+  "owner": "Codex; native System Context inserted and verified; no active diagram writer",
   "state": "DONE",
   "prompt_state": "READY",
   "worker_dispatches_in_this_task": 13,
   "required_orca_workers": 2,
   "target_drawio": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART\\diagrams\\functional_dataflow\\APB_UART_FUNCTIONAL_DATAFLOW.drawio",
-  "target_sha256": "aaa6fe449932c4e97bd1e3c55ba3e932026d59571db7c8113d9ff2a3aa1beb8f",
+  "target_sha256": "46d13a1c6e55d8948c628bc118e1068f87cdc1df00842e59714c41eaa1d399e4",
   "target_pages": [
+    {
+      "id": "system_context_spi_apb_uart",
+      "name": "00 System Context"
+    },
     {
       "id": "functional_tt_um_hust_apb_uart",
       "name": "01 tt_um_hust_apb_uart"
@@ -88,7 +92,7 @@
     "Agent B:partial closure before quota, confirmed stopped via Orca",
     "Codex:user-authorized takeover, final corrections, source/render verification and private Git publication"
   ],
-  "next_action": "No diagram work remains. Authorized private origin/main publication is recorded by Git.",
+  "next_action": "User opens the same canonical file and selects00 System Context to edit native blocks/wires; local changes only in this turn.",
   "repository": {
     "branch": "main",
     "path": "C:\\Engineering\\TKS_EDABK\\SPI2APB_UART",
@@ -734,5 +738,66 @@
       "uart_rx": 4
     },
     "scope": "Only12 self-loop connector styles changed to native editable curved mxGraph paths; all geometry, terminal IDs, conditions/actions, state colors, non-self transitions, waveforms and RTL identical."
+  },
+  "straight_signal_routing": {
+    "date": "2026-12-14",
+    "status": "DONE",
+    "input_sha256": "aaa6fe449932c4e97bd1e3c55ba3e932026d59571db7c8113d9ff2a3aa1beb8f",
+    "output_sha256": "24798f2af61be29b749af3aa61035a76b2a854a328ad509acd379ea03cfcd021",
+    "straightened_edges": 93,
+    "scope": "Straighten signal connections where clear; retain required orthogonal bends. Geometry only. No RTL/spec/FSM/waveform edits; no new slide or alternate drawio files.",
+    "validation_scope": "Diagram geometry, connections, source/hash preservation and real rendering only; no new RTL simulation/formal/synthesis/STA. Existing spec/RTL differences remain."
+  },
+  "power_and_channel_routing": {
+    "date": "2026-12-14",
+    "status": "DONE",
+    "input_sha256": "24798f2af61be29b749af3aa61035a76b2a854a328ad509acd379ea03cfcd021",
+    "output_sha256": "60babf9f3f9c7af415515e2aa8981d5673e912711d3d07d0a5d1e8899cbf26fa",
+    "clock_reset_outer_leads_straight": 44,
+    "separated_data_routes": 9,
+    "additional_direct_data_leads": 4,
+    "scope": "Routing only across all 11 pages, including clock/reset. Preserve signal identity, widths, endpoints, branch connectivity, logic, FSM and waveform content. Existing overview frames extended 20/40px where needed; subsequent regions translated equally.",
+    "validation_scope": "Diagram/source/geometry/rendering checks only. No new RTL simulation, formal, synthesis or STA. Known specification limitations remain unchanged.",
+    "publication": "Local changes only; no commit/push during this routing task."
+  },
+  "named_pins_and_spi_simplification": {
+    "status": "DONE",
+    "date": "2026-12-14",
+    "input_sha256": "60babf9f3f9c7af415515e2aa8981d5673e912711d3d07d0a5d1e8899cbf26fa",
+    "output_sha256": "90f64a900d3ff5c264201fe5cc32e27054c5423908d2d17d14db6ea8cfb29263",
+    "named_shared_or_power_pins": 167,
+    "spi_functional_blocks": 6,
+    "spi_ports_preserved": 15,
+    "scope": "Full net names beside shared/power pins on all11 pages; only page04 functional figure simplified. Existing canonical file edited in place; no slide or alternate drawio file.",
+    "validation_scope": "Diagram/net/source/geometry/rendering checks only; no new RTL simulation/formal/synthesis/STA. Existing Spec1.1/RTL differences and unavailable full Spec1.2 remain.",
+    "publication": "Local only; no commit or push in this diagram refinement."
+  },
+  "parallel_shared_rails_and_block_clearance": {
+    "status": "DONE",
+    "date": "2026-12-14",
+    "input_sha256": "90f64a900d3ff5c264201fe5cc32e27054c5423908d2d17d14db6ea8cfb29263",
+    "output_sha256": "e14cc9475b448b82a8a659cd808ffcd1b963b9762173319dd9cc633dc7f1587f",
+    "scope": "Fix page05 input congestion, audit all11 pages for wire/block clearance, and align all dedicated shared distribution rails in-place in the existing canonical file.",
+    "validation_scope": "Diagram/source/layout/rendering checks only. No new RTL simulation/formal/synthesis/STA. Previously documented Spec1.1/RTL gaps and missing full Spec1.2 remain unchanged.",
+    "publication": "Local diagram refinement only; no commit or push performed in this turn."
+  },
+  "native_system_context_page": {
+    "input_sha256": "0245660f46641bf8e0fe9bea84d1da7aed317a501e07a52163c13fd296b447d6",
+    "output_sha256": "46d13a1c6e55d8948c628bc118e1068f87cdc1df00842e59714c41eaa1d399e4",
+    "pages": 12,
+    "native_context_page": {
+      "id": "system_context_spi_apb_uart",
+      "name": "00 System Context",
+      "cells": 94,
+      "blocks": 5,
+      "connected_native_edges": 19,
+      "image_cells": 0,
+      "page_size": [
+        2400,
+        1350
+      ]
+    },
+    "original_module_pages_bytewise_preserved": 11,
+    "verification_scope": "Native context addition, source/net directions and widths, bytewise preservation, module sync and real Draw.io editability; no new RTL simulation/formal/synthesis/STA."
   }
 }

@@ -1,0 +1,62 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "01010101010101"
+    },
+    {
+      "name": "baud [15:0]",
+      "wave": "2.2...........",
+      "data": [
+        "8003",
+        "1"
+      ]
+    },
+    {
+      "name": "write_baud",
+      "wave": "0.1.0........."
+    },
+    {
+      "name": "baud_count [11:0]",
+      "wave": "22.2..........",
+      "data": [
+        "1",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "name": "baud_limit [11:0]",
+      "wave": "2.2...........",
+      "data": [
+        "2",
+        "0"
+      ]
+    },
+    {
+      "name": "tick",
+      "wave": "0101.........."
+    },
+    {
+      "name": "EVENT",
+      "wave": "262.6.........",
+      "data": [
+        "-",
+        "TICK",
+        "-",
+        "TICK"
+      ]
+    }
+  ],
+  "head": {
+    "text": "BAUD=1 and continuous tick",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

@@ -1,4 +1,6 @@
 // uart_rx: single-clock APB-UART specification 1.1.
+// Nhận UART bằng tick 16× để canh giữa bit. Mỗi bit được lấy một mẫu.
+// FSM tách xác nhận start, lấy dữ liệu LSB trước, kiểm tra parity và stop.
 module uart_rx (
     input wire pclk, presetn, soft_reset, tick, rx_sync, write_cfg, write_baud,
     input wire [6:0] cfg,
@@ -13,9 +15,16 @@ module uart_rx (
     reg rx_prev, rx_parity, rx_stop_bad, rx_second_stop;
     // Ghi nhận cfg[5] (tx_dis) không dùng trong RX; cfg[6] (rx_dis) điều khiển việc tắt RX.
     wire unused_cfg = &{1'b0, cfg[5]};
+    // Chỉ số bit cuối là 4..7, tương ứng khung có 5..8 bit dữ liệu.
+    // rx_phase bắt đầu ở 0. Mẫu ở pha 7 là tick thứ 8, gần giữa bit.
     wire [2:0] last_bit = 3'd4 + {1'b0,cfg[1:0]};
     wire rx_sample = tick && rx_phase == 4'd7;
+    // START chưa xác nhận nên rx_busy còn thấp. APB có thể ghi CFG/BAUD
+    // nếu TX rảnh, và lần ghi đó hủy START đang chờ.
     assign rx_busy = rx_state != IDLE && rx_state != START;
+    // rx_complete báo ngay tại mẫu của stop bit cuối. Nếu đệm còn chỗ,
+    // apb_regs chốt byte và cờ lỗi tại cùng cạnh pclk. Cờ framing tính cả stop
+    // trước đó (nếu có) và mức rx_sync của mẫu hiện tại.
     assign rx_complete = rx_sample && rx_state == STOP && (!cfg[2] || rx_second_stop);
     assign rx_frame_bad = rx_stop_bad || !rx_sync;
     always @(posedge pclk or negedge presetn) begin
@@ -40,11 +49,14 @@ module uart_rx (
             rx_stop_bad <= 1'b0;
             rx_second_stop <= 1'b0;
         end else if (write_cfg || write_baud) begin
+            // Bỏ trạng thái dò cũ và lấy mức RX hiện tại làm mốc phát hiện cạnh mới.
             rx_state <= IDLE;
             rx_prev <= rx_sync;
         end else if (tick) begin
             rx_prev <= rx_sync;
             if (rx_state == IDLE) begin
+                // Chỉ dò cạnh xuống giữa các mẫu tick khi RX được bật.
+                // Xóa rx_shift khi bắt đầu để các bit cao của khung ngắn đọc ra 0.
                 if (!cfg[6] && rx_prev && !rx_sync) begin
                     rx_state <= START;
                     rx_phase <= 4'd0;
@@ -59,17 +71,22 @@ module uart_rx (
                 rx_phase <= rx_phase + 4'd1;
                 if (rx_sample) begin
                     case (rx_state)
+                        // Giữa start phải còn thấp. Nếu đã lên cao thì bỏ start giả.
                         START: rx_state <= rx_sync ? IDLE : DATA;
+                        // Ghi từng mẫu vào đúng vị trí bit và tích lũy XOR cho parity.
                         DATA: begin
                             rx_shift[rx_idx] <= rx_sync;
                             rx_parity <= rx_parity ^ rx_sync;
                             if (rx_idx == last_bit) rx_state <= cfg[3] ? PARITY : STOP;
                             else rx_idx <= rx_idx + 3'd1;
                         end
+                        // Giá trị mong đợi đã tích lũy từ dữ liệu và chế độ even/odd.
                         PARITY: begin
                             rx_parity_bad <= rx_sync != rx_parity;
                             rx_state <= STOP;
                         end
+                        // Stop hợp lệ ở mức 1. Nếu cần 2 stop bit, giữ lỗi của
+                        // mẫu đầu để gộp với mẫu thứ hai khi báo nhận xong.
                         STOP: begin
                             rx_stop_bad <= rx_stop_bad || !rx_sync;
                             if (rx_complete) rx_state <= IDLE;

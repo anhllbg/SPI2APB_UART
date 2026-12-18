@@ -1,4 +1,6 @@
 // Structural integration. State and protocol logic live in the child modules.
+// Ghép các khối APB và UART trong một miền pclk. APB điều khiển dữ liệu,
+// cấu hình và reset mềm. TX/RX trả trạng thái và dữ liệu về apb_regs.
 module apb_uart_core (
     input wire pclk, presetn, psel, penable, pwrite,
     input wire [11:0] paddr,
@@ -18,6 +20,7 @@ module apb_uart_core (
     wire tick, rx_sync, cts_sync, rx_busy, rx_complete;
     wire rx_parity_bad, rx_frame_bad, frame_err, overrun;
 
+    // Đồng bộ từng chân RX và CTS_N trước khi FSM UART dùng chúng.
     sync_2ff u_rx_sync (
         .pclk(pclk),
         .presetn(presetn),
@@ -30,6 +33,7 @@ module apb_uart_core (
         .din(cts_n),
         .dout(cts_sync)
     );
+    // Giải mã giao dịch APB, lưu cấu hình và byte TX/RX, phát lệnh START/RESET.
     apb_regs u_apb_regs (
         .pclk(pclk),
         .presetn(presetn),
@@ -62,6 +66,7 @@ module apb_uart_core (
         .write_baud(write_baud),
         .reset_hold(reset_hold)
     );
+    // Cùng một tick 16× cấp cho TX và RX, mọi thanh ghi vẫn chạy theo pclk.
     baud_timing u_baud_timing (
         .pclk(pclk),
         .presetn(presetn),
@@ -70,6 +75,7 @@ module apb_uart_core (
         .baud(baud),
         .tick(tick)
     );
+    // TX lấy byte và định dạng từ register bank. CTS_N cho phép khởi phát.
     uart_tx u_uart_tx (
         .pclk(pclk),
         .presetn(presetn),
@@ -82,6 +88,8 @@ module apb_uart_core (
         .tx(tx),
         .tx_done(tx_done)
     );
+    // RX trả một xung hoàn tất cùng byte và lỗi của khung vừa nhận.
+    // Ghi CFG/BAUD đưa bộ dò start về IDLE.
     uart_rx u_uart_rx (
         .pclk(pclk),
         .presetn(presetn),
@@ -97,6 +105,7 @@ module apb_uart_core (
         .rx_parity_bad(rx_parity_bad),
         .rx_frame_bad(rx_frame_bad)
     );
+    // Tạo IRQ từ trạng thái TX, RX và lỗi RX theo các bit cho phép trong IER.
     irq_ctrl u_irq_ctrl (
         .pclk(pclk),
         .presetn(presetn),
@@ -109,6 +118,7 @@ module apb_uart_core (
         .overrun(overrun),
         .irq(irq)
     );
+    // RTS_N phản ánh sức chứa của đệm RX và trạng thái bật RX/reset.
     rts_ctrl u_rts_ctrl (
         .pclk(pclk),
         .presetn(presetn),

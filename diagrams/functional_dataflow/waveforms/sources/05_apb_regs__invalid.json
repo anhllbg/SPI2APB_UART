@@ -1,0 +1,83 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "0101010101010101"
+    },
+    {
+      "name": "paddr [11:0]",
+      "wave": "2.2.....2.......",
+      "data": [
+        "C",
+        "0",
+        "14"
+      ]
+    },
+    {
+      "name": "pstrb [3:0]",
+      "wave": "2.2.....2.......",
+      "data": [
+        "2",
+        "1",
+        "3"
+      ]
+    },
+    {
+      "name": "pwdata [31:0]",
+      "wave": "2.2.....2.......",
+      "data": [
+        "100",
+        "55",
+        "0"
+      ]
+    },
+    {
+      "name": "tx_done",
+      "wave": "1.0.....1......."
+    },
+    {
+      "name": "penable",
+      "wave": "0...1.0...1.0..."
+    },
+    {
+      "name": "pslverr",
+      "wave": "0...1.0...1.0..."
+    },
+    {
+      "name": "tx_data [7:0]",
+      "wave": "2...............",
+      "data": [
+        "0"
+      ]
+    },
+    {
+      "name": "baud [15:0]",
+      "wave": "2...............",
+      "data": [
+        "900D"
+      ]
+    },
+    {
+      "name": "EVENT",
+      "wave": "2...9.2...9.2...",
+      "data": [
+        "-",
+        "ERR",
+        "-",
+        "ERR",
+        "-"
+      ]
+    }
+  ],
+  "head": {
+    "text": "Busy TXDATA and zero baud divisor rejected",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

@@ -12,7 +12,8 @@ def main():
         assert hashlib.sha256((R/'rtl'/name).read_bytes()).hexdigest()==sha,name
     counts={'baud_combinational':0,'rx_sample_complete':0,'miso_gate':0,'sync_pipeline':0,'irq_priority':0,'spi_fsm_priority':0}
     def val(n,ns):return t.value('tb.'+n,ns)
-    for ns in range(7,19070,10):
+    end_ns=int(t.changes("tb.clk")[-1][0])
+    for ns in range(7,end_ns,10):
         # This checker independently evaluates source equations from VCD values.
         if val('rst',ns):
             count=val('u_baud.baud_count',ns);acc=val('u_baud.baud_acc',ns);baud=val('baud',ns)
@@ -49,10 +50,28 @@ def main():
         svg=(H/'renders'/(c['slug']+'.svg')).read_text()
         E.fromstring(svg);assert 'light-dark(' not in svg
         assert (H/'renders'/(c['slug']+'.png')).stat().st_size>1000
-    assert len({c['page'] for c in m['charts']})==11 and len(m['charts'])==24
+    assert len({c['page'] for c in m['charts']})==11 and len(m['charts'])==40
+    by_slug={c['slug']:c for c in m['charts']}
+    assert len(by_slug)==len(m['charts'])
+    def data(slug,signal):
+        return by_slug[slug]['values']['tb.'+signal]
+    top='01_tt_um_hust_apb_uart__'
+    assert data(top+'serial','u_tt.core.tx')==[0]+[(0x53>>i)&1 for i in range(8)]+[1,1]
+    assert data('04_spi2apb__miso','u_tt.bridge.spi_miso')==[(0x53>>i)&1 for i in reversed(range(32))]
+    assert data('04_spi2apb__miso','u_tt.bridge.response_index')==list(reversed(range(32)))
+    assert data('04_spi2apb__success','u_tt.bridge.response')[-1]==0x53
+    assert data('04_spi2apb__read','u_spi.apb_error')[-1]==1
+    assert data('08_uart_rx__store','u_core.u_apb_regs.rx_data')[-1]==0xA5
+    for key,parity in [('errors',1),('stop2',0)]:
+        assert data('08_uart_rx__'+key,'u_core.parity_err')[-1]==parity
+        assert data('08_uart_rx__'+key,'u_core.frame_err')[-1]==1
+    assert data('08_uart_rx__reject','u_rx.rx_sample').count(1)==2
+    assert data('05_apb_regs__invalid','u_regs.pslverr').count(1)==4
+    assert set(data('06_baud_timing__unity','u_baud.tick')[4:])=={1}
+    assert data('10_rts_ctrl__release','u_core.rts_n')==data('10_rts_ctrl__release','u_core.rx_done')
     result={'status':'PASS','clock_ns':10,'scenarios_passed':True,'properties_checked':counts,
             'tx_index_intervals_ns':[b-a for a,b in zip(idx_times,idx_times[1:])],
-            'waveforms':24,'modules':11,'rtl_files_unchanged':11,'observed_states':m['observed_states'],
+            'waveforms':len(m['charts']),'modules':11,'rtl_files_unchanged':11,'observed_states':m['observed_states'],
             'scope':'Deterministic functional RTL scenarios and timing/source/render checks; no formal proof, synthesis, STA or analog metastability simulation.'}
     (H/'VERIFICATION.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(result,indent=2))

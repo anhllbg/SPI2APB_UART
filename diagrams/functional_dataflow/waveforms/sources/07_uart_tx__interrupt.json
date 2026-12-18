@@ -1,0 +1,74 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "01010101010101010101"
+    },
+    {
+      "name": "cts_sync",
+      "wave": "0.....1............."
+    },
+    {
+      "name": "tick",
+      "wave": "1..................."
+    },
+    {
+      "name": "tx_phase [3:0]",
+      "wave": "22.2.2.5.2.2.2.2....",
+      "data": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "0",
+        "1",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "name": "tx_state [2:0]",
+      "wave": "2........2.....2....",
+      "data": [
+        "START",
+        "DATA",
+        "IDLE"
+      ]
+    },
+    {
+      "name": "soft_reset",
+      "wave": "0.............1.0..."
+    },
+    {
+      "name": "tx",
+      "wave": "0..............1...."
+    },
+    {
+      "name": "tx_done",
+      "wave": "0..............1...."
+    },
+    {
+      "name": "EVENT",
+      "wave": "2......5.2....9.2...",
+      "data": [
+        "-",
+        "P15",
+        "-",
+        "RST",
+        "-"
+      ]
+    }
+  ],
+  "head": {
+    "text": "CTS rises in START, then soft reset in DATA",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

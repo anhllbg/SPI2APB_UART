@@ -1,0 +1,67 @@
+{
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "10101010101010"
+    },
+    {
+      "name": "rx_sync",
+      "wave": "1............."
+    },
+    {
+      "name": "rx_state [2:0]",
+      "wave": "2.....2.......",
+      "data": [
+        "STOP",
+        "IDLE"
+      ]
+    },
+    {
+      "name": "rx_second_stop",
+      "wave": "1............."
+    },
+    {
+      "name": "rx_stop_bad",
+      "wave": "1............."
+    },
+    {
+      "name": "rx_parity_bad",
+      "wave": "1............."
+    },
+    {
+      "name": "rx_complete",
+      "wave": "0...1.0......."
+    },
+    {
+      "name": "parity_err",
+      "wave": "0.....1......."
+    },
+    {
+      "name": "frame_err",
+      "wave": "0.....1......."
+    },
+    {
+      "name": "rx_done",
+      "wave": "0.....1......."
+    },
+    {
+      "name": "EVENT",
+      "wave": "2...9.........",
+      "data": [
+        "-",
+        "ERR"
+      ]
+    }
+  ],
+  "head": {
+    "text": "Parity and first STOP incorrect",
+    "tick": 0,
+    "every": 4
+  },
+  "foot": {
+    "text": "5 ns/div | pclk=10 ns | RTL simulation"
+  },
+  "config": {
+    "hscale": 1
+  }
+}

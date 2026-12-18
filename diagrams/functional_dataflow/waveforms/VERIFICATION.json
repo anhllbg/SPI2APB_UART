@@ -3,12 +3,12 @@
   "clock_ns": 10,
   "scenarios_passed": true,
   "properties_checked": {
-    "baud_combinational": 1904,
-    "rx_sample_complete": 1904,
-    "miso_gate": 1907,
-    "sync_pipeline": 1904,
-    "irq_priority": 1904,
-    "spi_fsm_priority": 1904
+    "baud_combinational": 4782,
+    "rx_sample_complete": 4782,
+    "miso_gate": 4785,
+    "sync_pipeline": 4782,
+    "irq_priority": 4782,
+    "spi_fsm_priority": 4782
   },
   "tx_index_intervals_ns": [
     160.0,
@@ -18,7 +18,7 @@
     160.0,
     160.0
   ],
-  "waveforms": 24,
+  "waveforms": 40,
   "modules": 11,
   "rtl_files_unchanged": 11,
   "observed_states": {

@@ -56,7 +56,8 @@ module tb;
   reg cs=1,sclk=0,mosi=0;reg ready=1,slverr=0;reg [31:0] prdata=32'h0000900d;
   spi2apb u_spi(.pclk(clk),.presetn(rst),.spi_cs_n(cs),.spi_sclk(sclk),.spi_mosi(mosi),
     .spi_miso(),.psel(),.penable(),.pwrite(),.paddr(),.pstrb(),.pwdata(),.prdata(prdata),.pready(ready),.pslverr(slverr));
-  wire [7:0] ui={3'b0,mosi,sclk,cs,1'b0,1'b1};
+  reg tt_rx=1; reg [31:0] readback; reg [1:0] status;
+  wire [7:0] ui={3'b0,mosi,sclk,cs,1'b0,tt_rx};
   tt_um_hust_apb_uart u_tt(.ui_in(ui),.uo_out(),.uio_in(8'b0),.uio_out(),.uio_oe(),.ena(1'b1),.clk(clk),.rst_n(rst));
   task spi_frame(input [7:0] cmd,input [31:0] data,input string label);
     reg [55:0] request; integer i;
@@ -67,18 +68,35 @@ module tb;
         if(i==48) mark({label,"_cmd7"});
         if(i==8) mark({label,"_data47"});
         if(i==2) mark({label,"_status54"});
+        if(i<=39 && i>=8) readback[i-8]=u_tt.uo_out[2];
+        if(i<=1) status[i]=u_spi.spi_miso;
         sclk=1;step(4);sclk=0;
         if(i==48 && !cmd[7] && !cmd[6:4]) begin
           step(2); ready=1;step(2);
         end
       end
-      step(4);check(u_spi.bit_count==56,"SPI 56-bit saturation");
+      step(4);check(status=={u_spi.cmd_error,u_spi.apb_error},"SPI status bits 54 and 55");
+      check(u_spi.bit_count==56,"SPI 56-bit saturation");
       sclk=1;step(4);sclk=0;step(4);
       check(u_spi.bit_count==56,"SPI ignores extra bits");
       cs=1;step(5);check(u_spi.spi_miso==0,"synchronized CS masks MISO");
     end
   endtask
 
+  task core_rx_frame(input reg bad_parity, bad_first, bad_last);
+    integer j;
+    begin
+      c_rx=0;step(16);
+      for(j=0;j<8;j=j+1) begin c_rx=(8'ha5>>j)&1;step(16);end
+      c_rx=bad_parity;step(16);c_rx=!bad_first;step(16);c_rx=!bad_last;step(16);
+      c_rx=1;step(5);
+      check(u_core.rx_done && u_core.u_apb_regs.rx_data==8'ha5,"RXDATA stored A5");
+      check(u_core.parity_err==bad_parity && u_core.frame_err==(bad_first||bad_last),"RX error flags at final STOP");
+      c_addr=4;c_write=0;c_strb=0;c_sel=1;c_enable=0;step(1);c_enable=1;
+      #1;check(u_core.prdata==32'ha5,"APB reads A5");step(1);c_sel=0;c_enable=0;step(3);
+      check(!u_core.rx_done && !u_core.frame_err && !u_core.parity_err && !u_core.rts_n,"read clears flags");
+    end
+  endtask
   integer bitno;
   initial begin
     $timeformat(-9,0,"",1);
@@ -116,6 +134,35 @@ module tb;
     spi_frame(8'h82,3,"spi_write");check(u_spi.pwdata==3 && u_tt.core.cfg==3,"SPI write -> APB CFG on Tiny Tapeout");
     spi_frame(8'h10,0,"spi_error");
     check(u_tt.uio_out==0 && u_tt.uio_oe==0 && u_tt.uo_out[7]==0,"Tiny Tapeout fixed outputs");
+    mark("last_cs");
+    check(status==2'b10,"bad command reports bit 54");
+    spi_frame(8'h85,1,"set_baud");
+    spi_frame(8'h80,32'h53,"payload");
+    check(u_tt.core.tx_data==8'h53,"TXDATA=53");
+    spi_frame(8'h83,1,"send");
+    step(150);check(u_tt.core.tx_done,"integrated TX finished");
+    mark("incoming");tt_rx=0;step(16);
+    for(bitno=0;bitno<8;bitno=bitno+1) begin tt_rx=(8'h53>>bitno)&1;step(16);end
+    tt_rx=1;step(24);check(u_tt.core.rx_done && u_tt.core.u_apb_regs.rx_data==8'h53,"top RXDATA");
+    spi_frame(8'h01,0,"read_ok");
+    check(readback==32'h53 && !u_tt.core.rx_done,"RXDATA read through MISO and clear");
+    core_write(8,32'h1f);core_write(24,6);
+    mark("good_rx");core_rx_frame(0,0,0);
+    mark("bad_rx");core_rx_frame(1,1,0);
+    mark("last_rx");core_rx_frame(0,0,1);
+    rx_tick=1;rx=1;step(3);mark("start_reject");rx=0;step(2);rx=1;step(9);
+    check(u_rx.rx_state==0,"false start");
+    rx=0;step(2);rx_tick=0;write_baud=1;step(1);
+    check(u_rx.rx_state==0,"BAUD abort without tick");write_baud=0;rx=1;step(3);
+    mark("baud_one");baud=1;b_write=1;step(1);b_write=0;repeat(5) begin step(1);check(u_baud.tick,"every cycle tick");end
+    mark("bad_write");r_tx_done=0;reg_write(0,32'h55,1);r_tx_done=1;reg_write(20,0,3);
+    check(u_regs.tx_data==0 && u_regs.baud[11:0]!=0,"illegal writes blocked");
+    mark("tx_break");txdata=8'h52;start_tx=1;step(1);start_tx=0;step(15);cts=1;step(4);
+    check(u_tx.tx_state==3,"CTS rise does not abort active TX");tx_soft=1;step(1);
+    check(u_tx.tx_done && u_tx.tx,"soft reset returns TX to idle");tx_soft=0;step(4);
+    mark("irq_both");ier=0;rx_done=1;step(2);ier=2;step(2);ier=6;frame_err=1;step(2);
+    rx_done=0;step(1);check(u_irq.irq,"remaining IRQ source");i_soft=1;step(1);
+    check(!u_irq.irq,"IRQ soft reset");i_soft=0;frame_err=0;step(3);
     mark("done");$display("TIMING_SCENARIOS_PASS");$finish;
   end
   initial begin #1000000;$fatal(1,"timing test timeout");end
