@@ -1,0 +1,2 @@
+var g_data = {"5":["work.apb_regs",96.01,1],"2":["work.apb_uart",81.25,1],"3":["work.apb_uart_core",100.00,1],"6":["work.baud_timing",100.00,1],"9":["work.irq_ctrl",100.00,1],"10":["work.rts_ctrl",100.00,1],"12":["work.spi2apb",90.22,1],"4":["work.sync_2ff",100.00,1],"1":["work.tb_spec",80.56,1],"11":["work.tt_um_hust_apb_uart",77.73,1],"8":["work.uart_rx",98.08,1],"7":["work.uart_tx",97.35,1]};
+processDuLinks(g_data);

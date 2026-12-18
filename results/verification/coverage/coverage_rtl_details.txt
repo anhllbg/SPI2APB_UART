@@ -1,0 +1,1556 @@
+Coverage Report by DU with details
+
+=================================================================================
+=== Design Unit: work.apb_regs
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        40        40         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.apb_regs
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/apb_regs.v
+------------------------------------IF Branch------------------------------------
+    29                                    131904     Count coming in to IF
+    29              1                      81489     
+    29              2                      50415     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    30                                    131904     Count coming in to IF
+    30              1                      82589     
+    30              2                      49315     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    42                                    225115     Count coming in to CASE
+    43              1                       8851     
+    44              1                      28410     
+    44              2                      65346     
+    45              1                      16351     
+    46              1                      24863     
+    47              1                      64176     
+    49              1                       4294     
+    50              1                      12824     
+Branch totals: 8 hits of 8 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    56                                    593130     Count coming in to IF
+    56              1                     107384     
+                                          485746     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    57                                    107384     Count coming in to CASE
+    58              1                       1589     
+    59              1                      48935     
+    60              1                       1275     
+    61              1                      48755     
+    63              1                       1268     
+    64              1                       1260     
+    65              1                       4302     
+Branch totals: 7 hits of 7 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    71                                     57711     Count coming in to IF
+    71              1                      38242     
+    72              1                      19469     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    76                                    615274     Count coming in to IF
+    76              1                      38242     
+    86              1                        174     
+    96              1                     576858     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    97                                    576858     Count coming in to IF
+    97              1                      22649     
+                                          554209     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    98                                    576858     Count coming in to IF
+    98              1                      22794     
+                                          554064     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    99                                    576858     Count coming in to IF
+    99              1                       5752     
+                                          571106     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    100                                   576858     Count coming in to IF
+    100             1                       2108     
+                                          574750     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    102                                   576858     Count coming in to IF
+    102             1                      24621     
+                                          552237     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    109                                   576858     Count coming in to IF
+    109             1                      24352     
+                                          552506     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    110                                    24352     Count coming in to IF
+    110             1                         19     
+    112             1                      24333     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      10        10         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for Design Unit work.apb_regs --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/apb_regs.v
+----------------Focused Condition View-------------------
+Line       56 Item    1  (access && ~pwrite)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       99 Item    1  ((write_ok && pstrb[0]) && (paddr == 0))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       100 Item    1  ((write_ok && pstrb[0]) && (paddr == 24))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       110 Item    1  (rx_done && ~read_rx)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     44        43         1    97.72%
+
+================================Expression Details================================
+
+Expression Coverage for Design Unit work.apb_regs --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/apb_regs.v
+----------------Focused Expression View-----------------
+Line       26 Item    1  (((presetn && ~reset_hold) && psel) && penable)
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       27 Item    1  ((((access && pwrite) && (paddr == 12)) && pstrb[1]) && pwdata[8])
+Expression totals: 5 of 5 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       28 Item    1  (pstrb[0] && pwdata[0])
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       32 Item    1  ((access && pwrite) && ~error)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       33 Item    1  ((access && ~pwrite) && (paddr == 4))
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       34 Item    1  ((write_ok && (paddr == 20)) && |pstrb[1:0])
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       35 Item    1  ((write_ok && (paddr == 8)) && pstrb[0])
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       38 Item    1  (access && error)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       39 Item    1  ((write_ok && (paddr == 12)) && start_cmd)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       43 Item    1  ((~tx_done && pwrite) && pstrb[0])
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       45 Item    1  (((soft_reset ~| tx_done) && pwrite) && start_cmd)
+Expression totals: 3 of 4 input terms covered = 75.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+  soft_reset         Y
+     tx_done         Y
+      pwrite         N  '_0' not hit             Hit '_0'
+   start_cmd         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          2  soft_reset_0          (start_cmd && pwrite && ~tx_done)
+  Row   2:          1  soft_reset_1          ~tx_done                      
+  Row   3:          2  tx_done_0             (start_cmd && pwrite && ~soft_reset)
+  Row   4:          2  tx_done_1             ~soft_reset                   
+  Row   5:    ***0***  pwrite_0              (soft_reset ~| tx_done)       
+  Row   6:          2  pwrite_1              (start_cmd && (soft_reset ~| tx_done))
+  Row   7:          2  start_cmd_0           ((soft_reset ~| tx_done) && pwrite)
+  Row   8:          2  start_cmd_1           ((soft_reset ~| tx_done) && pwrite)
+
+----------------Focused Expression View-----------------
+Line       46 Item    1  ((pwrite && pstrb[0]) && (~tx_done || rx_busy))
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       47 Item    1  ((pwrite && |pstrb[1:0]) && ((~tx_done || rx_busy) || (baud_next[11:0] == 0)))
+Expression totals: 5 of 5 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      65        65         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.apb_regs --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/apb_regs.v
+    24              1                      88027     
+    25              1                      65819     
+    26              1                     495707     
+    27              1                     511211     
+    28              1                      79106     
+    29              1                     131907     
+    32              1                     415068     
+    33              1                     496976     
+    34              1                     265113     
+    35              1                     261371     
+    38              1                     353262     
+    39              1                     301662     
+    40              1                     225115     
+    41              1                     225115     
+    43              1                       8851     
+    44              1                      93756     
+    45              1                      16351     
+    46              1                      24863     
+    47              1                      64176     
+    49              1                       4294     
+    50              1                      12824     
+    54              1                     593130     
+    55              1                     593130     
+    58              1                       1589     
+    59              1                      48935     
+    60              1                       1275     
+    61              1                      48755     
+    63              1                       1268     
+    64              1                       1260     
+    65              1                       4302     
+    70              1                      57711     
+    71              1                      38242     
+    72              1                      19469     
+    75              1                     615274     
+    77              1                      38242     
+    78              1                      38242     
+    79              1                      38242     
+    80              1                      38242     
+    81              1                      38242     
+    82              1                      38242     
+    83              1                      38242     
+    84              1                      38242     
+    85              1                      38242     
+    87              1                        174     
+    88              1                        174     
+    89              1                        174     
+    90              1                        174     
+    91              1                        174     
+    92              1                        174     
+    93              1                        174     
+    94              1                        174     
+    95              1                        174     
+    97              1                      22649     
+    98              1                      22794     
+    99              1                       5752     
+    100             1                       2108     
+    103             1                      24621     
+    104             1                      24621     
+    105             1                      24621     
+    106             1                      24621     
+    111             1                         19     
+    113             1                      24333     
+    114             1                      24333     
+    115             1                      24333     
+    116             1                      24333     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        204       168        36    82.35%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.apb_regs
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                     prdata[16-31]           0           0        0.00 
+                                      unused_pstrb           0           0        0.00 
+                                     unused_pwdata           0           0        0.00 
+
+Total Node Count     =        102 
+Toggled Node Count   =         84 
+Untoggled Node Count =         18 
+
+Toggle Coverage      =      82.35% (168 of 204 bins)
+
+=================================================================================
+=== Design Unit: work.apb_uart
+=================================================================================
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        192       156        36    81.25%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.apb_uart
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                     prdata[16-31]           0           0        0.00 
+                                            pready           0           0        0.00 
+                                     unused_status           0           0        0.00 
+
+Total Node Count     =         96 
+Toggled Node Count   =         78 
+Untoggled Node Count =         18 
+
+Toggle Coverage      =      81.25% (156 of 192 bins)
+
+=================================================================================
+=== Design Unit: work.apb_uart_core
+=================================================================================
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        112       112         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.apb_uart_core
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+
+Total Node Count     =         56 
+Toggled Node Count   =         56 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (112 of 112 bins)
+
+=================================================================================
+=== Design Unit: work.baud_timing
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         6         6         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.baud_timing
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/baud_timing.v
+------------------------------------IF Branch------------------------------------
+    10                                   3164450     Count coming in to IF
+    10              1                    1568153     
+    10              2                    1596297     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    13                                 731409405     Count coming in to IF
+    13              1                      38242     
+    16              1                      22968     
+    19              1                    4973479     
+    22              1                  726374716     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         2         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for Design Unit work.baud_timing --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/baud_timing.v
+----------------Focused Condition View-------------------
+Line       16 Item    1  (soft_reset || write_baud)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      1         1         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for Design Unit work.baud_timing --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/baud_timing.v
+----------------Focused Expression View-----------------
+Line       11 Item    1  (baud_count == baud_limit)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      11        11         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.baud_timing --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/baud_timing.v
+    9               1                    5025255     
+    10              1                    3164454     
+    11              1                  734502995     
+    12              1                  731409405     
+    14              1                      38242     
+    15              1                      38242     
+    17              1                      22968     
+    18              1                      22968     
+    20              1                    4973479     
+    21              1                    4973479     
+    23              1                  726374716     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         66        66         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.baud_timing
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+
+Total Node Count     =         33 
+Toggled Node Count   =         33 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (66 of 66 bins)
+
+=================================================================================
+=== Design Unit: work.irq_ctrl
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         3         3         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.irq_ctrl
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/irq_ctrl.v
+------------------------------------IF Branch------------------------------------
+    9                                     115679     Count coming in to IF
+    9               1                      38242     
+    10              1                        174     
+    11              1                      77263     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      8         8         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for Design Unit work.irq_ctrl --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/irq_ctrl.v
+----------------Focused Expression View-----------------
+Line       11 Item    1  (((ier[0] && tx_done) || (ier[1] && rx_done)) || (ier[2] && ((parity_err || frame_err) || overrun)))
+Expression totals: 8 of 8 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       4         4         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.irq_ctrl --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/irq_ctrl.v
+    8               1                     115679     
+    9               1                      38242     
+    10              1                        174     
+    11              1                      77263     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                          2         2         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.irq_ctrl
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+
+Total Node Count     =          1 
+Toggled Node Count   =          1 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (2 of 2 bins)
+
+=================================================================================
+=== Design Unit: work.rts_ctrl
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.rts_ctrl
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/rts_ctrl.v
+------------------------------------IF Branch------------------------------------
+    9                                      57363     Count coming in to IF
+    9               1                      38242     
+    10              1                      19121     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      5         5         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for Design Unit work.rts_ctrl --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/rts_ctrl.v
+----------------Focused Expression View-----------------
+Line       13 Item    1  ((((~presetn || reset_pending) || reset_hold) || rx_dis) || rx_done)
+Expression totals: 5 of 5 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       4         4         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.rts_ctrl --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/rts_ctrl.v
+    8               1                      57363     
+    9               1                      38242     
+    10              1                      19121     
+    13              1                     126024     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                          2         2         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.rts_ctrl
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+
+Total Node Count     =          1 
+Toggled Node Count   =          1 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (2 of 2 bins)
+
+=================================================================================
+=== Design Unit: work.spi2apb
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        29        29         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.spi2apb
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/spi2apb.v
+------------------------------------IF Branch------------------------------------
+    26                                       105     Count coming in to IF
+    26              1                         52     
+    26              2                         53     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    29                                     56827     Count coming in to IF
+    29              1                         37     
+    37              1                      56790     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    49                                     38227     Count coming in to IF
+    49              1                         34     
+    60              1                      38193     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    61                                     38193     Count coming in to CASE
+    62              1                        153     
+    63              1                        153     
+    68              1                      37887     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                       153     Count coming in to IF
+    66              1                         76     
+    66              2                         77     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    71                                     38193     Count coming in to IF
+    71              1                        607     
+    77              1                       9250     
+    91              1                       9251     
+                                           19085     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                      9250     Count coming in to IF
+    79              1                       1406     
+                                            7844     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                      9250     Count coming in to IF
+    80              1                        170     
+                                            9080     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    84                                       170     Count coming in to IF
+    84              1                         77     
+                                              93     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    87                                      9250     Count coming in to IF
+    87              1                       2614     
+                                            6636     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    89                                      9250     Count coming in to IF
+    89              1                         76     
+                                            9174     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    92                                      9251     Count coming in to IF
+    92              1                       5265     
+    94              1                        155     
+    95              1                        155     
+    96              1                       3676     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      19        19         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for Design Unit work.spi2apb --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/spi2apb.v
+----------------Focused Condition View-------------------
+Line       77 Item    1  ((~sclk_prev && sclk_sync) && (bit_count < 56))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       79 Item    1  (bit_count < 8)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       80 Item    1  (bit_count == 7)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       84 Item    1  (~command_bits[6] && ~|command_bits[5:3])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       87 Item    1  (((bit_count >= 16) && (bit_count < 48)) && pwrite)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       89 Item    1  ((~cmd_error && (bit_count == 47)) && pwrite)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       91 Item    1  (~sclk_sync && sclk_prev)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       92 Item    1  ((bit_count >= 16) && (bit_count < 48))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       94 Item    1  (bit_count == 54)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       95 Item    1  (bit_count == 55)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      7         7         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for Design Unit work.spi2apb --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/spi2apb.v
+----------------Focused Expression View-----------------
+Line       23 Item    1  (~cs_sync && miso_bit)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       24 Item    1  (bus_state != 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       25 Item    1  (bus_state == 2)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       93 Item    1  ((cmd_error ~| pwrite) && response[response_index])
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       3         3         0   100.00%
+    FSM Transitions                  5         3         2    60.00%
+
+================================FSM Details================================
+
+FSM Coverage for Design Unit work.spi2apb --
+
+FSM_ID: bus_state
+    Current State Object : bus_state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  62           APB_SETUP                   1
+  63          APB_ACCESS                   2
+  90            APB_IDLE                   0
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+               APB_SETUP                 153          
+              APB_ACCESS                 153          
+                APB_IDLE               37921          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  62                   0                 153          APB_SETUP -> APB_ACCESS          
+  64                   2                 153          APB_ACCESS -> APB_IDLE          
+  90                   4                 153          APB_IDLE -> APB_SETUP          
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  56                   1          APB_SETUP -> APB_IDLE
+  90                   3          APB_ACCESS -> APB_SETUP
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   3         3         0   100.00%
+        FSM Transitions              5         3         2    60.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      53        53         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.spi2apb --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/spi2apb.v
+    21              1                       9430     
+    23              1                        638     
+    24              1                        461     
+    25              1                        461     
+    26              1                        106     
+    28              1                      56827     
+    30              1                         37     
+    31              1                         37     
+    32              1                         37     
+    33              1                         37     
+    34              1                         37     
+    35              1                         37     
+    36              1                         37     
+    38              1                      56790     
+    39              1                      56790     
+    40              1                      56790     
+    41              1                      56790     
+    42              1                      56790     
+    43              1                      56790     
+    44              1                      56790     
+    48              1                      38227     
+    50              1                         34     
+    51              1                         34     
+    52              1                         34     
+    53              1                         34     
+    54              1                         34     
+    55              1                         34     
+    56              1                         34     
+    57              1                         34     
+    58              1                         34     
+    59              1                         34     
+    62              1                        153     
+    64              1                        153     
+    65              1                        153     
+    66              1                        153     
+    68              1                      37887     
+    72              1                        607     
+    73              1                        607     
+    74              1                        607     
+    75              1                        607     
+    76              1                        607     
+    78              1                       9250     
+    79              1                       1406     
+    81              1                        170     
+    82              1                        170     
+    83              1                        170     
+    85              1                         77     
+    88              1                       2614     
+    90              1                         76     
+    93              1                       5265     
+    94              1                        155     
+    95              1                        155     
+    96              1                       3676     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        218       156        62    71.55%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.spi2apb
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                        paddr[0-1]           0           0        0.00 
+                                       paddr[6-11]           0           0        0.00 
+                                    response[8-11]           0           0        0.00 
+                                   response[13-14]           0           0        0.00 
+                                   response[16-31]           0           0        0.00 
+                                unused_command_bit           0           0        0.00 
+
+Total Node Count     =        109 
+Toggled Node Count   =         78 
+Untoggled Node Count =         31 
+
+Toggle Coverage      =      71.55% (156 of 218 bins)
+
+=================================================================================
+=== Design Unit: work.sync_2ff
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.sync_2ff
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/sync_2ff.v
+------------------------------------IF Branch------------------------------------
+    8                                     382073     Count coming in to IF
+    8               1                      76484     
+    11              1                     305589     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       5         5         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.sync_2ff --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/sync_2ff.v
+    7               1                     382073     
+    9               1                      76484     
+    10              1                      76484     
+    12              1                     305589     
+    13              1                     305589     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                          4         4         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.sync_2ff
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+
+Total Node Count     =          2 
+Toggled Node Count   =          2 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (4 of 4 bins)
+
+=================================================================================
+=== Design Unit: work.tt_um_hust_apb_uart
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       1         1         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.tt_um_hust_apb_uart --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/tt_um_hust_apb_uart.v
+    13              1                          5     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        256       142       114    55.46%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.tt_um_hust_apb_uart
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                               ena           0           0        0.00 
+                                        paddr[0-1]           0           0        0.00 
+                                       paddr[6-11]           0           0        0.00 
+                                      prdata[8-11]           0           0        0.00 
+                                     prdata[13-14]           0           0        0.00 
+                                     prdata[16-31]           0           0        0.00 
+                                       uio_in[0-7]           0           0        0.00 
+                                       uio_oe[0-7]           0           0        0.00 
+                                      uio_out[0-7]           0           0        0.00 
+                                     unused_inputs           0           0        0.00 
+                                         uo_out[7]           0           0        0.00 
+
+Total Node Count     =        128 
+Toggled Node Count   =         71 
+Untoggled Node Count =         57 
+
+Toggle Coverage      =      55.46% (142 of 256 bins)
+
+=================================================================================
+=== Design Unit: work.uart_rx
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        24        23         1    95.83%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.uart_rx
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/uart_rx.v
+------------------------------------IF Branch------------------------------------
+    22                                  10157509     Count coming in to IF
+    22              1                      38242     
+    32              1                        174     
+    42              1                      45443     
+    45              1                    4972712     
+                                         5100938     All False Count
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    47                                   4972712     Count coming in to IF
+    47              1                    1346812     
+    58              1                    3625900     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    48                                   1346812     Count coming in to IF
+    48              1                      24462     
+                                         1322350     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    60                                   3625900     Count coming in to IF
+    60              1                     238829     
+                                         3387071     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    61                                    238829     Count coming in to CASE
+    62              1                      24458     
+    63              1                     161604     
+    69              1                      15839     
+    73              1                      36928     
+    78              1                    ***0***     
+Branch totals: 4 hits of 5 branches = 80.00%
+
+------------------------------------IF Branch------------------------------------
+    62                                     24458     Count coming in to IF
+    62              2                         84     
+    62              3                      24374     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                    161604     Count coming in to IF
+    66              1                      24358     
+    67              1                     137246     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                     24358     Count coming in to IF
+    66              2                      15841     
+    66              3                       8517     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    75                                     36928     Count coming in to IF
+    75              1                      24352     
+    76              1                      12576     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       7         7         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for Design Unit work.uart_rx --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/uart_rx.v
+----------------Focused Condition View-------------------
+Line       42 Item    1  (write_cfg || write_baud)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       47 Item    1  (rx_state == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       48 Item    1  ((~cfg[6] && rx_prev) && ~rx_sync)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       66 Item    1  (rx_idx == last_bit)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     15        15         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for Design Unit work.uart_rx --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/uart_rx.v
+----------------Focused Expression View-----------------
+Line       17 Item    1  (tick && (rx_phase == 7))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       18 Item    1  ((rx_state != 0) && (rx_state != 2))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       19 Item    1  ((rx_sample && (rx_state == 5)) && (~cfg[2] || rx_second_stop))
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       20 Item    1  (rx_stop_bad || ~rx_sync)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       65 Item    1  (rx_parity ^ rx_sync)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       70 Item    1  (rx_sync != rx_parity)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       74 Item    1  (rx_stop_bad || ~rx_sync)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       5         5         0   100.00%
+    FSM Transitions                  9         9         0   100.00%
+
+================================FSM Details================================
+
+FSM Coverage for Design Unit work.uart_rx --
+
+FSM_ID: rx_state
+    Current State Object : rx_state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  62               START                   2
+  63                DATA                   3
+  47                IDLE                   0
+  73                STOP                   5
+  69              PARITY                   4
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                   START               24462          
+                    DATA               24374          
+                    IDLE              108295          
+                    STOP               24356          
+                  PARITY               15841          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  62                   0               24374          START -> DATA                 
+  62                   1                  88          START -> IDLE                 
+  66                   2                8517          DATA -> STOP                  
+  66                   3               15841          DATA -> PARITY                
+  43                   4                  16          DATA -> IDLE                  
+  49                   5               24462          IDLE -> START                 
+  75                   6               24356          STOP -> IDLE                  
+  71                   7               15839          PARITY -> STOP                
+  43                   8                   2          PARITY -> IDLE                
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   5         5         0   100.00%
+        FSM Transitions              9         9         0   100.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      47        46         1    97.87%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.uart_rx --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/uart_rx.v
+    16              1                      30908     
+    17              1                   13596773     
+    18              1                     113499     
+    19              1                    1111944     
+    20              1                     123848     
+    21              1                   10157509     
+    23              1                      38242     
+    24              1                      38242     
+    25              1                      38242     
+    26              1                      38242     
+    27              1                      38242     
+    28              1                      38242     
+    29              1                      38242     
+    30              1                      38242     
+    31              1                      38242     
+    33              1                        174     
+    34              1                        174     
+    35              1                        174     
+    36              1                        174     
+    37              1                        174     
+    38              1                        174     
+    39              1                        174     
+    40              1                        174     
+    41              1                        174     
+    43              1                      45443     
+    44              1                      45443     
+    46              1                    4972712     
+    49              1                      24462     
+    50              1                      24462     
+    51              1                      24462     
+    52              1                      24462     
+    53              1                      24462     
+    54              1                      24462     
+    55              1                      24462     
+    56              1                      24462     
+    59              1                    3625900     
+    62              1                      24458     
+    64              1                     161604     
+    65              1                     161604     
+    66              1                      24358     
+    67              1                     137246     
+    70              1                      15839     
+    71              1                      15839     
+    74              1                      36928     
+    75              1                      24352     
+    76              1                      12576     
+    78              1                    ***0***     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         56        52         4    92.85%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.uart_rx
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                       last_bit[2]           0           0        0.00 
+                                        unused_cfg           0           0        0.00 
+
+Total Node Count     =         28 
+Toggled Node Count   =         26 
+Untoggled Node Count =          2 
+
+Toggle Coverage      =      92.85% (52 of 56 bins)
+
+=================================================================================
+=== Design Unit: work.uart_tx
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        25        24         1    96.00%
+
+================================Branch Details================================
+
+Branch Coverage for Design Unit work.uart_tx
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/uart_tx.v
+------------------------------------IF Branch------------------------------------
+    18                                  10004809     Count coming in to IF
+    18              1                      38242     
+    25              1                        174     
+    32              1                    8721578     
+    35              1                      28335     
+    44              1                     621200     
+                                          595280     All False Count
+Branch totals: 6 hits of 6 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    33                                   8721578     Count coming in to IF
+    33              1                       4143     
+                                         8717435     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    36                                     28335     Count coming in to IF
+    36              1                       4139     
+                                           24196     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                    621200     Count coming in to IF
+    46              1                      38681     
+                                          582519     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    47                                     38681     Count coming in to CASE
+    48              1                       4137     
+    53              1                      26234     
+    63              1                       2483     
+    67              1                       5827     
+    72              1                    ***0***     
+Branch totals: 4 hits of 5 branches = 80.00%
+
+------------------------------------IF Branch------------------------------------
+    54                                     26234     Count coming in to IF
+    54              1                       3977     
+    57              1                      22257     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    55                                      3977     Count coming in to IF
+    55              1                       2485     
+    55              2                       1492     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    56                                      3977     Count coming in to IF
+    56              1                       2485     
+    56              2                       1492     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                      5827     Count coming in to IF
+    68              1                       1856     
+    70              1                       3971     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      10        10         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for Design Unit work.uart_tx --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/uart_tx.v
+----------------Focused Condition View-------------------
+Line       32 Item    1  (tx_state == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       33 Item    1  (start_tx && ~cfg[5])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       35 Item    1  (tx_state == 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       36 Item    1  (~cts_sync && tick)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       46 Item    1  (tx_phase == 15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       54 Item    1  (tx_idx == last_bit)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       68 Item    1  (cfg[2] && ~tx_second_stop)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      7         7         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for Design Unit work.uart_tx --
+
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/uart_tx.v
+----------------Focused Expression View-----------------
+Line       16 Item    1  (tx_state == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       50 Item    1  (tx_parity ^ tx_data[0])
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       55 Item    1  (cfg[3]? tx_parity: 1'b1)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       60 Item    1  (tx_parity ^ tx_data[tx_idx+1])
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       6         6         0   100.00%
+    FSM Transitions                 11        11         0   100.00%
+
+================================FSM Details================================
+
+FSM Coverage for Design Unit work.uart_tx --
+
+FSM_ID: tx_state
+    Current State Object : tx_state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  48               START                   2
+  53                DATA                   3
+  67                STOP                   5
+  63              PARITY                   4
+  32                IDLE                   0
+  72            WAIT_CTS                   1
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                   START                4139          
+                    DATA                4137          
+                    STOP                3975          
+                  PARITY                2485          
+                    IDLE               42387          
+                WAIT_CTS                4143          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  51                   0                4137          START -> DATA                 
+  27                   1                   2          START -> IDLE                 
+  56                   2                1492          DATA -> STOP                  
+  56                   3                2485          DATA -> PARITY                
+  27                   4                 160          DATA -> IDLE                  
+  70                   5                3975          STOP -> IDLE                  
+  65                   6                2483          PARITY -> STOP                
+  27                   7                   2          PARITY -> IDLE                
+  34                   8                4143          IDLE -> WAIT_CTS              
+  72                   9                   4          WAIT_CTS -> IDLE              
+  38                  10                4139          WAIT_CTS -> START             
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   6         6         0   100.00%
+        FSM Transitions             11        11         0   100.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      36        35         1    97.22%
+
+================================Statement Details================================
+
+Statement Coverage for Design Unit work.uart_tx --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File C:/Engineering/TKS_EDABK/SPI2APB_UART/src/uart_tx.v
+    15              1                      30908     
+    16              1                      23026     
+    17              1                   10004809     
+    19              1                      38242     
+    20              1                      38242     
+    21              1                      38242     
+    22              1                      38242     
+    23              1                      38242     
+    24              1                      38242     
+    26              1                        174     
+    27              1                        174     
+    28              1                        174     
+    29              1                        174     
+    30              1                        174     
+    31              1                        174     
+    34              1                       4143     
+    37              1                       4139     
+    38              1                       4139     
+    39              1                       4139     
+    40              1                       4139     
+    41              1                       4139     
+    42              1                       4139     
+    45              1                     621200     
+    49              1                       4137     
+    50              1                       4137     
+    51              1                       4137     
+    55              1                       3977     
+    56              1                       3977     
+    58              1                      22257     
+    59              1                      22257     
+    60              1                      22257     
+    64              1                       2483     
+    65              1                       2483     
+    69              1                       1856     
+    70              1                       3971     
+    72              1                    ***0***     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         34        30         4    88.23%
+
+================================Toggle Details================================
+
+Toggle Coverage for Design Unit work.uart_tx
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                       last_bit[2]           0           0        0.00 
+                                        unused_cfg           0           0        0.00 
+
+Total Node Count     =         17 
+Toggled Node Count   =         15 
+Untoggled Node Count =          2 
+
+Toggle Coverage      =      88.23% (30 of 34 bins)
+
+
+Total Coverage By Design Unit (filtered view): 95.15%
+

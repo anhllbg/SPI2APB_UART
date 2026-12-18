@@ -1,0 +1,2 @@
+var g_data = {"16":[15,"u_rx_sync",1],"17":[15,"u_cts_sync",1],"18":[15,"u_apb_regs",1],"19":[15,"u_baud_timing",1],"20":[15,"u_uart_tx",1],"21":[15,"u_uart_rx",1],"22":[15,"u_irq_ctrl",1],"23":[15,"u_rts_ctrl",1],"15":[14,"core",1],"14":[13,"core",1],"25":[24,"bridge",1],"27":[26,"u_rx_sync",1],"28":[26,"u_cts_sync",1],"29":[26,"u_apb_regs",1],"30":[26,"u_baud_timing",1],"31":[26,"u_uart_tx",1],"32":[26,"u_uart_rx",1],"33":[26,"u_irq_ctrl",1],"34":[26,"u_rts_ctrl",1],"26":[24,"core",1],"24":[13,"wrapper",1],"13":[-1,"tb_spec",1]};
+processInstLinks(g_data);
