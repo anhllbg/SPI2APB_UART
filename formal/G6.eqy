@@ -1,0 +1,40 @@
+[gold]
+read_verilog -sv rtl/*.v
+prep -flatten -top apb_uart
+cd apb_uart
+rename core.u_uart_tx.tx_state observed_state
+expose w:observed_state
+cd ..
+read_verilog -DGOLD_RTL observe.v
+prep -top check_uart -flatten
+async2sync
+opt_clean
+check -assert
+
+[gate]
+read_liberty -ignore_miss_func -ignore_miss_dir -ignore_miss_data_latch sky130.lib
+read_verilog apb_uart_g4.v
+prep -flatten -top apb_uart
+cd apb_uart
+rename core.u_uart_tx.tx_state observed_state
+expose w:observed_state
+cd ..
+read_verilog observe.v
+prep -top check_uart -flatten
+async2sync
+opt_clean
+check -assert
+
+[match check_uart]
+nodefault
+gold-nomatch dut.observed_state
+gold-match *
+[collect check_uart]
+group *
+
+[strategy induct]
+use sby
+depth 4
+engine smtbmc bitwuzla
+
+

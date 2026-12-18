@@ -1,0 +1,2 @@
+# PASS tb_de2_spi_uart: PLL, reset, SPI, UART 115200 8N1, LCD 16x2
+# Errors: 0, Warnings: 0

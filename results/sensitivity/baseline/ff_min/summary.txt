@@ -1,0 +1,1 @@
+setup_ws=21.47925276 hold_ws=0.05628953 setup_tns=0.00000000 hold_tns=0.00000000

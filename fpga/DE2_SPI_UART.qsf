@@ -1,0 +1,100 @@
+# DE2-115, JP6 = 3.3 V, JP7 = 2.5 V
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE115F29C7
+set_global_assignment -name TOP_LEVEL_ENTITY de2_spi_uart
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 1
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "2.5 V"
+
+# Project sources use relative paths to the original RTL.
+set_global_assignment -name VERILOG_FILE de2_spi_uart.v
+set_global_assignment -name VERILOG_FILE pll_25mhz.v
+set_global_assignment -name VERILOG_FILE lcd_controller.v
+set_global_assignment -name VERILOG_FILE lcd_display.v
+set_global_assignment -name VERILOG_FILE ../src/tt_um_hust_apb_uart.v
+set_global_assignment -name VERILOG_FILE ../src/spi2apb.v
+set_global_assignment -name VERILOG_FILE ../src/apb_uart_core.v
+set_global_assignment -name VERILOG_FILE ../src/apb_regs.v
+set_global_assignment -name VERILOG_FILE ../src/sync_2ff.v
+set_global_assignment -name VERILOG_FILE ../src/baud_timing.v
+set_global_assignment -name VERILOG_FILE ../src/uart_tx.v
+set_global_assignment -name VERILOG_FILE ../src/uart_rx.v
+set_global_assignment -name VERILOG_FILE ../src/rts_ctrl.v
+set_global_assignment -name VERILOG_FILE ../src/irq_ctrl.v
+set_global_assignment -name VERILOG_FILE ../src/apb_uart.v
+set_global_assignment -name SDC_FILE DE2_SPI_UART.sdc
+
+set_location_assignment PIN_Y2 -to CLOCK_50
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CLOCK_50
+set_location_assignment PIN_M23 -to KEY0_N
+set_instance_assignment -name IO_STANDARD "2.5 V" -to KEY0_N
+
+# JP5 pins 1-6, in order. All signals named from the FPGA side.
+set_location_assignment PIN_AB22 -to UART_TX
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to UART_TX
+set_location_assignment PIN_AC15 -to UART_RX
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to UART_RX
+set_location_assignment PIN_AB21 -to SPI_SCLK
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SPI_SCLK
+set_location_assignment PIN_Y17 -to SPI_MOSI
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SPI_MOSI
+set_location_assignment PIN_AC21 -to SPI_MISO
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SPI_MISO
+set_location_assignment PIN_Y16 -to SPI_CS_N
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SPI_CS_N
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to SPI_CS_N
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to UART_RX
+set_instance_assignment -name CURRENT_STRENGTH_NEW "8MA" -to SPI_MISO
+set_instance_assignment -name CURRENT_STRENGTH_NEW "8MA" -to UART_TX
+set_instance_assignment -name CURRENT_STRENGTH_NEW "8MA" -to LEDG[*]
+set_instance_assignment -name SLEW_RATE 0 -to LEDG[*]
+
+set_location_assignment PIN_E21 -to LEDG[0]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[0]
+set_location_assignment PIN_E22 -to LEDG[1]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[1]
+set_location_assignment PIN_E25 -to LEDG[2]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[2]
+set_location_assignment PIN_E24 -to LEDG[3]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[3]
+set_location_assignment PIN_H21 -to LEDG[4]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[4]
+set_location_assignment PIN_G20 -to LEDG[5]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[5]
+set_location_assignment PIN_G22 -to LEDG[6]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[6]
+set_location_assignment PIN_G21 -to LEDG[7]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[7]
+set_location_assignment PIN_F17 -to LEDG[8]
+set_instance_assignment -name IO_STANDARD "2.5 V" -to LEDG[8]
+
+# On-board HD44780, Terasic DE2-115 Table 4-6. LCD_BLON is not used.
+set_location_assignment PIN_L3 -to LCD_DATA[0]
+set_location_assignment PIN_L1 -to LCD_DATA[1]
+set_location_assignment PIN_L2 -to LCD_DATA[2]
+set_location_assignment PIN_K7 -to LCD_DATA[3]
+set_location_assignment PIN_K1 -to LCD_DATA[4]
+set_location_assignment PIN_K2 -to LCD_DATA[5]
+set_location_assignment PIN_M3 -to LCD_DATA[6]
+set_location_assignment PIN_M5 -to LCD_DATA[7]
+set_location_assignment PIN_L4 -to LCD_EN
+set_location_assignment PIN_M1 -to LCD_RW
+set_location_assignment PIN_M2 -to LCD_RS
+set_location_assignment PIN_L5 -to LCD_ON
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LCD_DATA[*]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LCD_EN
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LCD_RW
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LCD_RS
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LCD_ON
+set_instance_assignment -name CURRENT_STRENGTH_NEW "8MA" -to LCD_*
+
+set_global_assignment -name LAST_QUARTUS_VERSION "13.0 SP1"
+
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

@@ -1,0 +1,17 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE115F29C7
+set_global_assignment -name TOP_LEVEL_ENTITY apb_uart
+set_global_assignment -name SDC_FILE apb_uart_25.sdc
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 2
+
+set_global_assignment -name LAST_QUARTUS_VERSION "13.0 SP1"
+set_global_assignment -name VERILOG_FILE ../../src/sync_2ff.v
+set_global_assignment -name VERILOG_FILE ../../src/apb_regs.v
+set_global_assignment -name VERILOG_FILE ../../src/baud_timing.v
+set_global_assignment -name VERILOG_FILE ../../src/uart_tx.v
+set_global_assignment -name VERILOG_FILE ../../src/uart_rx.v
+set_global_assignment -name VERILOG_FILE ../../src/irq_ctrl.v
+set_global_assignment -name VERILOG_FILE ../../src/rts_ctrl.v
+set_global_assignment -name VERILOG_FILE ../../src/apb_uart_core.v
+set_global_assignment -name VERILOG_FILE ../../src/apb_uart.v

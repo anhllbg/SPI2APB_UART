@@ -1,0 +1,110 @@
+# BEGIN T01 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T01 RESET_HARD
+# PART_RESULT T01 RESET_HARD checked=2010 errors=0 samples=28 unit=recovery_pairs
+# PART_BEGIN T01 RESET_SOFT
+# PENDING T01 D1 soft-reset RTS timing and C0 clock origin await official confirmation
+# PART_RESULT T01 RESET_SOFT checked=2066 errors=0 samples=28 unit=recovery_pairs
+# RESULT T01 checked=4076 errors=0 assumption_checks=56 pending=1
+# BEGIN T02 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T02 APB_PHASE
+# UNMEASURED T02 exact internal commit edge through APB
+# PART_RESULT T02 APB_PHASE checked=61 errors=0 samples=0 unit=checks_only
+# PART_BEGIN T02 APB_STROBE
+# PART_RESULT T02 APB_STROBE checked=46538 errors=0 samples=0 unit=checks_only
+# RESULT T02 checked=46599 errors=0 assumption_checks=0 pending=0
+# BEGIN T03 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T03 APB_ADDRESS
+# PART_RESULT T03 APB_ADDRESS checked=40995 errors=0 samples=0 unit=checks_only
+# PART_BEGIN T03 APB_BUSY
+# PART_RESULT T03 APB_BUSY checked=557 errors=0 samples=0 unit=checks_only
+# RESULT T03 checked=41552 errors=0 assumption_checks=0 pending=0
+# BEGIN T04 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T04 BAUD_RECONFIG
+# PART_RESULT T04 BAUD_RECONFIG checked=122 errors=0 samples=0 unit=checks_only
+# PART_BEGIN T04 BAUD_TIMING
+# PART_RESULT T04 BAUD_TIMING checked=1834 errors=0 samples=87 unit=measurements
+# RESULT T04 checked=1956 errors=0 assumption_checks=0 pending=0
+# BEGIN T05 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T05 TX_MATRIX
+# PART_RESULT T05 TX_MATRIX checked=28151 errors=0 samples=984 unit=frames
+# PART_BEGIN T05 TX_DISABLE
+# UNMEASURED T05 first cycle tx_done through core APB
+# PART_RESULT T05 TX_DISABLE checked=529 errors=0 samples=0 unit=checks_only
+# RESULT T05 checked=28680 errors=0 assumption_checks=30 pending=0
+# BEGIN T06 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T06 TX_CTS
+# PART_RESULT T06 TX_CTS checked=480 errors=0 samples=0 unit=checks_only
+# RESULT T06 checked=480 errors=0 assumption_checks=0 pending=0
+# BEGIN T07 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T07 RX_MATRIX
+# PART_RESULT T07 RX_MATRIX checked=12925 errors=0 samples=984 unit=frames
+# PART_BEGIN T07 RX_TOLERANCE
+# PART_RESULT T07 RX_TOLERANCE checked=339697 errors=0 samples=18816 unit=frames
+# RESULT T07 checked=352622 errors=0 assumption_checks=0 pending=0
+# BEGIN T08 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T08 RX_STREAM
+# PART_RESULT T08 RX_STREAM checked=14753 errors=0 samples=1792 unit=characters
+# RESULT T08 checked=14753 errors=0 assumption_checks=0 pending=0
+# BEGIN T09 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T09 RX_ERRORS
+# PART_RESULT T09 RX_ERRORS checked=1704 errors=0 samples=0 unit=checks_only
+# PART_BEGIN T09 RX_BUFFER
+# PART_RESULT T09 RX_BUFFER checked=133 errors=0 samples=0 unit=checks_only
+# PART_BEGIN T09 RX_RACE
+# PART_RESULT T09 RX_RACE checked=508 errors=0 samples=22 unit=scenarios
+# RESULT T09 checked=2345 errors=0 assumption_checks=234 pending=0
+# BEGIN T10 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T10 RX_START
+# PENDING T10 D13 cancelling START on valid config write is RTL policy
+# PENDING T10 D8 noise scope outside tested baud, phase and pulse patterns remains undefined
+# PART_RESULT T10 RX_START checked=4463 errors=0 samples=84 unit=pulses
+# RESULT T10 checked=4463 errors=0 assumption_checks=91 pending=2
+# BEGIN T11 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T11 RX_FLOW
+# PART_RESULT T11 RX_FLOW checked=147 errors=0 samples=0 unit=checks_only
+# RESULT T11 checked=147 errors=0 assumption_checks=9 pending=0
+# BEGIN T12 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T12 IRQ_SOURCES
+# UNMEASURED T12 exact RX flag edge via polling
+# PART_RESULT T12 IRQ_SOURCES checked=133 errors=0 samples=0 unit=checks_only
+# RESULT T12 checked=133 errors=0 assumption_checks=0 pending=0
+# BEGIN T13 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T13 DUPLEX
+# PART_RESULT T13 DUPLEX checked=16129 errors=0 samples=144 unit=duplex_runs
+# PART_BEGIN T13 RANDOM_SEQUENCE
+# PART_RESULT T13 RANDOM_SEQUENCE checked=24348 errors=0 samples=1000 unit=operations
+# RESULT T13 checked=40477 errors=0 assumption_checks=0 pending=0
+# BEGIN T14 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T14 SPI_REGISTERS
+# PART_RESULT T14 SPI_REGISTERS checked=57 errors=0 samples=0 unit=checks_only
+# PART_BEGIN T14 SPI_ERRORS
+# PART_RESULT T14 SPI_ERRORS checked=107 errors=0 samples=0 unit=checks_only
+# PART_BEGIN T14 SPI_ABORT
+# PENDING T14 D10 edge=8 phase=4 raw_CS_offset_ns=-1 observed=00000003
+# PENDING T14 D10 edge=8 phase=4 raw_CS_offset_ns=1 observed=00000003
+# PENDING T14 D10 edge=8 phase=36 raw_CS_offset_ns=-1 observed=00000003
+# PENDING T14 D10 edge=8 phase=36 raw_CS_offset_ns=1 observed=00000003
+# PENDING T14 D10 edge=48 phase=4 raw_CS_offset_ns=-1 observed=00000011
+# PENDING T14 D10 edge=48 phase=4 raw_CS_offset_ns=1 observed=00000011
+# PENDING T14 D10 edge=48 phase=36 raw_CS_offset_ns=-1 observed=00000011
+# PENDING T14 D10 edge=48 phase=36 raw_CS_offset_ns=1 observed=00000011
+# PART_RESULT T14 SPI_ABORT checked=73 errors=0 samples=0 unit=checks_only
+# PART_BEGIN T14 SPI_TIMING
+# PENDING T14 D12 raw-CS SPEC expected=0 actual=1 phase=4
+# PENDING T14 D12 raw-CS SPEC expected=0 actual=1 phase=36
+# PART_RESULT T14 SPI_TIMING checked=130 errors=0 samples=0 unit=checks_only
+# RESULT T14 checked=367 errors=0 assumption_checks=2 pending=10
+# BEGIN T15 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN T15 WRAPPER_PINS
+# PART_RESULT T15 WRAPPER_PINS checked=34 errors=0 samples=0 unit=checks_only
+# PART_BEGIN T15 WRAPPER_DATA
+# PENDING T15 D10 official CS setup/high/hold minimums await confirmation
+# PENDING T15 D11 extra bits and nonzero dummy checked as RTL/ASSUMPTION
+# PART_RESULT T15 WRAPPER_DATA checked=113 errors=0 samples=0 unit=checks_only
+# RESULT T15 checked=147 errors=0 assumption_checks=4 pending=2
+# BEGIN B01 seed=12345 quick=0 phase_sweep=0
+# PART_BEGIN B01 HIGH_BAUD
+# PART_RESULT B01 HIGH_BAUD checked=44004 errors=0 samples=1517 unit=data_patterns_and_measurements
+# RESULT B01 checked=44004 errors=0 assumption_checks=0 pending=0
+# TB_SUCCESS checked=582801 assumption_checks=426 assumption_errors=0 pending=15
+# SCOPE CORE/SPEC and RTL/ASSUMPTION checks completed; review PENDING and UNMEASURED before spec acceptance.

@@ -26,8 +26,9 @@ COMPILE_ARGS    += -DUNIT_DELAY=\#1
 VERILOG_SOURCES += $(PDK_ROOT)/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v
 VERILOG_SOURCES += $(PDK_ROOT)/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v
 
-# this gets copied in by the GDS action workflow
-VERILOG_SOURCES += $(PWD)/gate_level_netlist.v
+# Use gate_level_netlist.v if supplied by CI, otherwise fall back to final STA_16 post-layout powered netlist
+GATE_NETLIST ?= $(if $(wildcard $(PWD)/gate_level_netlist.v),$(PWD)/gate_level_netlist.v,$(abspath $(PWD)/../layout/pnl/tt_um_hust_apb_uart.pnl.v))
+VERILOG_SOURCES += $(GATE_NETLIST)
 
 endif
 

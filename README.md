@@ -1,40 +1,78 @@
-# SPI2APB_UART
+# SPI–APB–UART trên SKY130 và FPGA DE2-115
 
-Repository **private** hợp nhất cho thiết kế **APB–UART có cầu SPI (`tt_um_hust_apb_uart`)** hướng tới Tiny Tapeout (SKY130A), gồm mã nguồn RTL/build, kiểm thử tích hợp cocotb, flow vật lý LibreLane + ECO và bộ sơ đồ kiến trúc/dataflow.
+Thiết kế **APB–UART tích hợp cầu SPI (`tt_um_hust_apb_uart`)** hỗ trợ truyền nhận song công (full-duplex), cấu hình khung linh hoạt (24 định dạng), bộ chia baud phân số, điều khiển luồng phần cứng CTS/RTS và ngắt IRQ. Môi trường kiểm chứng có thể truy cập trực tiếp bus APB 32 bit (`apb_uart`), trong khi trên Tiny Tapeout và demo FPGA DE2-115, host bên ngoài giao tiếp qua cầu SPI–APB (`spi2apb`).
 
-## Nguồn lịch sử hợp nhất
+Bản thiết kế vật lý chốt cuối là **STA_16, phương án T08**, triển khai trên **SKY130A HD** tại xung nhịp **25 MHz (40 ns)** và kiểm tra sau đi dây trên đủ **9 góc PVT/RC**.
 
-Nhánh `main` của repository này hợp nhất không mất lịch sử từ hai nguồn:
-- Nhập ban đầu private (`SPI2APB_UART`): commit `c14f8136f11e3e313ecbe8df27ccc1f8ee91119b`.
-- Nguồn Tiny Tapeout thượng nguồn (`tinytapeout/main`, `https://github.com/anhllbg/apb-uart-tinytapeout.git`): commit `5c5f0f54daf9dbe28ed9cf5e3a26c7c07ac744e8` (67 commit).
+[Kiến trúc và thanh ghi](docs/architecture.md) · [Sơ đồ Draw.io & Waveform](diagrams/functional_dataflow/README.md) · [Testplan](docs/verification/testplan.md) · [Kết quả kiểm chứng & Coverage](docs/verification/results.md) · [Lịch sử tối ưu](docs/development.md) · [Demo FPGA](fpga/README.md)
 
-## Cấu trúc mã nguồn và nguyên tắc một cây build duy nhất
+## Kết quả thiết kế vật lý (STA_16 · T08)
 
-- [`src/`](src/): **cây triển khai chính (canonical)** dùng cho build Tiny Tapeout, mô phỏng RTL/GL và flow vật lý, được khai báo trong [`info.yaml`](info.yaml) và [`test/Makefile`](test/Makefile) (top module `tt_um_hust_apb_uart`, gồm đúng 11 file Verilog dự án; `src/project.v` là file mẫu thừa từ template, không nằm trong danh sách build).
-- [`rtl/`](rtl/): **bản chụp RTL tham chiếu cho đợt rà soát sơ đồ**, giữ nguyên không chỉnh sửa. Toàn bộ 11/11 file trong `rtl/` có nội dung UTF-8 sau chuẩn hóa dòng mới (CRLF/LF và BOM) khớp tuyệt đối với 11 file dự án trong `src/` và khớp [`flow/rtl_hashes.json`](flow/rtl_hashes.json) (chỉ khác SHA256 thô do ký tự xuống dòng). Không trộn lẫn `src/` và `rtl/` trong cùng một danh sách build.
+| Thông số | Kết quả | Điều kiện |
+|---|---:|---|
+| Xung nhịp thiết kế | 25 MHz | Chu kỳ 40 ns |
+| Tốc độ UART cao nhất đã kiểm tra | 921.600 baud | Mô phỏng RTL, testcase B01 |
+| Tần số ước tính theo setup | 42,85 MHz | SS, RC danh định |
+| Setup slack nhỏ nhất | +16,6294 ns | SS, RC max |
+| Hold slack nhỏ nhất | +0,0563 ns | FF, RC min |
+| Công suất ước tính tại SS / FF / TT | 0,242428 / 0,356065 / 0,303886 mW | RC danh định, 25 MHz |
+| Công suất lớn nhất trong 9 góc | 0,360342 mW | FF, RC max |
+| Diện tích standard cell sau đi dây | 11.238,3 µm² | Theo báo cáo STA_16 |
+| Diện tích die | 17.954,7 µm² | Tile Tiny Tapeout 1×1 (161 × 111,52 µm) |
+| Kiểm tra vật lý & DRV | 0 lỗi | DRC (Magic & KLayout) = 0, LVS = 0, Antenna = 0, Slew/Cap/Fanout = 0 |
 
-## Tài liệu, kiểm thử và flow vật lý
+[Chi tiết 9 góc PVT/RC](docs/physical-design.md) · [Số liệu gốc](results/post_layout/metrics.json) · [Kiểm tra sản xuất](results/post_layout/manufacturability.rpt) · [Layout GDSII](layout/gds/tt_um_hust_apb_uart.gds)
 
-- [Tài liệu dự án và bảng chân Tiny Tapeout](docs/info.md)
-- [Kiểm thử tích hợp RTL / functional gate-level bằng cocotb](test/README.md) (`test/Makefile`, `test/test.py`, `test/tb.v`)
-- [Hướng dẫn build layout LibreLane 3.0.14 + ECO và STA 9 corner](flow/README.md) (`flow/run.sh`, `flow/check_results.py`, `flow/tests/`)
-- Báo cáo PPA/STA lịch sử nhập từ nhánh Tiny Tapeout: [`flow/PPA_RESULTS.md`](flow/PPA_RESULTS.md), [`flow/PROGRESS.md`](flow/PROGRESS.md). Các số liệu này là **bằng chứng bản chụp lịch sử** của lần chạy trước, không phải kết quả tổng hợp, layout hay STA mới của đợt hợp nhất Git này.
+## Phạm vi kiểm chứng & Code Coverage
 
-## Sơ đồ kiến trúc, dataflow và đối chiếu
+| Đối tượng | Phương pháp | Kết quả |
+|---|---|---|
+| Lõi và wrapper mức RTL | Testbench Verilog (`tb/tb_spec.v`, seed `12345`) | [T01–T15 & B01 đạt](results/verification/rtl_regression.csv), **582.801** phép so, **0 lỗi** |
+| **Code Coverage mức RTL** | **Questa 2025.2 (`+cover=bcesft` trên 11 module `src/`)** | **95,15% tổng** ([Statements 99,12% · Branches 98,47% · Conditions 100% · FSM States 100%](results/verification/coverage/README.md)) |
+| Lõi APB trực tiếp | 20 test công khai trên RTL và netlist Yosys | [20/20 ở mỗi mức](results/verification/public_rtl_vs_netlist.csv), 565.688 phép so, 0 lỗi |
+| Tương đương RTL ↔ Netlist | Formal EQY (quy nạp sau reset) | [Tương đương trên 37 bit ngõ ra](results/verification/eqy.log) |
+| Wrapper sau đi dây (Post-Route) | Mô phỏng SPI có back-annotate SDF tại TT/nom, SS/max, FF/min | [3/3 góc đạt 0 lỗi](docs/verification/results.md#sdf) |
+| Kiểm thử tích hợp wrapper | cocotb + Icarus Verilog (`test/test.py`) | Kiểm tra SPI/lỗi, UART TX 8N1 & RX 8N1 trên chân ngoài |
 
-- [Sơ đồ draw.io chính](diagrams/functional_dataflow/APB_UART_FUNCTIONAL_DATAFLOW.drawio): 11 trang module, mở và chỉnh sửa trực tiếp bằng Draw.io Integration trong VS Code hoặc diagrams.net.
-- [Ảnh xem trước](diagrams/functional_dataflow/previews/) và [hướng dẫn sơ đồ](diagrams/functional_dataflow/README.md).
-- [24 waveform WaveDrom đo từ RTL](diagrams/functional_dataflow/waveforms/index.html), [mã nguồn và lệnh tái tạo](diagrams/functional_dataflow/waveforms/README.md); FSM dùng màu pastel thống nhất.
-- [Đối chiếu specs và RTL](diagrams/architecture_viterbi/DOI_CHIEU_SPECS_VA_RTL.md).
+**Lưu ý phạm vi:** Log kiểm thử ghi nhận 15 điểm `PENDING` và 3 mốc `UNMEASURED` (xem [chi tiết giới hạn](docs/verification/results.md)). Bộ 20 test công khai truy cập APB trực tiếp nên chỉ áp dụng ở mức RTL/netlist của `apb_uart`, không áp dụng trực tiếp trên wrapper SPI sau layout.
 
-`tt_um_hust_apb_uart` tích hợp `spi2apb` và `apb_uart_core`. Các bản trong `diagrams/architecture_viterbi/` và `diagrams/RTL_FUNCTIONAL_ARCHITECTURE.drawio` là tài liệu tham khảo lịch sử; file trong `diagrams/functional_dataflow/` ở trên là sơ đồ chính.
+## Cấu trúc thư mục & nguyên tắc một cây build duy nhất
 
-Đã vẽ lại **11 trang /36 vùng** theo dạng trình bày phần cứng: tên khối tiếng Anh, tách `DATAPATH`/`CONTROL FSM` ở3 module có FSM, giữ11 ID trang và RTL. Hai worker Orca Antigravity Gemini4NeonHigh cùng thực hiện và review chéo; Codex hoàn tất phần sửa/kiểm tra còn lại sau khi Antigravity hết quota, theo yêu cầu người dùng. [Hồ sơ kiểm tra](diagrams/functional_dataflow/VERIFICATION.json) lưu hash, kiểm tra net/geometry, ảnh kiến trúc/trạng thái và waveform và khả năng mở/chỉnh sửa Draw.io.
+| Thư mục | Nội dung |
+|---|---|
+| [`src/`](src/) | **Cây RTL build chính (canonical)**: đúng 11 file Verilog dự án + `config.json` (STA_16 T08) |
+| [`rtl/`](rtl/) | Bản RTL tham chiếu có chú thích tiếng Việt để đọc song song với sơ đồ (`src/` là cây dùng cho build/sim/layout) |
+| [`tb/`](tb/) | Testbench tự kiểm tra `tb_spec.v` (T01–T15, B01) và test SPI sau đi dây `tb/post_route/tb_sta16_spi.v` |
+| [`test/`](test/) | Test tích hợp wrapper dùng cocotb (`test.py`, `tb.v`, `Makefile`) hỗ trợ cả RTL và `GATES=yes` |
+| [`formal/`](formal/) | Cấu hình EQY (`G6.eqy`), mô hình quan sát (`observe.v`) và script chạy LEC |
+| [`flow/`](flow/) | Script LibreLane 3.0.14 (STA_16 T08), tổng hợp/STA trước layout và khảo sát độ nhạy SDC |
+| [`layout/`](layout/) | GDSII, ảnh layout, DEF, LEF, 9× LIB, 9× SDF, 3× SPEF, netlist (`.nl.v`, `.pnl.v`) và `.sdc` |
+| [`results/`](results/) | Toàn bộ báo cáo 9 góc sau layout, trước layout, tổng hợp, EQY, SDF, log TB và **Code Coverage** (`results/verification/coverage/`) |
+| [`fpga/`](fpga/) | Project Quartus DE2-115, LCD 16×2, testbench board và firmware ESP32 demo |
+| [`diagrams/`](diagrams/) | Sơ đồ kiến trúc/dataflow Draw.io (`APB_UART_FUNCTIONAL_DATAFLOW.drawio`), ảnh preview và bộ waveform WaveDrom |
+| [`docs/`](docs/) | Đặc tả kiến trúc, thiết kế vật lý, đường găng, lịch sử STA_01–STA_16, testplan và kết quả kiểm chứng |
 
-Kiểm tra sơ đồ không thay thế mô phỏng, formal, synthesis hoặc STA. Chưa có toàn văn Specs 1.2; các điểm E3 `pstrb[0]`, RTS `reset_pending`, MISO theo `cs_sync` và RX lấy mẫu đơn vẫn được ghi rõ theo RTL hiện hành.
+## Chạy nhanh từ thư mục gốc
 
-## Cấu hình GitHub Actions cho repository private
+Trên Linux/WSL (Icarus Verilog + GNU Make):
 
-Để các lần commit cập nhật sơ đồ/tài liệu không tự động kích hoạt flow vật lý nặng hoặc xuất bản GitHub Pages:
-- [`.github/workflows/test.yaml`](.github/workflows/test.yaml): giữ nguyên chạy tự động khi `push` và thủ công qua `workflow_dispatch` (mô phỏng chức năng RTL với Icarus Verilog + cocotb).
-- [`.github/workflows/gds.yaml`](.github/workflows/gds.yaml) (GDS + precheck + GL test + Pages viewer), [`.github/workflows/docs.yaml`](.github/workflows/docs.yaml) và [`.github/workflows/fpga.yaml`](.github/workflows/fpga.yaml): chỉ kích hoạt thủ công qua **`workflow_dispatch`** (đã bỏ trigger `push`), giữ nguyên toàn bộ cấu hình job, phiên bản công cụ và ràng buộc.
+```bash
+make smoke          # Chạy nhanh T01 (reset)
+make full           # Chạy đầy đủ T01–T15 và B01 (seed 12345)
+make wrapper        # Chạy test tích hợp cocotb (test/test.py)
+make wrapper GATES=yes  # Chạy cocotb trên netlist sau layout (layout/pnl/)
+make synth          # Tổng hợp lõi và wrapper (Yosys + SKY130A)
+make sta            # STA trước layout ở TT, SS, FF (OpenSTA)
+make lec            # Kiểm tra tương đương logic EQY
+make sensitivity    # Khảo sát 3 cấu hình SDC trên netlist sau đi dây
+```
+
+Hoặc chạy lại mô phỏng + Code Coverage bằng **Questa** trên Windows/Linux theo lệnh trong [results/verification/coverage/README.md](results/verification/coverage/README.md).
+
+Các workflow GitHub Actions gồm [`test.yaml`](.github/workflows/test.yaml) (cocotb RTL), [`rtl.yaml`](.github/workflows/rtl.yaml) (chạy thủ công `workflow_dispatch`) và [`layout.yaml`](.github/workflows/layout.yaml) (chạy thủ công `workflow_dispatch`).
+
+## Layout sau đi dây
+
+[![Layout SPI–APB–UART sau đi dây](layout/render/tt_um_hust_apb_uart.png)](layout/gds/tt_um_hust_apb_uart.gds)
+
+[Thông tin chân Tiny Tapeout](info.yaml) · [Tài liệu Tiny Tapeout](docs/info.md) · [Mã kiểm tra SHA-256](SHA256SUMS)

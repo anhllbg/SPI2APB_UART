@@ -1,0 +1,84 @@
+# vsim -c -quiet -voptargs="+acc" -t 1ps -lib work tb_sta16_spi -sdfmax "/tb_sta16_spi/dut=layout/sdf/max_ss_100C_1v60/tt_um_hust_apb_uart__max_ss_100C_1v60.sdf" -do "onfinish stop; run -all; quit -f" 
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5650): (vopt-2685) [TFMPC] - Too few port connections for '_1304__62'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5650): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5887): (vopt-2685) [TFMPC] - Too few port connections for 'clkload0'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5887): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5888): (vopt-2685) [TFMPC] - Too few port connections for 'clkload1'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5888): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5889): (vopt-2685) [TFMPC] - Too few port connections for 'clkload10'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5889): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5890): (vopt-2685) [TFMPC] - Too few port connections for 'clkload11'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5890): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5891): (vopt-2685) [TFMPC] - Too few port connections for 'clkload12'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5891): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5892): (vopt-2685) [TFMPC] - Too few port connections for 'clkload13'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5892): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5893): (vopt-2685) [TFMPC] - Too few port connections for 'clkload14'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5893): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5894): (vopt-2685) [TFMPC] - Too few port connections for 'clkload15'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5894): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5895): (vopt-2685) [TFMPC] - Too few port connections for 'clkload2'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5895): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5896): (vopt-2685) [TFMPC] - Too few port connections for 'clkload3'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5896): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5897): (vopt-2685) [TFMPC] - Too few port connections for 'clkload4'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5897): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5898): (vopt-2685) [TFMPC] - Too few port connections for 'clkload5'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5898): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5899): (vopt-2685) [TFMPC] - Too few port connections for 'clkload6'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5899): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5900): (vopt-2685) [TFMPC] - Too few port connections for 'clkload7'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5900): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5901): (vopt-2685) [TFMPC] - Too few port connections for 'clkload8'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5901): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5902): (vopt-2685) [TFMPC] - Too few port connections for 'clkload9'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(5902): (vopt-2718) [TFMPC] - Missing connection for port 'X'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6089): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6089): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6090): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_63'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6090): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6091): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_64'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6091): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6092): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_65'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6092): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6093): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_66'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6093): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6094): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_67'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6094): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6095): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_68'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6095): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6096): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_69'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6096): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6097): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_70'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6097): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6098): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_71'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6098): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6099): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_72'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6099): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6100): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_73'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6100): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6101): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_74'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6101): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6102): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_75'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6102): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6103): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_76'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6103): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6104): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_77'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6104): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6105): (vopt-2685) [TFMPC] - Too few port connections for 'tt_um_hust_apb_uart_78'.  Expected 2, found 1.
+# ** Warning: layout/nl/tt_um_hust_apb_uart.nl.v(6105): (vopt-2718) [TFMPC] - Missing connection for port 'HI'.
+# ** Warning: (vsim-SDF-3438) layout/sdf/max_ss_100C_1v60/tt_um_hust_apb_uart__max_ss_100C_1v60.sdf(1752): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) layout/sdf/max_ss_100C_1v60/tt_um_hust_apb_uart__max_ss_100C_1v60.sdf(1753): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) layout/sdf/max_ss_100C_1v60/tt_um_hust_apb_uart__max_ss_100C_1v60.sdf(1754): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) layout/sdf/max_ss_100C_1v60/tt_um_hust_apb_uart__max_ss_100C_1v60.sdf(1755): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) layout/sdf/max_ss_100C_1v60/tt_um_hust_apb_uart__max_ss_100C_1v60.sdf(1756): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) layout/sdf/max_ss_100C_1v60/tt_um_hust_apb_uart__max_ss_100C_1v60.sdf(1757): Annotating cell drivers of INTERCONNECT source port.
+# ** Warning: (vsim-SDF-3438) layout/sdf/max_ss_100C_1v60/tt_um_hust_apb_uart__max_ss_100C_1v60.sdf(1758): Annotating cell drivers of INTERCONNECT source port.
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+# RESET errors=0
+# SPI cmd=05 data=0000900d status=00
+# SPI cmd=82 data=00000000 status=00
+# SPI cmd=02 data=00000003 status=00
+# STA16_SPI errors=0
+# Errors: 0, Warnings: 75

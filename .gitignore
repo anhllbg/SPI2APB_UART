@@ -1,37 +1,58 @@
-# Local credentials
+# Build, simulation, and local cache outputs
+/build/
+**/__pycache__/
+*.py[cod]
+*.vvp
+*.wlf
+*.vcd
+*.fst
+*.fst.hier
+*.qws
+*.ucdb
+*.bak
+*.swp
+*.tmp
+*~
+**/work/
+**/de2_work/
+**/transcript
+**/modelsim.ini
+**/sim_build/
+**/results.xml
+test/gate_level_netlist.v
+
+# Local FPGA build artifacts
+fpga/**/db/
+fpga/**/incremental_db/
+fpga/**/output_files/
+fpga/build_reports/
+
+# Local Tiny Tapeout / LibreLane working runs
+/tt/
+/runs/
+/tt_submission/
+/gds_render.png
+/src/user_config.json
+/src/config_merged.json
+
+# Local scratch runs and PowerPoint export drafts (official results live in results/)
+tb/runs/
+docs/PROMPT_PPT_UARTV2.md
+docs/UARTv2_PPT/
+docs/UARTv2_PPT.zip
+docs/UARTv2_PowerPoint_Editing_Script_EN.md
+docs/UARTv2_PowerPoint_Editing_Script_EN.zip
+docs/UARTv2_preview_232-264.html
+
+# Credentials and OS/IDE files
 .env
 .env.*
 !.env.example
+*.lic
 *.pem
 *.key
 *.pfx
 *.p12
-
-# Generated simulation output and local caches
-*.vcd
-*.fst
-*.fst.hier
-*.vvp
-*.log
-__pycache__/
-*.py[cod]
-
-# Tiny Tapeout flow, build, and test artifacts
-runs
-tt_submission
-src/user_config.json
-src/config_merged.json
-test/sim_build
-test/__pycache__/
-test/results.xml
-test/gate_level_netlist.v
-flow/__pycache__/
-flow/tests/__pycache__/
-
-# OS, IDE, and temporary files
+.idea/
 .DS_Store
 Thumbs.db
-.idea
-*.tmp
-*.bak
-*~
